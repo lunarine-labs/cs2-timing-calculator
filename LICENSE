@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Third-Party Assets Notice:
-Counter-Strike 2 is a trademark of Valve Corporation. This repository does NOT
-redistribute Valve game assets, VPK files, compiled map binaries, or proprietary
-game content. Map navigation and triangulated visibility geometry are downloaded
-at runtime via the MIT-licensed `awpy` toolchain or extracted locally by the user
-from their own licensed copy of Counter-Strike 2.

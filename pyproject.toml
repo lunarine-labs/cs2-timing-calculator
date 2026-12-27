@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Offline CS2 movement, sightline and shot timing with matched dedicated-server evidence."
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "THIRD_PARTY.md", "licenses/*.txt"]
 requires-python = ">=3.11"
 authors = [{ name = "CS2 Timing Engine Contributors" }]
 dependencies = [
@@ -39,7 +39,7 @@ packages = ["src/cs2_timing"]
 "data/atlas/timing_param_bank.json" = "cs2_timing/_assets/data/atlas/timing_param_bank.json"
 
 [tool.hatch.build.targets.sdist]
-include = ["src/cs2_timing", "configs/weapons.yaml", "data/atlas/timing_param_bank.json", "README.md", "LICENSE"]
+include = ["src/cs2_timing", "configs/weapons.yaml", "data/atlas/timing_param_bank.json", "README.md", "LICENSE", "THIRD_PARTY.md", "licenses/*.txt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

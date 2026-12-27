@@ -4,7 +4,14 @@ The calculator code is distributed under the [MIT license](LICENSE). This projec
 
 ## Map inputs
 
-The Windows ZIP and source tree do not include game files, navigation meshes, radar images or collision meshes. Map setup reads an existing cache or downloads three pinned artifacts from [Awpy Data, build 2000955](https://github.com/pnxenopoulos/awpy-data/releases/tag/2000955). The map inputs remain subject to [the upstream game asset notice](https://github.com/pnxenopoulos/awpy-data#licensing). The cover is an illustration. The screenshot shows the tool's own visualization.
+Third-Party Assets Notice:
+Counter-Strike 2 is a trademark of Valve Corporation. This repository does NOT
+redistribute Valve game assets, VPK files, compiled map binaries, or proprietary
+game content. Map navigation and triangulated visibility geometry are downloaded
+at runtime via the MIT-licensed `awpy` toolchain or extracted locally by the user
+from their own licensed copy of Counter-Strike 2.
+
+Map setup reads an existing cache or downloads three pinned artifacts from [Awpy Data, build 2000955](https://github.com/pnxenopoulos/awpy-data/releases/tag/2000955). The map inputs remain subject to [the upstream game asset notice](https://github.com/pnxenopoulos/awpy-data#licensing). The cover is an illustration. The screenshot shows the tool's own visualization.
 
 The parameter bank contains aggregate statistics. Route records and visibility samples are measurements made for the calculator. Match recordings and raw player histories are not bundled.
 
