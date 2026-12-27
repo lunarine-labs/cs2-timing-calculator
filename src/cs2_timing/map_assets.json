@@ -1,0 +1,88 @@
+{
+  "build": "2000955",
+  "maps": [
+    "de_mirage",
+    "de_inferno",
+    "de_dust2",
+    "de_anubis",
+    "de_nuke",
+    "de_ancient",
+    "de_overpass"
+  ],
+  "archives": {
+    "callouts.json": [
+      145217,
+      "90899d3c69ddc849e23e2b2c72790b3a06a8e7f4638981d7b2c7b138cd09f75c"
+    ],
+    "geometry.zip": [
+      47446596,
+      "d24bb0ec592bf188eaedbe8d6d370f034a0bf489b4648e3d4f597c5263659db1"
+    ],
+    "navs.zip": [
+      7687356,
+      "1a159a44ffd8b863dacaa492d2a1f7a108208ee53e5791e67985185149a76096"
+    ]
+  },
+  "files": {
+    "geometry/de_mirage.mesh": [
+      1412416,
+      "2ff2f70b29bf3799d6a3349b9db14ef0f4a689a0241e55e9b977f4a7b73ae902"
+    ],
+    "geometry/de_inferno.mesh": [
+      10005244,
+      "fb050393941040ea27dbe90e9155aaf47ce2eb25bc2803783f05e2e459326217"
+    ],
+    "geometry/de_dust2.mesh": [
+      4344292,
+      "a21f26cb5df390dd03e10a8b43da8c89781b5f5c7cf1216a31748fd23a341766"
+    ],
+    "geometry/de_anubis.mesh": [
+      6853012,
+      "685fae82a5d01cc9faf312d91670e18ea0ded07f9e171fe9449e6f7a15992b49"
+    ],
+    "geometry/de_nuke.mesh": [
+      1626880,
+      "e9d78f26aa0aa705e4cdd16e98fae453ba99f6e8cfcc3a09aa3e549925b54984"
+    ],
+    "geometry/de_ancient.mesh": [
+      7801756,
+      "991bd47e39c47ab07c74bd64fd76103c90cc569acce2ecda6b6adfe3064e3d02"
+    ],
+    "geometry/de_overpass.mesh": [
+      4354420,
+      "8f5bb1458539bd5d3868006e8f1d766b26344b5ddfbb3a9ed0363bc419558b1b"
+    ],
+    "navs/de_mirage.nav": [
+      471906,
+      "e40e860e44e10c6dccfaaedd0f985ebc63d4fea2a6f154020c1fb4e45b49deee"
+    ],
+    "navs/de_inferno.nav": [
+      498879,
+      "2f2e417ca691e291f85aeafe131dbf2337c7ec7ede0e28f7d56cfb38f6ab431c"
+    ],
+    "navs/de_dust2.nav": [
+      481872,
+      "64bbc202edae8a92d432368e86948bbee3af9c56555e190dda251d28c64e1ea7"
+    ],
+    "navs/de_anubis.nav": [
+      495530,
+      "5d492f867497cc47a6072fc803fb7b0fcf8f1b99030590e3fbff627c9cba7eeb"
+    ],
+    "navs/de_nuke.nav": [
+      588987,
+      "f331ebc7830b910bd8405e6c5ff4512937c8c7917ffc6b37fb6fc3a078a49b57"
+    ],
+    "navs/de_ancient.nav": [
+      371064,
+      "09cbb2a4568998b72ce504b19352456c20f046fa5b3f165c43bfc38fb7602c8d"
+    ],
+    "navs/de_overpass.nav": [
+      809919,
+      "1b25515cb10277b908c8e1894aca59be2b19d5bab1b6beba2b40f7ca7be8fb63"
+    ],
+    "callouts.json": [
+      71653,
+      "06f5aa9402b42f7947652c76102cd340cbafd542171f3ef2a0cada1256468f81"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "Key": "de_overpass_0",
+  "Target": [
+   -1941.6,
+   -1060.2,
+   227.5
+  ],
+  "Axis": 0,
+  "Sign": 1,
+  "U": 312,
+  "W": -160,
+  "Width": 3073,
+  "Height": 1409,
+  "Density": 16,
+  "Range": 768
+ },
+ {
+  "Key": "de_overpass_1",
+  "Target": [
+   -1941.6,
+   -1060.2,
+   209.5
+  ],
+  "Axis": 0,
+  "Sign": 1,
+  "U": 312,
+  "W": -144,
+  "Width": 3073,
+  "Height": 1409,
+  "Density": 16,
+  "Range": 768
+ }
+]

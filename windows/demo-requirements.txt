@@ -1,0 +1,7 @@
+# Additional wheels for the Demo reader. With requirements.txt, installed in demo_lib.
+demoparser2==0.42.2
+pandas==3.1.2
+pyarrow==27.0.0
+python-dateutil==4.0.0
+tqdm==4.70.2
+tzdata==2026.6

@@ -1,0 +1,782 @@
+[
+  {
+    "arm": "M10",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 0,
+    "level": "de_mirage",
+    "strict": false,
+    "aim_verified": false,
+    "shot": null,
+    "folder": "p9_dev_00",
+    "id": "D00_M10",
+    "los": 17.515625,
+    "threshold": 17.515625,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.640625
+    }
+  },
+  {
+    "arm": "M6",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 0,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.625,
+    "folder": "p9_dev_00",
+    "id": "D00_M6",
+    "los": 17.53125,
+    "threshold": 17.53125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.640625
+    }
+  },
+  {
+    "arm": "M7",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 0,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.65625,
+    "folder": "p9_dev_00",
+    "id": "D00_M7",
+    "los": 17.5625,
+    "threshold": 17.5625,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.6875
+    }
+  },
+  {
+    "arm": "M10",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 1,
+    "level": "de_mirage",
+    "strict": false,
+    "aim_verified": false,
+    "shot": null,
+    "folder": "p9_dev_00",
+    "id": "D00_M10",
+    "los": 17.515625,
+    "threshold": 17.515625,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.640625
+    }
+  },
+  {
+    "arm": "M6",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 1,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.625,
+    "folder": "p9_dev_00",
+    "id": "D00_M6",
+    "los": 17.53125,
+    "threshold": 17.53125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.640625
+    }
+  },
+  {
+    "arm": "M7",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 1,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.65625,
+    "folder": "p9_dev_00",
+    "id": "D00_M7",
+    "los": 17.5625,
+    "threshold": 17.5625,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.6875
+    }
+  },
+  {
+    "arm": "M10",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 2,
+    "level": "de_mirage",
+    "strict": false,
+    "aim_verified": false,
+    "shot": null,
+    "folder": "p9_dev_00",
+    "id": "D00_M10",
+    "los": 17.515625,
+    "threshold": 17.515625,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.640625
+    }
+  },
+  {
+    "arm": "M6",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 2,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.625,
+    "folder": "p9_dev_00",
+    "id": "D00_M6",
+    "los": 17.53125,
+    "threshold": 17.53125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.640625
+    }
+  },
+  {
+    "arm": "M7",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 2,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.65625,
+    "folder": "p9_dev_00",
+    "id": "D00_M7",
+    "los": 17.5625,
+    "threshold": 17.5625,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.6875
+    }
+  },
+  {
+    "arm": "J032",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 0,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.515625,
+    "folder": "p9_expand_00",
+    "id": "D00_J032",
+    "los": 17.421875,
+    "threshold": 17.421875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.453125
+    }
+  },
+  {
+    "arm": "P020",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 0,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.5625,
+    "folder": "p9_expand_00",
+    "id": "D00_P020",
+    "los": 17.46875,
+    "threshold": 17.46875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.53125
+    }
+  },
+  {
+    "arm": "J032",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 1,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.515625,
+    "folder": "p9_expand_00",
+    "id": "D00_J032",
+    "los": 17.421875,
+    "threshold": 17.421875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.453125
+    }
+  },
+  {
+    "arm": "P020",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 1,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.5625,
+    "folder": "p9_expand_00",
+    "id": "D00_P020",
+    "los": 17.46875,
+    "threshold": 17.46875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.53125
+    }
+  },
+  {
+    "arm": "J032",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 2,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.515625,
+    "folder": "p9_expand_00",
+    "id": "D00_J032",
+    "los": 17.421875,
+    "threshold": 17.421875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.453125
+    }
+  },
+  {
+    "arm": "P020",
+    "condition": "nominal",
+    "limit": 1140,
+    "via": "Mid",
+    "rep": 2,
+    "level": "de_mirage",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 17.5625,
+    "folder": "p9_expand_00",
+    "id": "D00_P020",
+    "los": 17.46875,
+    "threshold": 17.46875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        -513.2,
+        -1547.1,
+        -39.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 17.53125
+    }
+  },
+  {
+    "arm": "N30",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 0,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.21875,
+    "folder": "p9_dev_00",
+    "id": "D00_N30",
+    "los": 13.046875,
+    "threshold": 13.125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.140625
+    }
+  },
+  {
+    "arm": "N14",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 0,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.21875,
+    "folder": "p9_dev_00",
+    "id": "D00_N14",
+    "los": 13.03125,
+    "threshold": 13.125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.15625
+    }
+  },
+  {
+    "arm": "NB",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 0,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.375,
+    "folder": "p9_dev_00",
+    "id": "D00_NB",
+    "los": 13.1875,
+    "threshold": 13.28125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.375
+    }
+  },
+  {
+    "arm": "N30",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 1,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.171875,
+    "folder": "p9_dev_00",
+    "id": "D00_N30",
+    "los": 13.015625,
+    "threshold": 13.078125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.140625
+    }
+  },
+  {
+    "arm": "N14",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 1,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.21875,
+    "folder": "p9_dev_00",
+    "id": "D00_N14",
+    "los": 13.03125,
+    "threshold": 13.125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.15625
+    }
+  },
+  {
+    "arm": "NB",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 1,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.375,
+    "folder": "p9_dev_00",
+    "id": "D00_NB",
+    "los": 13.1875,
+    "threshold": 13.28125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.375
+    }
+  },
+  {
+    "arm": "N30",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 2,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.21875,
+    "folder": "p9_dev_00",
+    "id": "D00_N30",
+    "los": 13.046875,
+    "threshold": 13.125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.140625
+    }
+  },
+  {
+    "arm": "N14",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 2,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.21875,
+    "folder": "p9_dev_00",
+    "id": "D00_N14",
+    "los": 13.03125,
+    "threshold": 13.125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.15625
+    }
+  },
+  {
+    "arm": "NB",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 2,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 13.375,
+    "folder": "p9_dev_00",
+    "id": "D00_NB",
+    "los": 13.1875,
+    "threshold": 13.28125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 13.375
+    }
+  },
+  {
+    "arm": "J010",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 0,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 11.8125,
+    "folder": "p9_expand_00",
+    "id": "D00_J010",
+    "los": 11.65625,
+    "threshold": 11.71875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 11.84375
+    }
+  },
+  {
+    "arm": "J042",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 0,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 11.90625,
+    "folder": "p9_expand_00",
+    "id": "D00_J042",
+    "los": 11.71875,
+    "threshold": 11.8125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 11.90625
+    }
+  },
+  {
+    "arm": "J010",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 1,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 11.8125,
+    "folder": "p9_expand_00",
+    "id": "D00_J010",
+    "los": 11.65625,
+    "threshold": 11.71875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 11.84375
+    }
+  },
+  {
+    "arm": "J042",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 1,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 11.90625,
+    "folder": "p9_expand_00",
+    "id": "D00_J042",
+    "los": 11.71875,
+    "threshold": 11.8125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 11.90625
+    }
+  },
+  {
+    "arm": "J010",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 2,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 11.8125,
+    "folder": "p9_expand_00",
+    "id": "D00_J010",
+    "los": 11.65625,
+    "threshold": 11.71875,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 11.84375
+    }
+  },
+  {
+    "arm": "J042",
+    "condition": "nominal",
+    "limit": 1180,
+    "via": "Admin",
+    "rep": 2,
+    "level": "de_nuke",
+    "strict": true,
+    "aim_verified": true,
+    "shot": 11.90625,
+    "folder": "p9_expand_00",
+    "id": "D00_J042",
+    "los": 11.71875,
+    "threshold": 11.8125,
+    "initial": {
+      "verified": true,
+      "xyz": [
+        1224.0,
+        -641.5,
+        -415.96875
+      ]
+    },
+    "forecast": {
+      "shot_s": 11.90625
+    }
+  }
+]

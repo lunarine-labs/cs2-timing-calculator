@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#10151c" />
+    <title>CS2 Timing Calculator</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="ui.js"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="brand">
+        <img src="mark.svg" width="34" height="34" alt="" /><b>CS2 Timing</b><span>Calculator</span
+        ><small id="version">V1.0</small>
+      </div>
+      <div class="tools">
+        <span class="running" id="running"><b></b>本地运行</span>
+        <button class="quiet" id="help" aria-label="使用说明" title="使用说明">
+          <i data-i="help"></i><span>使用说明</span>
+        </button>
+        <button class="soft" id="export" disabled aria-label="导出结果" title="导出完整 JSON 结果">
+          <i data-i="download"></i><span>导出结果</span>
+        </button>
+      </div>
+    </header>
+    <nav class="mobile-nav" aria-label="功能区">
+      <button data-page="fields"><i data-i="sliders"></i>设置</button>
+      <button data-page="board" class="on"><i data-i="map"></i>地图</button>
+      <button data-page="report"><i data-i="chart"></i>结果</button>
+    </nav>
+    <main id="work" data-page="board">
+      <section class="settings" aria-label="计算设置">
+        <form id="form" autocomplete="off">
+          <div class="field-scroll">
+            <div class="map-choice">
+              <div id="landscape" aria-hidden="true"></div>
+              <div class="map-title"><b id="mapTitle">Mirage</b><span id="mapSub">荒漠迷城</span></div>
+              <i data-i="down"></i>
+              <select id="level" aria-label="切换地图"></select>
+            </div>
+            <div class="seg goal" id="goal" role="group" aria-label="计算目标">
+              <button type="button" data-key="first_los" class="on" aria-pressed="true">
+                <i data-i="focus"></i>首次枪线
+              </button>
+              <button type="button" data-key="arrive_point" aria-pressed="false">
+                <i data-i="flag"></i>到达终点
+              </button>
+            </div>
+            <div class="locations">
+              <button type="button" class="loc start" id="start" aria-label="设置起点">
+                <span class="loc-symbol"></span><span class="loc-name">起点</span><b>—</b><i data-i="down"></i>
+              </button>
+              <button type="button" id="swap" aria-label="交换起点和目标" title="交换起点和目标">
+                <i data-i="swap"></i>
+              </button>
+              <button type="button" class="loc end" id="end" aria-label="设置目标">
+                <span class="loc-symbol"></span><span class="loc-name" id="endName">目标</span><b>—</b
+                ><i data-i="down"></i>
+              </button>
+            </div>
+            <div class="split title-row">
+              <h2><i data-i="sliders"></i>起始状态</h2>
+              <button type="button" id="resetExample" class="link" title="恢复当前地图的示例与初始状态">
+                <i data-i="reset"></i>重置
+              </button>
+            </div>
+            <div class="fields">
+              <label
+                >武器<span class="select"
+                  ><i id="weaponIcon" data-i="rifle"></i
+                  ><select id="weapon"></select
+                  ><i data-i="down"></i></span
+              ></label>
+              <label
+                >姿态<span class="select"
+                  ><select id="posture">
+                    <option value="stand">站立</option>
+                    <option value="walk">静步</option>
+                    <option value="crouch">蹲姿起步</option>
+                    <option value="scoped">开镜</option></select
+                  ><i data-i="down"></i></span
+              ></label>
+              <div class="wide heading-field">
+                <div class="split">
+                  <label for="yaw">初始朝向</label>
+                  <button type="button" id="pickYaw" class="link"><i data-i="compass"></i>地图指定</button>
+                </div>
+                <div class="yaw-line">
+                  <div id="yawIcon"><i data-i="pointer"></i></div>
+                  <input
+                    type="range"
+                    min="-180"
+                    max="180"
+                    step="1"
+                    value="0"
+                    id="yawRange"
+                    aria-label="调整朝向"
+                  />
+                  <span class="input unit"
+                    ><input type="number" min="-360" max="360" step="any" required value="0" id="yaw" /><span
+                      >°</span
+                    ></span
+                  >
+                </div>
+              </div>
+              <label class="wide"
+                >移动状态<span class="select"
+                  ><i data-i="motion"></i
+                  ><select id="speed">
+                    <option value="still">静止起步</option>
+                    <option value="forward">沿朝向移动</option>
+                    <option value="custom">自定义速度</option></select
+                  ><i data-i="down"></i></span
+              ></label>
+              <label class="wide" id="forwardFields" hidden
+                >前进速度<span class="input unit"
+                  ><input id="velocity" type="number" min="0" max="250" value="150" step="any" required /><span
+                    >hu/s</span
+                  ></span
+                ></label
+              >
+              <div class="wide fields" id="vectorFields" hidden>
+                <label
+                  >速度 X<span class="input unit"
+                    ><input
+                      id="vx"
+                      aria-label="速度 X"
+                      required
+                      type="number"
+                      min="-250"
+                      max="250"
+                      step="any"
+                      value="100"
+                    /><span>hu/s</span></span
+                  ></label
+                >
+                <label
+                  >速度 Y<span class="input unit"
+                    ><input
+                      id="vy"
+                      aria-label="速度 Y"
+                      required
+                      type="number"
+                      min="-250"
+                      max="250"
+                      step="any"
+                      value="0"
+                    /><span>hu/s</span></span
+                  ></label
+                >
+              </div>
+              <label
+                >移动方式<span class="select"
+                  ><select id="action">
+                    <option value="rifle_move">持枪移动</option>
+                    <option value="knife_switch_move">切刀移动</option>
+                    <option value="shift_walk_move">静步移动</option>
+                    <option value="hold_angle">原地架枪</option></select
+                  ><i data-i="down"></i></span
+              ></label>
+              <label
+                >制动方式<span class="select"
+                  ><select id="stop">
+                    <option value="counter_strafe">反向急停</option>
+                    <option value="natural_release">松键减速</option>
+                    <option value="none">不制动</option></select
+                  ><i data-i="down"></i></span
+              ></label>
+            </div>
+            <details class="more" id="more">
+              <summary><i data-i="settings"></i>更多设置<i data-i="down"></i></summary>
+              <div class="fields">
+                <label
+                  >俯仰角<span class="input unit"
+                    ><input type="number" min="-90" max="90" step="any" required id="pitch" value="0" /><span
+                      >°</span
+                    ></span
+                  ></label
+                >
+                <label
+                  >目标姿态<span class="select"
+                    ><select id="target">
+                      <option value="stand">站立</option>
+                      <option value="crouch">蹲姿</option></select
+                    ><i data-i="down"></i></span
+                ></label>
+                <label id="reloadBox"
+                  >换弹剩余<span class="input unit"
+                    ><input type="number" min="0" step="any" id="reload" value="0" required /><span
+                      >s</span
+                    ></span
+                  ></label
+                >
+                <label id="deployBox"
+                  >掏枪剩余<span class="input unit"
+                    ><input type="number" min="0" step="any" id="deploy" value="0" required /><span
+                      >s</span
+                    ></span
+                  ></label
+                >
+                <label
+                  >路线搜索<span class="select"
+                    ><select id="route">
+                      <option value="fastest_los">多路线</option>
+                      <option value="direct">仅直达</option></select
+                    ><i data-i="down"></i></span
+                ></label>
+                <label
+                  >地图状态<span class="select"
+                    ><select id="visibility">
+                      <option value="default">默认</option>
+                      <option value="mesh_only">纯几何</option>
+                      <option value="connector_open">连接门已开</option></select
+                    ><i data-i="down"></i></span
+                ></label>
+                <label
+                  >截止时间<span class="input unit"
+                    ><input type="number" min="0" step="any" id="deadline" placeholder="不限" /><span
+                      >s</span
+                    ></span
+                  ></label
+                >
+                <label
+                  >截止事件<span class="select"
+                    ><select id="event">
+                      <option value="auto">自动</option>
+                      <option value="arrival">到达终点</option>
+                      <option value="first_los">首次可见</option>
+                      <option value="ready">射击就绪</option>
+                      <option value="shot">首枪</option></select
+                    ><i data-i="down"></i></span
+                ></label>
+              </div>
+            </details>
+          </div>
+          <footer class="submit-row">
+            <div id="formError" class="error" role="alert" hidden></div>
+            <button type="submit" id="calculate" class="primary">
+              <i data-i="play"></i><span>计算时间</span><kbd>↵</kbd>
+            </button>
+          </footer>
+        </form>
+      </section>
+      <section class="workspace" aria-label="交互地图与时间线">
+        <div class="board" id="board">
+          <canvas
+            id="radar"
+            tabindex="0"
+            aria-label="交互地图。单击选点，右键选目标，滚轮缩放，拖动平移。也可通过左侧报点选择。"
+          ></canvas>
+          <div class="map-bar">
+            <div class="seg modes" id="mode" role="group" aria-label="地图工具">
+              <button data-key="start" class="on" aria-pressed="true"><i data-i="pin"></i>选起点</button>
+              <button data-key="end" aria-pressed="false">
+                <i data-i="flag"></i><span id="pickEnd">选目标</span>
+              </button>
+              <button data-key="yaw" aria-pressed="false"><i data-i="pointer"></i>朝向</button>
+            </div>
+            <div class="height-tools">
+              <label id="heightBox" class="glass" hidden
+                ><select id="height" aria-label="高度分层"></select
+                ><i data-i="down"></i
+              ></label>
+              <div class="layer-box">
+                <button class="glass" id="layers" aria-expanded="false" aria-label="地图图层" title="地图图层">
+                  <i data-i="layers"></i><span>图层</span><i data-i="down"></i>
+                </button>
+                <div id="layerMenu" class="floating" hidden>
+                  <label><input type="checkbox" id="labels" checked />地图报点</label>
+                  <label><input type="checkbox" id="showPath" checked />移动路线</label>
+                  <label><input type="checkbox" id="showRay" checked />枪线与首见点</label>
+                  <label><input type="checkbox" id="showYaw" checked />朝向指示</label>
+                  <label><input type="checkbox" id="mesh" />导航网格</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="hint" class="hint" hidden></div>
+          <div class="compass" title="北向对应世界坐标 +Y">N<i data-i="north"></i></div>
+          <div class="zoom glass">
+            <button aria-label="放大" id="zoomIn" title="放大"><i data-i="plus"></i></button>
+            <button aria-label="缩小" id="zoomOut" title="缩小"><i data-i="minus"></i></button>
+            <button aria-label="全图居中" id="fit" title="全图居中"><i data-i="fit"></i></button>
+          </div>
+          <div class="map-legend" id="legend"></div>
+          <div id="loading"><span></span>正在读取本地地图</div>
+          <div id="hover" hidden></div>
+          <div id="floor" class="floating" hidden></div>
+          <div class="map-foot"><span id="coords"></span><span id="scale"></span></div>
+        </div>
+        <section id="timeline" class="timeline" aria-label="动作时间线"></section>
+        <div class="mobile-state">
+          <button id="mobileRun" class="primary">计算时间</button
+          ><button id="toReport"><span id="mobileResult"></span><i data-i="right"></i></button>
+        </div>
+      </section>
+      <aside class="report" aria-label="计算结果" id="report"></aside>
+    </main>
+    <dialog id="dialog">
+      <div class="split modal-head">
+        <h2 id="dialogTitle"></h2>
+        <button id="close" aria-label="关闭"><i data-i="x"></i></button>
+      </div>
+      <div id="dialogBody"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

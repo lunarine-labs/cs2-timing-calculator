@@ -1,0 +1,66 @@
+[
+ {
+  "Key": "de_ancient_0",
+  "Target": [
+   1304.1,
+   -563.9,
+   95.5
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": -296,
+  "W": 48,
+  "Width": 641,
+  "Height": 641,
+  "Density": 16,
+  "Range": 896
+ },
+ {
+  "Key": "de_ancient_1",
+  "Target": [
+   1304.1,
+   -563.9,
+   77.5
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": -296,
+  "W": 56,
+  "Width": 641,
+  "Height": 769,
+  "Density": 16,
+  "Range": 896
+ },
+ {
+  "Key": "de_ancient_2",
+  "Target": [
+   334.5,
+   -178.6,
+   277.0
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": 336,
+  "W": -88,
+  "Width": 641,
+  "Height": 641,
+  "Density": 16,
+  "Range": 768
+ },
+ {
+  "Key": "de_ancient_3",
+  "Target": [
+   334.5,
+   -178.6,
+   259.0
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": 336,
+  "W": -80,
+  "Width": 641,
+  "Height": 641,
+  "Density": 16,
+  "Range": 768
+ }
+]

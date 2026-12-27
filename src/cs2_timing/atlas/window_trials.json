@@ -1,0 +1,379 @@
+{
+ "691672ebd2d0df2e0cfb29112a09da0aa22b3aebaabd7994e29cb1ea80e4b9c5": [
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "Guard": false
+   },
+   "eligible": false,
+   "first_los_s": 4.59375,
+   "id": "air__control",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": null,
+   "via": "Catwalk",
+   "visible_ticks_min": 22
+  },
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "GroundOnly": true,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 4.59375,
+   "id": "air__ground",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": null,
+   "via": "Catwalk",
+   "visible_ticks_min": 9
+  }
+ ],
+ "77327e8617b2967c4b70158bc8ed326aacdf3f82db72a505321d183998c7b320": [
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "Guard": false
+   },
+   "eligible": false,
+   "first_los_s": null,
+   "id": "rise__control",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": null,
+   "via": "direct",
+   "visible_ticks_min": 0
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "Guard": true,
+    "JumpDuck": true
+   },
+   "eligible": true,
+   "first_los_s": 18.328125,
+   "id": "rise__jumpduck",
+   "repeatable": true,
+   "shot_point": [
+    -1785.8517,
+    -1083.6107,
+    100.03125
+   ],
+   "shot_s": 18.515625,
+   "successes": 3,
+   "threshold_s": 18.421875,
+   "trigger_point": null,
+   "via": "direct",
+   "visible_ticks_min": 51
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "Guard": true,
+    "JumpDuckAt": 4
+   },
+   "eligible": true,
+   "first_los_s": 17.703125,
+   "id": "rise__local",
+   "repeatable": true,
+   "shot_point": [
+    -1785.8469,
+    -1083.0742,
+    100.03125
+   ],
+   "shot_s": 17.890625,
+   "successes": 3,
+   "threshold_s": 17.796875,
+   "trigger_point": null,
+   "via": "direct",
+   "visible_ticks_min": 51
+  }
+ ],
+ "89920251a5a0e8060588a748281e5e439e9ca901becd706cbde4e7e389c97093": [
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "Guard": false
+   },
+   "eligible": false,
+   "first_los_s": 3.375,
+   "id": "ladder__control",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": null,
+   "via": "BombsiteA",
+   "visible_ticks_min": 51
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "GroundOnly": true,
+    "Guard": true
+   },
+   "eligible": true,
+   "first_los_s": 3.375,
+   "id": "ladder__ground",
+   "repeatable": true,
+   "shot_point": [
+    1134.7781,
+    -442.55344,
+    -123.96875
+   ],
+   "shot_s": 5.015625,
+   "successes": 3,
+   "threshold_s": 4.921875,
+   "trigger_point": null,
+   "via": "BombsiteA",
+   "visible_ticks_min": 150
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "GroundOnly": true,
+    "Guard": true,
+    "LookUp": 3
+   },
+   "eligible": true,
+   "first_los_s": 3.234375,
+   "id": "ladder__look",
+   "repeatable": true,
+   "shot_point": [
+    1134.3702,
+    -442.11133,
+    -123.96875
+   ],
+   "shot_s": 4.640625,
+   "successes": 3,
+   "threshold_s": 4.546875,
+   "trigger_point": null,
+   "via": "BombsiteA",
+   "visible_ticks_min": 135
+  }
+ ],
+ "e300c2a285d4a2981056bdd6907eda973048b1d0c5939463d66fc5d5988427a4": [
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "Guard": false
+   },
+   "eligible": false,
+   "first_los_s": 25.5625,
+   "id": "slit__control",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": null,
+   "via": "Water",
+   "visible_ticks_min": 1
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "BrakeDistance": 15.4638,
+    "Guard": true
+   },
+   "eligible": true,
+   "first_los_s": 25.59375,
+   "id": "slit__spatial",
+   "repeatable": true,
+   "shot_point": [
+    433.29053,
+    -1809.2769,
+    -159.96875
+   ],
+   "shot_s": 25.6875,
+   "successes": 3,
+   "threshold_s": 25.59375,
+   "trigger_point": [
+    429.47235695167825,
+    -1812.39434588397,
+    -159.9523013079608
+   ],
+   "via": "Water",
+   "visible_ticks_min": 45
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "BrakeAt": 1631,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 25.59375,
+   "id": "slit__tick",
+   "repeatable": true,
+   "shot_point": [
+    433.29053,
+    -1809.2776,
+    -159.96875
+   ],
+   "shot_s": 25.6875,
+   "successes": 3,
+   "threshold_s": 25.59375,
+   "trigger_point": null,
+   "via": "Water",
+   "visible_ticks_min": 44
+  },
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "BrakeAt": 1632,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 25.578125,
+   "id": "slit__late",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": null,
+   "via": "Water",
+   "visible_ticks_min": 6
+  },
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "BrakeDistance": 13.4638,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 25.578125,
+   "id": "slit__offset-2",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": [
+    429.47235695167825,
+    -1812.39434588397,
+    -159.9523013079608
+   ],
+   "via": "Water",
+   "visible_ticks_min": 6
+  },
+  {
+   "attempts": 3,
+   "censored": false,
+   "clean": 3,
+   "controls": {
+    "BrakeDistance": 14.4638,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 25.578125,
+   "id": "slit__offset-1",
+   "repeatable": false,
+   "shot_point": null,
+   "shot_s": null,
+   "successes": 0,
+   "threshold_s": null,
+   "trigger_point": [
+    429.47235695167825,
+    -1812.39434588397,
+    -159.9523013079608
+   ],
+   "via": "Water",
+   "visible_ticks_min": 6
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "BrakeDistance": 16.4638,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 25.59375,
+   "id": "slit__offset+1",
+   "repeatable": true,
+   "shot_point": [
+    433.29053,
+    -1809.2769,
+    -159.96875
+   ],
+   "shot_s": 25.6875,
+   "successes": 3,
+   "threshold_s": 25.59375,
+   "trigger_point": [
+    429.47235695167825,
+    -1812.39434588397,
+    -159.9523013079608
+   ],
+   "via": "Water",
+   "visible_ticks_min": 45
+  },
+  {
+   "attempts": 3,
+   "censored": true,
+   "clean": 3,
+   "controls": {
+    "BrakeDistance": 17.4638,
+    "Guard": true
+   },
+   "eligible": false,
+   "first_los_s": 25.59375,
+   "id": "slit__offset+2",
+   "repeatable": true,
+   "shot_point": [
+    433.29053,
+    -1809.2769,
+    -159.96875
+   ],
+   "shot_s": 25.6875,
+   "successes": 3,
+   "threshold_s": 25.59375,
+   "trigger_point": [
+    429.47235695167825,
+    -1812.39434588397,
+    -159.9523013079608
+   ],
+   "via": "Water",
+   "visible_ticks_min": 45
+  }
+ ]
+}

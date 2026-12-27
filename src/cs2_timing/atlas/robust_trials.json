@@ -1,0 +1,6554 @@
+{
+ "93c1cbb38e127a62dc7379211882a126ac08fd5df57dff9506250d62aa771186": {
+  "cohort": "H",
+  "objectives": {
+   "theoretical_fastest": "J032",
+   "actual_fastest": "J032",
+   "stability_first": "J032",
+   "theoretical_ties": [
+    "J032"
+   ],
+   "actual_ties": [
+    "J032"
+   ],
+   "stability_candidate": "J032",
+   "stability_evidence": "same_route"
+  },
+  "candidates": {
+   "M10": {
+    "via": "Mid",
+    "waypoints": [
+     [
+      -513.2,
+      -1547.1,
+      -36.0
+     ],
+     [
+      -632.0,
+      -1352.0,
+      -166.0
+     ],
+     [
+      -644.0,
+      -754.0,
+      -264.0
+     ],
+     [
+      -302.0,
+      -690.0,
+      -260.0
+     ],
+     [
+      -57.0,
+      -550.0,
+      -194.0
+     ],
+     [
+      -109.60722503045245,
+      -479.7133418647533,
+      -166.0
+     ],
+     [
+      -668.0,
+      -414.0,
+      -166.0
+     ],
+     [
+      -820.0,
+      48.0,
+      -166.0
+     ],
+     [
+      -910.0,
+      138.0,
+      -168.0
+     ],
+     [
+      -1072.0,
+      167.0,
+      -168.0
+     ],
+     [
+      -1622.0,
+      585.1999999999998,
+      -167.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -1622,
+      585.1999999999998,
+      -167.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Steps": [
+      {
+       "Radius": 22
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46,
+       "JumpLead": 68
+      },
+      {
+       "Radius": 18,
+       "JumpDuck": true,
+       "JumpLead": 48,
+       "NoJump": true
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 20
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      }
+     ],
+     "BrakeDistance": 18.5,
+     "Contact": true,
+     "PrecisionStop": false,
+     "AimHeight": 46,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 17.546875,
+     "threshold_s": 17.546875,
+     "shot_s": 17.640625,
+     "first_point": [
+      -1620.8721,
+      585.7686,
+      -167.96875
+     ],
+     "shot_point": [
+      -1621.2594,
+      586.3463,
+      -167.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 1140,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       17.346875,
+       17.746875
+      ],
+      "threshold_s": [
+       17.346875,
+       17.746875
+      ],
+      "shot_s": [
+       17.440625,
+       17.840625
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": [
+       "shot"
+      ]
+     }
+    },
+    "screen": "fragile",
+    "braking": {
+     "tested": 8,
+     "survived": 0,
+     "closed": 8,
+     "active_at_cutoff": 0,
+     "reason": "lost_line",
+     "rule_validated": true,
+     "conservative_shot_s": null
+    },
+    "nominal_repeatable": false,
+    "nominal_observed_s": null,
+    "nominal_shot_point": null,
+    "validation": {
+     "conditions": 48,
+     "passed": 0,
+     "attempts": 144,
+     "successes": 0,
+     "on_time": 0,
+     "on_time_passed": 0,
+     "missed": [
+      "H36",
+      "H37",
+      "H38",
+      "H39",
+      "H40",
+      "H41",
+      "H42",
+      "H43",
+      "H44",
+      "H45",
+      "H46",
+      "H47",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H23",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H22",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H00",
+      "H02",
+      "H04",
+      "H01",
+      "H03",
+      "H05",
+      "H06",
+      "H08",
+      "H10",
+      "H07",
+      "H09",
+      "H11",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35"
+     ],
+     "completion_by_case_s": {}
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 0,
+      "attempts": 18,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H24",
+       "H25",
+       "H26",
+       "H27",
+       "H28",
+       "H29"
+      ],
+      "completion_by_case_s": {}
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 0,
+      "attempts": 18,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H23",
+       "H18",
+       "H19",
+       "H20",
+       "H21",
+       "H22"
+      ],
+      "completion_by_case_s": {}
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 0,
+      "attempts": 18,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H12",
+       "H13",
+       "H14",
+       "H15",
+       "H16",
+       "H17"
+      ],
+      "completion_by_case_s": {}
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 0,
+      "attempts": 36,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H36",
+       "H37",
+       "H38",
+       "H39",
+       "H40",
+       "H41",
+       "H42",
+       "H43",
+       "H44",
+       "H45",
+       "H46",
+       "H47"
+      ],
+      "completion_by_case_s": {}
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 0,
+      "attempts": 36,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H00",
+       "H02",
+       "H04",
+       "H01",
+       "H03",
+       "H05",
+       "H06",
+       "H08",
+       "H10",
+       "H07",
+       "H09",
+       "H11"
+      ],
+      "completion_by_case_s": {}
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 0,
+      "attempts": 18,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H30",
+       "H31",
+       "H32",
+       "H33",
+       "H34",
+       "H35"
+      ],
+      "completion_by_case_s": {}
+     }
+    },
+    "first_los": {
+     "observed": 135,
+     "earliest_s": 17.4375,
+     "median_s": 17.515625,
+     "p95_s": 17.75,
+     "worst_s": 17.78125,
+     "paired": 111,
+     "mae_s": 0.030827702702702704,
+     "p95_abs_error_s": 0.0390625,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 111,
+     "false_positives": 9,
+     "false_negatives": 24
+    },
+    "ready": {
+     "observed": 102,
+     "earliest_s": 17.453125,
+     "median_s": 17.515625,
+     "p95_s": 17.76484375,
+     "worst_s": 17.78125,
+     "paired": 102,
+     "mae_s": 0.03216911764705882,
+     "p95_abs_error_s": 0.04609374999999982,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 102,
+     "false_positives": 9,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 0,
+     "earliest_s": null,
+     "median_s": null,
+     "p95_s": null,
+     "worst_s": null,
+     "paired": 0,
+     "mae_s": null,
+     "p95_abs_error_s": null,
+     "max_abs_error_s": null,
+     "within_margin": 0,
+     "false_positives": 84,
+     "false_negatives": 0
+    },
+    "failure_reasons": {
+     "lost_line_or_speed": 102,
+     "never_ready": 33,
+     "no_los": 9
+    }
+   },
+   "M6": {
+    "via": "Mid",
+    "waypoints": [
+     [
+      -513.2,
+      -1547.1,
+      -36.0
+     ],
+     [
+      -632.0,
+      -1352.0,
+      -166.0
+     ],
+     [
+      -644.0,
+      -754.0,
+      -264.0
+     ],
+     [
+      -302.0,
+      -690.0,
+      -260.0
+     ],
+     [
+      -57.0,
+      -550.0,
+      -194.0
+     ],
+     [
+      -109.60722503045245,
+      -479.7133418647533,
+      -166.0
+     ],
+     [
+      -668.0,
+      -414.0,
+      -166.0
+     ],
+     [
+      -820.0,
+      48.0,
+      -166.0
+     ],
+     [
+      -910.0,
+      138.0,
+      -168.0
+     ],
+     [
+      -1072.0,
+      167.0,
+      -168.0
+     ],
+     [
+      -1622.0,
+      585.1999999999998,
+      -167.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -1622,
+      585.1999999999998,
+      -167.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Steps": [
+      {
+       "Radius": 22
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46,
+       "JumpLead": 68
+      },
+      {
+       "Radius": 18,
+       "JumpDuck": true,
+       "JumpLead": 48,
+       "NoJump": true
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 20
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      }
+     ],
+     "BrakeDistance": 26,
+     "Contact": true,
+     "PrecisionStop": true,
+     "AimHeight": 46,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 17.546875,
+     "threshold_s": 17.546875,
+     "shot_s": 17.640625,
+     "first_point": [
+      -1621.6741,
+      584.9224,
+      -167.96875
+     ],
+     "shot_point": [
+      -1622.1941,
+      585.31805,
+      -167.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 1140,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       17.346875,
+       17.746875
+      ],
+      "threshold_s": [
+       17.346875,
+       17.746875
+      ],
+      "shot_s": [
+       17.440625,
+       17.840625
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": [
+       "shot"
+      ]
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 17.640625
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 17.625,
+    "nominal_shot_point": [
+     -1621.8909,
+     585.2886,
+     -167.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 35,
+     "attempts": 144,
+     "successes": 105,
+     "on_time": 87,
+     "on_time_passed": 29,
+     "missed": [
+      "H37",
+      "H39",
+      "H40",
+      "H42",
+      "H44",
+      "H47",
+      "H27",
+      "H28",
+      "H29",
+      "H23",
+      "H20",
+      "H21",
+      "H22"
+     ],
+     "completion_by_case_s": {
+      "H00": 17.625,
+      "H01": 17.625,
+      "H02": 17.59375,
+      "H03": 17.625,
+      "H04": 17.625,
+      "H05": 17.625,
+      "H06": 17.625,
+      "H07": 17.625,
+      "H08": 17.609375,
+      "H09": 17.625,
+      "H10": 17.59375,
+      "H11": 17.640625,
+      "H12": 17.625,
+      "H13": 17.625,
+      "H14": 17.609375,
+      "H15": 17.625,
+      "H16": 17.609375,
+      "H17": 17.640625,
+      "H18": 17.796875,
+      "H19": 17.796875,
+      "H24": 17.625,
+      "H25": 17.625,
+      "H26": 17.625,
+      "H30": 17.625,
+      "H31": 17.625,
+      "H32": 17.59375,
+      "H33": 17.640625,
+      "H34": 17.5625,
+      "H35": 17.578125,
+      "H36": 17.640625,
+      "H38": 17.765625,
+      "H41": 17.8125,
+      "H43": 17.59375,
+      "H45": 17.78125,
+      "H46": 17.8125
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 3,
+      "attempts": 18,
+      "successes": 9,
+      "on_time": 9,
+      "on_time_passed": 3,
+      "missed": [
+       "H27",
+       "H28",
+       "H29"
+      ],
+      "completion_by_case_s": {
+       "H24": 17.625,
+       "H25": 17.625,
+       "H26": 17.625
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 2,
+      "attempts": 18,
+      "successes": 6,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H23",
+       "H20",
+       "H21",
+       "H22"
+      ],
+      "completion_by_case_s": {
+       "H18": 17.796875,
+       "H19": 17.796875
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 17.625,
+       "H13": 17.625,
+       "H14": 17.609375,
+       "H15": 17.625,
+       "H16": 17.609375,
+       "H17": 17.640625
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 6,
+      "attempts": 36,
+      "successes": 18,
+      "on_time": 6,
+      "on_time_passed": 2,
+      "missed": [
+       "H37",
+       "H39",
+       "H40",
+       "H42",
+       "H44",
+       "H47"
+      ],
+      "completion_by_case_s": {
+       "H36": 17.640625,
+       "H38": 17.765625,
+       "H41": 17.8125,
+       "H43": 17.59375,
+       "H45": 17.78125,
+       "H46": 17.8125
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 36,
+      "on_time_passed": 12,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 17.625,
+       "H01": 17.625,
+       "H02": 17.59375,
+       "H03": 17.625,
+       "H04": 17.625,
+       "H05": 17.625,
+       "H06": 17.625,
+       "H07": 17.625,
+       "H08": 17.609375,
+       "H09": 17.625,
+       "H10": 17.59375,
+       "H11": 17.640625
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 17.625,
+       "H31": 17.625,
+       "H32": 17.59375,
+       "H33": 17.640625,
+       "H34": 17.5625,
+       "H35": 17.578125
+      }
+     }
+    },
+    "first_los": {
+     "observed": 135,
+     "earliest_s": 17.453125,
+     "median_s": 17.53125,
+     "p95_s": 17.765625,
+     "worst_s": 17.796875,
+     "paired": 132,
+     "mae_s": 0.017045454545454544,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 132,
+     "false_positives": 9,
+     "false_negatives": 3
+    },
+    "ready": {
+     "observed": 120,
+     "earliest_s": 17.46875,
+     "median_s": 17.53125,
+     "p95_s": 17.76640625,
+     "worst_s": 17.796875,
+     "paired": 120,
+     "mae_s": 0.0171875,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 120,
+     "false_positives": 12,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 105,
+     "earliest_s": 17.5625,
+     "median_s": 17.625,
+     "p95_s": 17.809375,
+     "worst_s": 17.8125,
+     "paired": 99,
+     "mae_s": 0.017518939393939392,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 99,
+     "false_positives": 12,
+     "false_negatives": 6
+    },
+    "failure_reasons": {
+     "budget_during_settle": 15,
+     "never_ready": 15,
+     "no_los": 9
+    }
+   },
+   "M7": {
+    "via": "Mid",
+    "waypoints": [
+     [
+      -513.2,
+      -1547.1,
+      -36.0
+     ],
+     [
+      -632.0,
+      -1352.0,
+      -166.0
+     ],
+     [
+      -644.0,
+      -754.0,
+      -264.0
+     ],
+     [
+      -302.0,
+      -690.0,
+      -260.0
+     ],
+     [
+      -57.0,
+      -550.0,
+      -194.0
+     ],
+     [
+      -109.60722503045245,
+      -479.7133418647533,
+      -166.0
+     ],
+     [
+      -668.0,
+      -414.0,
+      -166.0
+     ],
+     [
+      -820.0,
+      48.0,
+      -166.0
+     ],
+     [
+      -910.0,
+      138.0,
+      -168.0
+     ],
+     [
+      -1064.0,
+      204.0,
+      -168.0
+     ],
+     [
+      -1615.0,
+      592.1999999999998,
+      -167.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -1615,
+      592.1999999999998,
+      -167.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Steps": [
+      {
+       "Radius": 22
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46,
+       "JumpLead": 68
+      },
+      {
+       "Radius": 18,
+       "JumpDuck": true,
+       "JumpLead": 48,
+       "NoJump": true
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 20
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      }
+     ],
+     "BrakeDistance": 26,
+     "Contact": true,
+     "PrecisionStop": true,
+     "AimHeight": 46,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 17.59375,
+     "threshold_s": 17.59375,
+     "shot_s": 17.6875,
+     "first_point": [
+      -1614.7169,
+      592.1282,
+      -167.96875
+     ],
+     "shot_point": [
+      -1615.0723,
+      592.2794,
+      -167.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 1140,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       17.39375,
+       17.79375
+      ],
+      "threshold_s": [
+       17.39375,
+       17.79375
+      ],
+      "shot_s": [
+       17.4875,
+       17.8875
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": [
+       "shot"
+      ]
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 17.6875
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 17.65625,
+    "nominal_shot_point": [
+     -1614.9933,
+     592.2504,
+     -167.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 34,
+     "attempts": 144,
+     "successes": 102,
+     "on_time": 96,
+     "on_time_passed": 32,
+     "missed": [
+      "H39",
+      "H40",
+      "H41",
+      "H44",
+      "H46",
+      "H47",
+      "H28",
+      "H29",
+      "H23",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H22"
+     ],
+     "completion_by_case_s": {
+      "H00": 17.65625,
+      "H01": 17.65625,
+      "H02": 17.640625,
+      "H03": 17.65625,
+      "H04": 17.65625,
+      "H05": 17.65625,
+      "H06": 17.65625,
+      "H07": 17.65625,
+      "H08": 17.640625,
+      "H09": 17.65625,
+      "H10": 17.625,
+      "H11": 17.671875,
+      "H12": 17.65625,
+      "H13": 17.65625,
+      "H14": 17.640625,
+      "H15": 17.65625,
+      "H16": 17.640625,
+      "H17": 17.671875,
+      "H24": 17.65625,
+      "H25": 17.65625,
+      "H26": 17.65625,
+      "H27": 17.65625,
+      "H30": 17.65625,
+      "H31": 17.65625,
+      "H32": 17.625,
+      "H33": 17.671875,
+      "H34": 17.59375,
+      "H35": 17.609375,
+      "H36": 17.671875,
+      "H37": 17.640625,
+      "H38": 17.796875,
+      "H42": 17.6875,
+      "H43": 17.625,
+      "H45": 17.8125
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 12,
+      "on_time_passed": 4,
+      "missed": [
+       "H28",
+       "H29"
+      ],
+      "completion_by_case_s": {
+       "H24": 17.65625,
+       "H25": 17.65625,
+       "H26": 17.65625,
+       "H27": 17.65625
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 0,
+      "attempts": 18,
+      "successes": 0,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H23",
+       "H18",
+       "H19",
+       "H20",
+       "H21",
+       "H22"
+      ],
+      "completion_by_case_s": {}
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 17.65625,
+       "H13": 17.65625,
+       "H14": 17.640625,
+       "H15": 17.65625,
+       "H16": 17.640625,
+       "H17": 17.671875
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 6,
+      "attempts": 36,
+      "successes": 18,
+      "on_time": 12,
+      "on_time_passed": 4,
+      "missed": [
+       "H39",
+       "H40",
+       "H41",
+       "H44",
+       "H46",
+       "H47"
+      ],
+      "completion_by_case_s": {
+       "H36": 17.671875,
+       "H37": 17.640625,
+       "H38": 17.796875,
+       "H42": 17.6875,
+       "H43": 17.625,
+       "H45": 17.8125
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 36,
+      "on_time_passed": 12,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 17.65625,
+       "H01": 17.65625,
+       "H02": 17.640625,
+       "H03": 17.65625,
+       "H04": 17.65625,
+       "H05": 17.65625,
+       "H06": 17.65625,
+       "H07": 17.65625,
+       "H08": 17.640625,
+       "H09": 17.65625,
+       "H10": 17.625,
+       "H11": 17.671875
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 17.65625,
+       "H31": 17.65625,
+       "H32": 17.625,
+       "H33": 17.671875,
+       "H34": 17.59375,
+       "H35": 17.609375
+      }
+     }
+    },
+    "first_los": {
+     "observed": 135,
+     "earliest_s": 17.5,
+     "median_s": 17.5625,
+     "p95_s": 17.765625,
+     "worst_s": 17.8125,
+     "paired": 126,
+     "mae_s": 0.031994047619047616,
+     "p95_abs_error_s": 0.046875,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 126,
+     "false_positives": 0,
+     "false_negatives": 9
+    },
+    "ready": {
+     "observed": 129,
+     "earliest_s": 17.5,
+     "median_s": 17.5625,
+     "p95_s": 17.765625,
+     "worst_s": 17.8125,
+     "paired": 123,
+     "mae_s": 0.03239329268292683,
+     "p95_abs_error_s": 0.046875,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 123,
+     "false_positives": 0,
+     "false_negatives": 6
+    },
+    "first_shot": {
+     "observed": 102,
+     "earliest_s": 17.59375,
+     "median_s": 17.65625,
+     "p95_s": 17.791406249999998,
+     "worst_s": 17.8125,
+     "paired": 87,
+     "mae_s": 0.032327586206896554,
+     "p95_abs_error_s": 0.046875,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 87,
+     "false_positives": 0,
+     "false_negatives": 15
+    },
+    "failure_reasons": {
+     "budget_during_settle": 27,
+     "no_los": 9,
+     "never_ready": 6
+    }
+   },
+   "J032": {
+    "via": "Mid",
+    "waypoints": [
+     [
+      -513.2,
+      -1547.1,
+      -36.0
+     ],
+     [
+      -632.0,
+      -1352.0,
+      -166.0
+     ],
+     [
+      -644.0,
+      -754.0,
+      -264.0
+     ],
+     [
+      -302.0,
+      -690.0,
+      -260.0
+     ],
+     [
+      -57.0,
+      -550.0,
+      -194.0
+     ],
+     [
+      -109.60722503045245,
+      -479.7133418647533,
+      -166.0
+     ],
+     [
+      -668.0,
+      -414.0,
+      -166.0
+     ],
+     [
+      -820.0,
+      48.0,
+      -166.0
+     ],
+     [
+      -910.0,
+      138.0,
+      -168.0
+     ],
+     [
+      -1072.0,
+      167.0,
+      -168.0
+     ],
+     [
+      -1622.0,
+      585.1999999999998,
+      -167.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -1622,
+      585.1999999999998,
+      -167.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Steps": [
+      {
+       "Radius": 22
+      },
+      {
+       "Radius": 68
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46,
+       "JumpLead": 68
+      },
+      {
+       "Radius": 18,
+       "JumpDuck": true,
+       "JumpLead": 48,
+       "NoJump": true
+      },
+      {
+       "Radius": 68
+      },
+      {
+       "Radius": 12
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      }
+     ],
+     "BrakeDistance": 26,
+     "Contact": true,
+     "PrecisionStop": true,
+     "AimHeight": 46,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 17.359375,
+     "threshold_s": 17.359375,
+     "shot_s": 17.453125,
+     "first_point": [
+      -1621.439,
+      584.8588,
+      -167.96875
+     ],
+     "shot_point": [
+      -1621.9259,
+      585.11395,
+      -167.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 1140,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       17.159375,
+       17.559375
+      ],
+      "threshold_s": [
+       17.159375,
+       17.559375
+      ],
+      "shot_s": [
+       17.253125,
+       17.653125
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 17.453125
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 17.515625,
+    "nominal_shot_point": [
+     -1622.1902,
+     585.3119,
+     -167.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 41,
+     "attempts": 144,
+     "successes": 125,
+     "on_time": 110,
+     "on_time_passed": 36,
+     "missed": [
+      "H39",
+      "H40",
+      "H42",
+      "H44",
+      "H47",
+      "H28",
+      "H29"
+     ],
+     "completion_by_case_s": {
+      "H00": 17.515625,
+      "H01": 17.515625,
+      "H02": 17.515625,
+      "H03": 17.515625,
+      "H04": 17.515625,
+      "H05": 17.515625,
+      "H06": 17.515625,
+      "H07": 17.515625,
+      "H08": 17.546875,
+      "H09": 17.53125,
+      "H10": 17.46875,
+      "H11": 17.578125,
+      "H12": 17.515625,
+      "H13": 17.515625,
+      "H14": 17.515625,
+      "H15": 17.515625,
+      "H16": 17.5,
+      "H17": 17.640625,
+      "H18": 17.6875,
+      "H19": 17.703125,
+      "H20": 17.75,
+      "H21": 17.75,
+      "H22": 17.765625,
+      "H23": 17.796875,
+      "H24": 17.515625,
+      "H25": 17.515625,
+      "H26": 17.515625,
+      "H27": 17.453125,
+      "H30": 17.515625,
+      "H31": 17.515625,
+      "H32": 17.484375,
+      "H33": 17.53125,
+      "H34": 17.46875,
+      "H35": 17.46875,
+      "H36": 17.53125,
+      "H37": 17.4375,
+      "H38": 17.65625,
+      "H41": 17.609375,
+      "H43": 17.5,
+      "H45": 17.6875,
+      "H46": 17.8125
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 12,
+      "on_time_passed": 4,
+      "missed": [
+       "H28",
+       "H29"
+      ],
+      "completion_by_case_s": {
+       "H24": 17.515625,
+       "H25": 17.515625,
+       "H26": 17.515625,
+       "H27": 17.453125
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 6,
+      "on_time_passed": 2,
+      "missed": [],
+      "completion_by_case_s": {
+       "H18": 17.6875,
+       "H19": 17.703125,
+       "H20": 17.75,
+       "H21": 17.75,
+       "H22": 17.765625,
+       "H23": 17.796875
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 17.515625,
+       "H13": 17.515625,
+       "H14": 17.515625,
+       "H15": 17.515625,
+       "H16": 17.5,
+       "H17": 17.640625
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 7,
+      "attempts": 36,
+      "successes": 23,
+      "on_time": 20,
+      "on_time_passed": 6,
+      "missed": [
+       "H39",
+       "H40",
+       "H42",
+       "H44",
+       "H47"
+      ],
+      "completion_by_case_s": {
+       "H36": 17.53125,
+       "H37": 17.4375,
+       "H38": 17.65625,
+       "H41": 17.609375,
+       "H43": 17.5,
+       "H45": 17.6875,
+       "H46": 17.8125
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 36,
+      "on_time_passed": 12,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 17.515625,
+       "H01": 17.515625,
+       "H02": 17.515625,
+       "H03": 17.515625,
+       "H04": 17.515625,
+       "H05": 17.515625,
+       "H06": 17.515625,
+       "H07": 17.515625,
+       "H08": 17.546875,
+       "H09": 17.53125,
+       "H10": 17.46875,
+       "H11": 17.578125
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 17.515625,
+       "H31": 17.515625,
+       "H32": 17.484375,
+       "H33": 17.53125,
+       "H34": 17.46875,
+       "H35": 17.46875
+      }
+     }
+    },
+    "first_los": {
+     "observed": 141,
+     "earliest_s": 17.328125,
+     "median_s": 17.421875,
+     "p95_s": 17.703125,
+     "worst_s": 17.734375,
+     "paired": 135,
+     "mae_s": 0.06886574074074074,
+     "p95_abs_error_s": 0.171875,
+     "max_abs_error_s": 0.1875,
+     "within_margin": 135,
+     "false_positives": 0,
+     "false_negatives": 6
+    },
+    "ready": {
+     "observed": 132,
+     "earliest_s": 17.34375,
+     "median_s": 17.421875,
+     "p95_s": 17.703125,
+     "worst_s": 17.734375,
+     "paired": 129,
+     "mae_s": 0.06988856589147287,
+     "p95_abs_error_s": 0.171875,
+     "max_abs_error_s": 0.1875,
+     "within_margin": 129,
+     "false_positives": 0,
+     "false_negatives": 3
+    },
+    "first_shot": {
+     "observed": 125,
+     "earliest_s": 17.4375,
+     "median_s": 17.515625,
+     "p95_s": 17.765625,
+     "worst_s": 17.8125,
+     "paired": 116,
+     "mae_s": 0.06411637931034483,
+     "p95_abs_error_s": 0.16015625,
+     "max_abs_error_s": 0.1875,
+     "within_margin": 116,
+     "false_positives": 4,
+     "false_negatives": 9
+    },
+    "failure_reasons": {
+     "never_ready": 9,
+     "no_los": 3,
+     "budget_during_settle": 3,
+     "lost_line_or_speed": 4
+    }
+   },
+   "P020": {
+    "via": "Mid",
+    "waypoints": [
+     [
+      -513.2,
+      -1547.1,
+      -36.0
+     ],
+     [
+      -632.0,
+      -1352.0,
+      -166.0
+     ],
+     [
+      -644.0,
+      -754.0,
+      -264.0
+     ],
+     [
+      -302.0,
+      -690.0,
+      -260.0
+     ],
+     [
+      -57.0,
+      -550.0,
+      -194.0
+     ],
+     [
+      -109.60722503045245,
+      -479.7133418647533,
+      -166.0
+     ],
+     [
+      -668.0,
+      -414.0,
+      -166.0
+     ],
+     [
+      -820.0,
+      48.0,
+      -166.0
+     ],
+     [
+      -910.0,
+      138.0,
+      -168.0
+     ],
+     [
+      -1072.0,
+      167.0,
+      -168.0
+     ],
+     [
+      -1622.0,
+      585.1999999999998,
+      -167.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -1622,
+      585.1999999999998,
+      -167.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Steps": [
+      {
+       "Radius": 22
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 12
+      },
+      {
+       "Radius": 46,
+       "JumpLead": 68
+      },
+      {
+       "Radius": 18,
+       "JumpDuck": true,
+       "JumpLead": 48,
+       "NoJump": true
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 20
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      },
+      {
+       "Radius": 46
+      }
+     ],
+     "BrakeDistance": 30,
+     "Contact": true,
+     "PrecisionStop": true,
+     "AimHeight": 46,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 17.4375,
+     "threshold_s": 17.4375,
+     "shot_s": 17.53125,
+     "first_point": [
+      -1621.6776,
+      584.67535,
+      -167.96875
+     ],
+     "shot_point": [
+      -1621.8813,
+      585.15204,
+      -167.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 1140,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       17.2375,
+       17.6375
+      ],
+      "threshold_s": [
+       17.2375,
+       17.6375
+      ],
+      "shot_s": [
+       17.33125,
+       17.73125
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 17.53125
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 17.5625,
+    "nominal_shot_point": [
+     -1621.8846,
+     585.28156,
+     -167.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 43,
+     "attempts": 144,
+     "successes": 129,
+     "on_time": 99,
+     "on_time_passed": 33,
+     "missed": [
+      "H39",
+      "H44",
+      "H28",
+      "H29",
+      "H23"
+     ],
+     "completion_by_case_s": {
+      "H00": 17.5625,
+      "H01": 17.5625,
+      "H02": 17.546875,
+      "H03": 17.5625,
+      "H04": 17.5625,
+      "H05": 17.5625,
+      "H06": 17.5625,
+      "H07": 17.5625,
+      "H08": 17.546875,
+      "H09": 17.5625,
+      "H10": 17.53125,
+      "H11": 17.578125,
+      "H12": 17.5625,
+      "H13": 17.5625,
+      "H14": 17.546875,
+      "H15": 17.5625,
+      "H16": 17.546875,
+      "H17": 17.578125,
+      "H18": 17.734375,
+      "H19": 17.734375,
+      "H20": 17.765625,
+      "H21": 17.796875,
+      "H22": 17.8125,
+      "H24": 17.5625,
+      "H25": 17.5625,
+      "H26": 17.5625,
+      "H27": 17.5625,
+      "H30": 17.5625,
+      "H31": 17.5625,
+      "H32": 17.53125,
+      "H33": 17.578125,
+      "H34": 17.5,
+      "H35": 17.515625,
+      "H36": 17.578125,
+      "H37": 17.546875,
+      "H38": 17.703125,
+      "H40": 17.765625,
+      "H41": 17.75,
+      "H42": 17.59375,
+      "H43": 17.53125,
+      "H45": 17.71875,
+      "H46": 17.75,
+      "H47": 17.75
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 12,
+      "on_time_passed": 4,
+      "missed": [
+       "H28",
+       "H29"
+      ],
+      "completion_by_case_s": {
+       "H24": 17.5625,
+       "H25": 17.5625,
+       "H26": 17.5625,
+       "H27": 17.5625
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 5,
+      "attempts": 18,
+      "successes": 15,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H23"
+      ],
+      "completion_by_case_s": {
+       "H18": 17.734375,
+       "H19": 17.734375,
+       "H20": 17.765625,
+       "H21": 17.796875,
+       "H22": 17.8125
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 17.5625,
+       "H13": 17.5625,
+       "H14": 17.546875,
+       "H15": 17.5625,
+       "H16": 17.546875,
+       "H17": 17.578125
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 10,
+      "attempts": 36,
+      "successes": 30,
+      "on_time": 15,
+      "on_time_passed": 5,
+      "missed": [
+       "H39",
+       "H44"
+      ],
+      "completion_by_case_s": {
+       "H36": 17.578125,
+       "H37": 17.546875,
+       "H38": 17.703125,
+       "H40": 17.765625,
+       "H41": 17.75,
+       "H42": 17.59375,
+       "H43": 17.53125,
+       "H45": 17.71875,
+       "H46": 17.75,
+       "H47": 17.75
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 36,
+      "on_time_passed": 12,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 17.5625,
+       "H01": 17.5625,
+       "H02": 17.546875,
+       "H03": 17.5625,
+       "H04": 17.5625,
+       "H05": 17.5625,
+       "H06": 17.5625,
+       "H07": 17.5625,
+       "H08": 17.546875,
+       "H09": 17.5625,
+       "H10": 17.53125,
+       "H11": 17.578125
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 17.5625,
+       "H31": 17.5625,
+       "H32": 17.53125,
+       "H33": 17.578125,
+       "H34": 17.5,
+       "H35": 17.515625
+      }
+     }
+    },
+    "first_los": {
+     "observed": 141,
+     "earliest_s": 17.40625,
+     "median_s": 17.46875,
+     "p95_s": 17.703125,
+     "worst_s": 17.734375,
+     "paired": 141,
+     "mae_s": 0.03125,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 141,
+     "false_positives": 3,
+     "false_negatives": 0
+    },
+    "ready": {
+     "observed": 132,
+     "earliest_s": 17.40625,
+     "median_s": 17.46875,
+     "p95_s": 17.703125,
+     "worst_s": 17.734375,
+     "paired": 132,
+     "mae_s": 0.030894886363636364,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 132,
+     "false_positives": 9,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 129,
+     "earliest_s": 17.5,
+     "median_s": 17.5625,
+     "p95_s": 17.765625,
+     "worst_s": 17.8125,
+     "paired": 129,
+     "mae_s": 0.030886627906976744,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.046875,
+     "within_margin": 129,
+     "false_positives": 12,
+     "false_negatives": 0
+    },
+    "failure_reasons": {
+     "budget_during_settle": 3,
+     "never_ready": 9,
+     "no_los": 3
+    }
+   }
+  },
+  "build": "2000955",
+  "origin": [
+   -513.2,
+   -1547.1,
+   -36.0
+  ],
+  "target": [
+   -2005.4,
+   189.1,
+   -156.0
+  ],
+  "budget_ticks": 1140,
+  "repeats": 3,
+  "planning_margin_s": 0.2,
+  "deadline_s": 17.715625,
+  "original_objectives": {
+   "theoretical_fastest": "M10",
+   "actual_fastest": "M6",
+   "stability_first": null,
+   "theoretical_ties": [
+    "M10",
+    "M6"
+   ],
+   "actual_ties": [
+    "M6"
+   ],
+   "stability_candidate": "M7",
+   "stability_evidence": "unconfirmed"
+  },
+  "timing_study": {
+   "cohort": "T",
+   "objectives": {
+    "theoretical_fastest": "J032",
+    "actual_fastest": "J032",
+    "stability_first": null,
+    "theoretical_ties": [
+     "J032"
+    ],
+    "actual_ties": [
+     "J032"
+    ],
+    "stability_candidate": "P020B32",
+    "stability_evidence": "unconfirmed"
+   },
+   "candidates": {
+    "J032": {
+     "via": "Mid",
+     "waypoints": [
+      [
+       -513.2,
+       -1547.1,
+       -36.0
+      ],
+      [
+       -632.0,
+       -1352.0,
+       -166.0
+      ],
+      [
+       -644.0,
+       -754.0,
+       -264.0
+      ],
+      [
+       -302.0,
+       -690.0,
+       -260.0
+      ],
+      [
+       -57.0,
+       -550.0,
+       -194.0
+      ],
+      [
+       -109.60722503045245,
+       -479.7133418647533,
+       -166.0
+      ],
+      [
+       -668.0,
+       -414.0,
+       -166.0
+      ],
+      [
+       -820.0,
+       48.0,
+       -166.0
+      ],
+      [
+       -910.0,
+       138.0,
+       -168.0
+      ],
+      [
+       -1072.0,
+       167.0,
+       -168.0
+      ],
+      [
+       -1622.0,
+       585.1999999999998,
+       -167.96875
+      ]
+     ],
+     "controls": {
+      "Goal": [
+       -1622,
+       585.1999999999998,
+       -167.96875
+      ],
+      "GroundOnly": true,
+      "Guard": true,
+      "Steps": [
+       {
+        "Radius": 22
+       },
+       {
+        "Radius": 68
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46,
+        "JumpLead": 68
+       },
+       {
+        "Radius": 18,
+        "JumpDuck": true,
+        "JumpLead": 48,
+        "NoJump": true
+       },
+       {
+        "Radius": 68
+       },
+       {
+        "Radius": 12
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46
+       }
+      ],
+      "BrakeDistance": 26,
+      "Contact": true,
+      "PrecisionStop": true,
+      "AimHeight": 46,
+      "Yaw": 0,
+      "HeadingTicks": 0,
+      "CrouchTicks": 0,
+      "BrakeLag": 0,
+      "SettleTicks": 6
+     },
+     "forecast": {
+      "model": "Stance",
+      "status": "shot_window",
+      "los_s": 17.359375,
+      "threshold_s": 17.359375,
+      "shot_s": 17.453125,
+      "first_point": [
+       -1621.439,
+       584.8588,
+       -167.96875
+      ],
+      "shot_point": [
+       -1621.9259,
+       585.11395,
+       -167.96875
+      ],
+      "last_waypoint": 10,
+      "ticks": 1140,
+      "door_motion": false,
+      "planning": {
+       "los_s": [
+        17.159375,
+        17.559375
+       ],
+       "threshold_s": [
+        17.159375,
+        17.559375
+       ],
+       "shot_s": [
+        17.253125,
+        17.653125
+       ],
+       "margin_s": 0.2,
+       "crosses_budget": []
+      }
+     },
+     "screen": "consistent",
+     "braking": {
+      "tested": 8,
+      "survived": 8,
+      "closed": 0,
+      "active_at_cutoff": 0,
+      "reason": "supported",
+      "rule_validated": true,
+      "conservative_shot_s": 17.453125
+     },
+     "nominal_repeatable": true,
+     "nominal_observed_s": 17.515625,
+     "nominal_shot_point": [
+      -1622.1902,
+      585.3119,
+      -167.96875
+     ],
+     "validation": {
+      "conditions": 42,
+      "passed": 37,
+      "attempts": 126,
+      "successes": 111,
+      "on_time": 92,
+      "on_time_passed": 30,
+      "missed": [
+       "T35",
+       "T36",
+       "T41",
+       "T26",
+       "T27"
+      ],
+      "completion_by_case_s": {
+       "T00": 17.515625,
+       "T01": 17.515625,
+       "T02": 17.515625,
+       "T03": 17.515625,
+       "T04": 17.53125,
+       "T05": 17.515625,
+       "T06": 17.53125,
+       "T07": 17.5,
+       "T08": 17.515625,
+       "T09": 17.515625,
+       "T10": 17.515625,
+       "T11": 17.515625,
+       "T12": 17.484375,
+       "T13": 17.53125,
+       "T14": 17.5,
+       "T15": 17.640625,
+       "T16": 17.671875,
+       "T17": 17.703125,
+       "T18": 17.75,
+       "T19": 17.796875,
+       "T20": 17.765625,
+       "T21": 17.796875,
+       "T22": 17.515625,
+       "T23": 17.515625,
+       "T24": 17.515625,
+       "T25": 17.453125,
+       "T28": 17.515625,
+       "T29": 17.5,
+       "T30": 17.546875,
+       "T31": 17.484375,
+       "T32": 17.546875,
+       "T33": 17.71875,
+       "T34": 17.71875,
+       "T37": 17.5,
+       "T38": 17.6875,
+       "T39": 17.734375,
+       "T40": 17.703125
+      }
+     },
+     "by_axis": {
+      "brake": {
+       "conditions": 6,
+       "passed": 4,
+       "attempts": 18,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [
+        "T26",
+        "T27"
+       ],
+       "completion_by_case_s": {
+        "T22": 17.515625,
+        "T23": 17.515625,
+        "T24": 17.515625,
+        "T25": 17.453125
+       }
+      },
+      "duck": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 8,
+       "on_time_passed": 2,
+       "missed": [],
+       "completion_by_case_s": {
+        "T16": 17.671875,
+        "T17": 17.703125,
+        "T18": 17.75,
+        "T19": 17.796875,
+        "T20": 17.765625,
+        "T21": 17.796875
+       }
+      },
+      "heading": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T08": 17.515625,
+        "T09": 17.515625,
+        "T10": 17.515625,
+        "T11": 17.515625,
+        "T12": 17.484375,
+        "T13": 17.53125,
+        "T14": 17.5,
+        "T15": 17.640625
+       }
+      },
+      "mixed": {
+       "conditions": 10,
+       "passed": 7,
+       "attempts": 30,
+       "successes": 21,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [
+        "T35",
+        "T36",
+        "T41"
+       ],
+       "completion_by_case_s": {
+        "T32": 17.546875,
+        "T33": 17.71875,
+        "T34": 17.71875,
+        "T37": 17.5,
+        "T38": 17.6875,
+        "T39": 17.734375,
+        "T40": 17.703125
+       }
+      },
+      "origin": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T00": 17.515625,
+        "T01": 17.515625,
+        "T02": 17.515625,
+        "T03": 17.515625,
+        "T04": 17.53125,
+        "T05": 17.515625,
+        "T06": 17.53125,
+        "T07": 17.5
+       }
+      },
+      "state": {
+       "conditions": 4,
+       "passed": 4,
+       "attempts": 12,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T28": 17.515625,
+        "T29": 17.5,
+        "T30": 17.546875,
+        "T31": 17.484375
+       }
+      }
+     },
+     "first_los": {
+      "observed": 117,
+      "earliest_s": 17.328125,
+      "median_s": 17.421875,
+      "p95_s": 17.678125,
+      "worst_s": 17.703125,
+      "paired": 117,
+      "mae_s": 0.0827991452991453,
+      "p95_abs_error_s": 0.140625,
+      "max_abs_error_s": 0.171875,
+      "within_margin": 117,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "ready": {
+      "observed": 111,
+      "earliest_s": 17.359375,
+      "median_s": 17.421875,
+      "p95_s": 17.6875,
+      "worst_s": 17.703125,
+      "paired": 111,
+      "mae_s": 0.08220720720720721,
+      "p95_abs_error_s": 0.140625,
+      "max_abs_error_s": 0.171875,
+      "within_margin": 111,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "first_shot": {
+      "observed": 111,
+      "earliest_s": 17.453125,
+      "median_s": 17.515625,
+      "p95_s": 17.78125,
+      "worst_s": 17.796875,
+      "paired": 102,
+      "mae_s": 0.07705269607843138,
+      "p95_abs_error_s": 0.140625,
+      "max_abs_error_s": 0.171875,
+      "within_margin": 102,
+      "false_positives": 0,
+      "false_negatives": 9
+     },
+     "failure_reasons": {
+      "never_ready": 6,
+      "no_los": 9
+     }
+    },
+    "P020": {
+     "via": "Mid",
+     "waypoints": [
+      [
+       -513.2,
+       -1547.1,
+       -36.0
+      ],
+      [
+       -632.0,
+       -1352.0,
+       -166.0
+      ],
+      [
+       -644.0,
+       -754.0,
+       -264.0
+      ],
+      [
+       -302.0,
+       -690.0,
+       -260.0
+      ],
+      [
+       -57.0,
+       -550.0,
+       -194.0
+      ],
+      [
+       -109.60722503045245,
+       -479.7133418647533,
+       -166.0
+      ],
+      [
+       -668.0,
+       -414.0,
+       -166.0
+      ],
+      [
+       -820.0,
+       48.0,
+       -166.0
+      ],
+      [
+       -910.0,
+       138.0,
+       -168.0
+      ],
+      [
+       -1072.0,
+       167.0,
+       -168.0
+      ],
+      [
+       -1622.0,
+       585.1999999999998,
+       -167.96875
+      ]
+     ],
+     "controls": {
+      "Goal": [
+       -1622,
+       585.1999999999998,
+       -167.96875
+      ],
+      "GroundOnly": true,
+      "Guard": true,
+      "Steps": [
+       {
+        "Radius": 22
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 12
+       },
+       {
+        "Radius": 46,
+        "JumpLead": 68
+       },
+       {
+        "Radius": 18,
+        "JumpDuck": true,
+        "JumpLead": 48,
+        "NoJump": true
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 20
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46
+       }
+      ],
+      "BrakeDistance": 30,
+      "Contact": true,
+      "PrecisionStop": true,
+      "AimHeight": 46,
+      "Yaw": 0,
+      "HeadingTicks": 0,
+      "CrouchTicks": 0,
+      "BrakeLag": 0,
+      "SettleTicks": 6
+     },
+     "forecast": {
+      "model": "Stance",
+      "status": "shot_window",
+      "los_s": 17.4375,
+      "threshold_s": 17.4375,
+      "shot_s": 17.53125,
+      "first_point": [
+       -1621.6776,
+       584.67535,
+       -167.96875
+      ],
+      "shot_point": [
+       -1621.8813,
+       585.15204,
+       -167.96875
+      ],
+      "last_waypoint": 10,
+      "ticks": 1140,
+      "door_motion": false,
+      "planning": {
+       "los_s": [
+        17.2375,
+        17.6375
+       ],
+       "threshold_s": [
+        17.2375,
+        17.6375
+       ],
+       "shot_s": [
+        17.33125,
+        17.73125
+       ],
+       "margin_s": 0.2,
+       "crosses_budget": []
+      }
+     },
+     "screen": "consistent",
+     "braking": {
+      "tested": 8,
+      "survived": 8,
+      "closed": 0,
+      "active_at_cutoff": 0,
+      "reason": "supported",
+      "rule_validated": true,
+      "conservative_shot_s": 17.53125
+     },
+     "nominal_repeatable": true,
+     "nominal_observed_s": 17.5625,
+     "nominal_shot_point": [
+      -1621.8846,
+      585.28156,
+      -167.96875
+     ],
+     "validation": {
+      "conditions": 42,
+      "passed": 36,
+      "attempts": 126,
+      "successes": 108,
+      "on_time": 78,
+      "on_time_passed": 26,
+      "missed": [
+       "T35",
+       "T36",
+       "T41",
+       "T26",
+       "T27",
+       "T21"
+      ],
+      "completion_by_case_s": {
+       "T00": 17.5625,
+       "T01": 17.5625,
+       "T02": 17.5625,
+       "T03": 17.5625,
+       "T04": 17.5625,
+       "T05": 17.546875,
+       "T06": 17.578125,
+       "T07": 17.53125,
+       "T08": 17.5625,
+       "T09": 17.5625,
+       "T10": 17.546875,
+       "T11": 17.5625,
+       "T12": 17.546875,
+       "T13": 17.5625,
+       "T14": 17.546875,
+       "T15": 17.578125,
+       "T16": 17.71875,
+       "T17": 17.734375,
+       "T18": 17.75,
+       "T19": 17.796875,
+       "T20": 17.8125,
+       "T22": 17.546875,
+       "T23": 17.546875,
+       "T24": 17.546875,
+       "T25": 17.546875,
+       "T28": 17.546875,
+       "T29": 17.5625,
+       "T30": 17.578125,
+       "T31": 17.515625,
+       "T32": 17.578125,
+       "T33": 17.75,
+       "T34": 17.765625,
+       "T37": 17.59375,
+       "T38": 17.71875,
+       "T39": 17.78125,
+       "T40": 17.75
+      }
+     },
+     "by_axis": {
+      "brake": {
+       "conditions": 6,
+       "passed": 4,
+       "attempts": 18,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [
+        "T26",
+        "T27"
+       ],
+       "completion_by_case_s": {
+        "T22": 17.546875,
+        "T23": 17.546875,
+        "T24": 17.546875,
+        "T25": 17.546875
+       }
+      },
+      "duck": {
+       "conditions": 6,
+       "passed": 5,
+       "attempts": 18,
+       "successes": 15,
+       "on_time": 0,
+       "on_time_passed": 0,
+       "missed": [
+        "T21"
+       ],
+       "completion_by_case_s": {
+        "T16": 17.71875,
+        "T17": 17.734375,
+        "T18": 17.75,
+        "T19": 17.796875,
+        "T20": 17.8125
+       }
+      },
+      "heading": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T08": 17.5625,
+        "T09": 17.5625,
+        "T10": 17.546875,
+        "T11": 17.5625,
+        "T12": 17.546875,
+        "T13": 17.5625,
+        "T14": 17.546875,
+        "T15": 17.578125
+       }
+      },
+      "mixed": {
+       "conditions": 10,
+       "passed": 7,
+       "attempts": 30,
+       "successes": 21,
+       "on_time": 6,
+       "on_time_passed": 2,
+       "missed": [
+        "T35",
+        "T36",
+        "T41"
+       ],
+       "completion_by_case_s": {
+        "T32": 17.578125,
+        "T33": 17.75,
+        "T34": 17.765625,
+        "T37": 17.59375,
+        "T38": 17.71875,
+        "T39": 17.78125,
+        "T40": 17.75
+       }
+      },
+      "origin": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T00": 17.5625,
+        "T01": 17.5625,
+        "T02": 17.5625,
+        "T03": 17.5625,
+        "T04": 17.5625,
+        "T05": 17.546875,
+        "T06": 17.578125,
+        "T07": 17.53125
+       }
+      },
+      "state": {
+       "conditions": 4,
+       "passed": 4,
+       "attempts": 12,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T28": 17.546875,
+        "T29": 17.5625,
+        "T30": 17.578125,
+        "T31": 17.515625
+       }
+      }
+     },
+     "first_los": {
+      "observed": 117,
+      "earliest_s": 17.390625,
+      "median_s": 17.46875,
+      "p95_s": 17.70625,
+      "worst_s": 17.734375,
+      "paired": 117,
+      "mae_s": 0.02844551282051282,
+      "p95_abs_error_s": 0.046875,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 117,
+      "false_positives": 9,
+      "false_negatives": 0
+     },
+     "ready": {
+      "observed": 111,
+      "earliest_s": 17.421875,
+      "median_s": 17.46875,
+      "p95_s": 17.7109375,
+      "worst_s": 17.734375,
+      "paired": 111,
+      "mae_s": 0.02787162162162162,
+      "p95_abs_error_s": 0.0390625,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 111,
+      "false_positives": 6,
+      "false_negatives": 0
+     },
+     "first_shot": {
+      "observed": 108,
+      "earliest_s": 17.515625,
+      "median_s": 17.5625,
+      "p95_s": 17.79140625,
+      "worst_s": 17.8125,
+      "paired": 108,
+      "mae_s": 0.028211805555555556,
+      "p95_abs_error_s": 0.04140624999999987,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 108,
+      "false_positives": 9,
+      "false_negatives": 0
+     },
+     "failure_reasons": {
+      "budget_during_settle": 3,
+      "never_ready": 6,
+      "no_los": 9
+     }
+    },
+    "P020B32": {
+     "via": "Mid",
+     "waypoints": [
+      [
+       -513.2,
+       -1547.1,
+       -36.0
+      ],
+      [
+       -632.0,
+       -1352.0,
+       -166.0
+      ],
+      [
+       -644.0,
+       -754.0,
+       -264.0
+      ],
+      [
+       -302.0,
+       -690.0,
+       -260.0
+      ],
+      [
+       -57.0,
+       -550.0,
+       -194.0
+      ],
+      [
+       -109.60722503045245,
+       -479.7133418647533,
+       -166.0
+      ],
+      [
+       -668.0,
+       -414.0,
+       -166.0
+      ],
+      [
+       -820.0,
+       48.0,
+       -166.0
+      ],
+      [
+       -910.0,
+       138.0,
+       -168.0
+      ],
+      [
+       -1072.0,
+       167.0,
+       -168.0
+      ],
+      [
+       -1622.0,
+       585.1999999999998,
+       -167.96875
+      ]
+     ],
+     "controls": {
+      "Goal": [
+       -1622,
+       585.1999999999998,
+       -167.96875
+      ],
+      "GroundOnly": true,
+      "Guard": true,
+      "Steps": [
+       {
+        "Radius": 22
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 12
+       },
+       {
+        "Radius": 46,
+        "JumpLead": 68
+       },
+       {
+        "Radius": 18,
+        "JumpDuck": true,
+        "JumpLead": 48,
+        "NoJump": true
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 20
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46
+       },
+       {
+        "Radius": 46
+       }
+      ],
+      "BrakeDistance": 32,
+      "Contact": true,
+      "PrecisionStop": true,
+      "AimHeight": 46,
+      "Yaw": 0,
+      "HeadingTicks": 0,
+      "CrouchTicks": 0,
+      "BrakeLag": 0,
+      "SettleTicks": 6
+     },
+     "forecast": {
+      "model": "Stance",
+      "status": "shot_window",
+      "los_s": 17.4375,
+      "threshold_s": 17.4375,
+      "shot_s": 17.53125,
+      "first_point": [
+       -1621.6776,
+       584.67535,
+       -167.96875
+      ],
+      "shot_point": [
+       -1621.8813,
+       585.15204,
+       -167.96875
+      ],
+      "last_waypoint": 10,
+      "ticks": 1140,
+      "door_motion": false,
+      "planning": {
+       "los_s": [
+        17.2375,
+        17.6375
+       ],
+       "threshold_s": [
+        17.2375,
+        17.6375
+       ],
+       "shot_s": [
+        17.33125,
+        17.73125
+       ],
+       "margin_s": 0.2,
+       "crosses_budget": []
+      }
+     },
+     "screen": "consistent",
+     "braking": {
+      "tested": 8,
+      "survived": 8,
+      "closed": 0,
+      "active_at_cutoff": 0,
+      "reason": "supported",
+      "rule_validated": true,
+      "conservative_shot_s": 17.53125
+     },
+     "nominal_repeatable": true,
+     "nominal_observed_s": 17.5625,
+     "nominal_shot_point": [
+      -1621.8846,
+      585.28156,
+      -167.96875
+     ],
+     "validation": {
+      "conditions": 42,
+      "passed": 38,
+      "attempts": 126,
+      "successes": 114,
+      "on_time": 84,
+      "on_time_passed": 28,
+      "missed": [
+       "T35",
+       "T41",
+       "T27",
+       "T21"
+      ],
+      "completion_by_case_s": {
+       "T00": 17.5625,
+       "T01": 17.5625,
+       "T02": 17.5625,
+       "T03": 17.5625,
+       "T04": 17.5625,
+       "T05": 17.546875,
+       "T06": 17.578125,
+       "T07": 17.53125,
+       "T08": 17.5625,
+       "T09": 17.5625,
+       "T10": 17.546875,
+       "T11": 17.5625,
+       "T12": 17.546875,
+       "T13": 17.5625,
+       "T14": 17.546875,
+       "T15": 17.578125,
+       "T16": 17.71875,
+       "T17": 17.734375,
+       "T18": 17.75,
+       "T19": 17.796875,
+       "T20": 17.8125,
+       "T22": 17.546875,
+       "T23": 17.546875,
+       "T24": 17.546875,
+       "T25": 17.546875,
+       "T26": 17.546875,
+       "T28": 17.546875,
+       "T29": 17.5625,
+       "T30": 17.578125,
+       "T31": 17.515625,
+       "T32": 17.578125,
+       "T33": 17.75,
+       "T34": 17.765625,
+       "T36": 17.703125,
+       "T37": 17.59375,
+       "T38": 17.71875,
+       "T39": 17.78125,
+       "T40": 17.75
+      }
+     },
+     "by_axis": {
+      "brake": {
+       "conditions": 6,
+       "passed": 5,
+       "attempts": 18,
+       "successes": 15,
+       "on_time": 15,
+       "on_time_passed": 5,
+       "missed": [
+        "T27"
+       ],
+       "completion_by_case_s": {
+        "T22": 17.546875,
+        "T23": 17.546875,
+        "T24": 17.546875,
+        "T25": 17.546875,
+        "T26": 17.546875
+       }
+      },
+      "duck": {
+       "conditions": 6,
+       "passed": 5,
+       "attempts": 18,
+       "successes": 15,
+       "on_time": 0,
+       "on_time_passed": 0,
+       "missed": [
+        "T21"
+       ],
+       "completion_by_case_s": {
+        "T16": 17.71875,
+        "T17": 17.734375,
+        "T18": 17.75,
+        "T19": 17.796875,
+        "T20": 17.8125
+       }
+      },
+      "heading": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T08": 17.5625,
+        "T09": 17.5625,
+        "T10": 17.546875,
+        "T11": 17.5625,
+        "T12": 17.546875,
+        "T13": 17.5625,
+        "T14": 17.546875,
+        "T15": 17.578125
+       }
+      },
+      "mixed": {
+       "conditions": 10,
+       "passed": 8,
+       "attempts": 30,
+       "successes": 24,
+       "on_time": 9,
+       "on_time_passed": 3,
+       "missed": [
+        "T35",
+        "T41"
+       ],
+       "completion_by_case_s": {
+        "T32": 17.578125,
+        "T33": 17.75,
+        "T34": 17.765625,
+        "T36": 17.703125,
+        "T37": 17.59375,
+        "T38": 17.71875,
+        "T39": 17.78125,
+        "T40": 17.75
+       }
+      },
+      "origin": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T00": 17.5625,
+        "T01": 17.5625,
+        "T02": 17.5625,
+        "T03": 17.5625,
+        "T04": 17.5625,
+        "T05": 17.546875,
+        "T06": 17.578125,
+        "T07": 17.53125
+       }
+      },
+      "state": {
+       "conditions": 4,
+       "passed": 4,
+       "attempts": 12,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T28": 17.546875,
+        "T29": 17.5625,
+        "T30": 17.578125,
+        "T31": 17.515625
+       }
+      }
+     },
+     "first_los": {
+      "observed": 126,
+      "earliest_s": 17.390625,
+      "median_s": 17.46875,
+      "p95_s": 17.703125,
+      "worst_s": 17.734375,
+      "paired": 126,
+      "mae_s": 0.026041666666666668,
+      "p95_abs_error_s": 0.03125,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "ready": {
+      "observed": 117,
+      "earliest_s": 17.421875,
+      "median_s": 17.46875,
+      "p95_s": 17.70625,
+      "worst_s": 17.734375,
+      "paired": 117,
+      "mae_s": 0.027644230769230768,
+      "p95_abs_error_s": 0.03437499999999982,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 117,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "first_shot": {
+      "observed": 114,
+      "earliest_s": 17.515625,
+      "median_s": 17.5625,
+      "p95_s": 17.78671875,
+      "worst_s": 17.8125,
+      "paired": 114,
+      "mae_s": 0.027960526315789474,
+      "p95_abs_error_s": 0.03671874999999991,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 114,
+      "false_positives": 3,
+      "false_negatives": 0
+     },
+     "failure_reasons": {
+      "budget_during_settle": 3,
+      "never_ready": 9
+     }
+    }
+   }
+  }
+ },
+ "a4c40d963dfd72d3335a4bbca48a359068ca3774105a2774a05aae6c8425aa2e": {
+  "cohort": "H",
+  "objectives": {
+   "theoretical_fastest": "J010",
+   "actual_fastest": "J010",
+   "stability_first": "J010",
+   "theoretical_ties": [
+    "J010"
+   ],
+   "actual_ties": [
+    "J010"
+   ],
+   "stability_candidate": "J010",
+   "stability_evidence": "same_route"
+  },
+  "candidates": {
+   "N30": {
+    "via": "Admin",
+    "waypoints": [
+     [
+      1224.0,
+      -641.5,
+      -412.0
+     ],
+     [
+      1232.0001220703125,
+      -522.0000610351562,
+      -412.0
+     ],
+     [
+      1080.7501220703125,
+      -479.87506103515625,
+      -412.0
+     ],
+     [
+      1116.7501220703125,
+      -244.75006103515625,
+      -412.0
+     ],
+     [
+      1106.3,
+      -31.0,
+      -412.0
+     ],
+     [
+      916.5000610351562,
+      59.49984359741211,
+      -412.0
+     ],
+     [
+      534.0000610351562,
+      -55.000125885009766,
+      -412.0
+     ],
+     [
+      236.0000457763672,
+      28.99983024597168,
+      -412.0
+     ],
+     [
+      101.00000762939453,
+      -332.50006103515625,
+      -412.0
+     ],
+     [
+      -88.5,
+      -387.6250915527344,
+      -412.0
+     ],
+     [
+      -116.7817,
+      -520.4528,
+      -415.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -116.7817,
+      -520.4528,
+      -415.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Contact": true,
+     "BrakeDistance": 24,
+     "Steps": [
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      }
+     ],
+     "AimHeight": 64,
+     "PrecisionStop": true,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 12.96875,
+     "threshold_s": 13.046875,
+     "shot_s": 13.140625,
+     "first_point": [
+      -119.41578,
+      -505.95148,
+      -415.96875
+     ],
+     "shot_point": [
+      -117.01972,
+      -519.82275,
+      -415.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 879,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       12.76875,
+       13.16875
+      ],
+      "threshold_s": [
+       12.846875,
+       13.246875
+      ],
+      "shot_s": [
+       12.940625,
+       13.340625
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 13.140625
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 13.21875,
+    "nominal_shot_point": [
+     -117.937164,
+     -515.9835,
+     -415.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 33,
+     "attempts": 144,
+     "successes": 99,
+     "on_time": 0,
+     "on_time_passed": 0,
+     "missed": [
+      "H37",
+      "H38",
+      "H39",
+      "H43",
+      "H44",
+      "H45",
+      "H46",
+      "H47",
+      "H14",
+      "H16",
+      "H00",
+      "H02",
+      "H04",
+      "H31",
+      "H35"
+     ],
+     "completion_by_case_s": {
+      "H01": 13.15625,
+      "H03": 13.171875,
+      "H05": 13.171875,
+      "H06": 13.125,
+      "H07": 13.21875,
+      "H08": 13.125,
+      "H09": 13.140625,
+      "H10": 13.125,
+      "H11": 13.234375,
+      "H12": 13.21875,
+      "H13": 13.140625,
+      "H15": 13.140625,
+      "H17": 13.125,
+      "H18": 13.296875,
+      "H19": 13.3125,
+      "H20": 13.375,
+      "H21": 13.359375,
+      "H22": 13.375,
+      "H23": 13.484375,
+      "H24": 13.140625,
+      "H25": 13.140625,
+      "H26": 13.15625,
+      "H27": 13.171875,
+      "H28": 13.1875,
+      "H29": 13.203125,
+      "H30": 13.15625,
+      "H32": 13.109375,
+      "H33": 13.15625,
+      "H34": 13.09375,
+      "H36": 13.1875,
+      "H40": 13.359375,
+      "H41": 13.328125,
+      "H42": 13.203125
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H24": 13.140625,
+       "H25": 13.140625,
+       "H26": 13.15625,
+       "H27": 13.171875,
+       "H28": 13.1875,
+       "H29": 13.203125
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H18": 13.296875,
+       "H19": 13.3125,
+       "H20": 13.375,
+       "H21": 13.359375,
+       "H22": 13.375,
+       "H23": 13.484375
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H14",
+       "H16"
+      ],
+      "completion_by_case_s": {
+       "H12": 13.21875,
+       "H13": 13.140625,
+       "H15": 13.140625,
+       "H17": 13.125
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 4,
+      "attempts": 36,
+      "successes": 12,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H37",
+       "H38",
+       "H39",
+       "H43",
+       "H44",
+       "H45",
+       "H46",
+       "H47"
+      ],
+      "completion_by_case_s": {
+       "H36": 13.1875,
+       "H40": 13.359375,
+       "H41": 13.328125,
+       "H42": 13.203125
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 9,
+      "attempts": 36,
+      "successes": 27,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H00",
+       "H02",
+       "H04"
+      ],
+      "completion_by_case_s": {
+       "H01": 13.15625,
+       "H03": 13.171875,
+       "H05": 13.171875,
+       "H06": 13.125,
+       "H07": 13.21875,
+       "H08": 13.125,
+       "H09": 13.140625,
+       "H10": 13.125,
+       "H11": 13.234375
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H31",
+       "H35"
+      ],
+      "completion_by_case_s": {
+       "H30": 13.15625,
+       "H32": 13.109375,
+       "H33": 13.15625,
+       "H34": 13.09375
+      }
+     }
+    },
+    "first_los": {
+     "observed": 99,
+     "earliest_s": 12.90625,
+     "median_s": 12.984375,
+     "p95_s": 13.21875,
+     "worst_s": 13.3125,
+     "paired": 99,
+     "mae_s": 0.022569444444444444,
+     "p95_abs_error_s": 0.078125,
+     "max_abs_error_s": 0.078125,
+     "within_margin": 99,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "ready": {
+     "observed": 99,
+     "earliest_s": 12.96875,
+     "median_s": 13.078125,
+     "p95_s": 13.28125,
+     "worst_s": 13.390625,
+     "paired": 99,
+     "mae_s": 0.020202020202020204,
+     "p95_abs_error_s": 0.078125,
+     "max_abs_error_s": 0.078125,
+     "within_margin": 99,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 99,
+     "earliest_s": 13.0625,
+     "median_s": 13.171875,
+     "p95_s": 13.375,
+     "worst_s": 13.484375,
+     "paired": 99,
+     "mae_s": 0.020202020202020204,
+     "p95_abs_error_s": 0.078125,
+     "max_abs_error_s": 0.078125,
+     "within_margin": 99,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "failure_reasons": {
+     "stall_before_los": 45
+    }
+   },
+   "N14": {
+    "via": "Admin",
+    "waypoints": [
+     [
+      1224.0,
+      -641.5,
+      -412.0
+     ],
+     [
+      1232.0001220703125,
+      -522.0000610351562,
+      -412.0
+     ],
+     [
+      1080.7501220703125,
+      -479.87506103515625,
+      -412.0
+     ],
+     [
+      1116.7501220703125,
+      -244.75006103515625,
+      -412.0
+     ],
+     [
+      1106.3,
+      -31.0,
+      -412.0
+     ],
+     [
+      916.5000610351562,
+      59.49984359741211,
+      -412.0
+     ],
+     [
+      534.0000610351562,
+      -55.000125885009766,
+      -412.0
+     ],
+     [
+      236.0000457763672,
+      28.99983024597168,
+      -412.0
+     ],
+     [
+      101.00000762939453,
+      -332.50006103515625,
+      -412.0
+     ],
+     [
+      -88.5,
+      -387.6250915527344,
+      -412.0
+     ],
+     [
+      -122.54901,
+      -490.99927,
+      -415.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -122.54901,
+      -490.99927,
+      -415.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Contact": true,
+     "BrakeDistance": 24,
+     "Steps": [
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      }
+     ],
+     "AimHeight": 64,
+     "PrecisionStop": true,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 12.96875,
+     "threshold_s": 13.0625,
+     "shot_s": 13.15625,
+     "first_point": [
+      -127.31792,
+      -469.16232,
+      -415.96875
+     ],
+     "shot_point": [
+      -128.60791,
+      -485.3657,
+      -415.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 880,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       12.76875,
+       13.16875
+      ],
+      "threshold_s": [
+       12.8625,
+       13.2625
+      ],
+      "shot_s": [
+       12.95625,
+       13.35625
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 13.15625
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 13.21875,
+    "nominal_shot_point": [
+     -128.65022,
+     -485.42944,
+     -415.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 33,
+     "attempts": 144,
+     "successes": 99,
+     "on_time": 0,
+     "on_time_passed": 0,
+     "missed": [
+      "H37",
+      "H38",
+      "H39",
+      "H43",
+      "H44",
+      "H45",
+      "H46",
+      "H47",
+      "H14",
+      "H16",
+      "H00",
+      "H02",
+      "H04",
+      "H31",
+      "H35"
+     ],
+     "completion_by_case_s": {
+      "H01": 13.15625,
+      "H03": 13.171875,
+      "H05": 13.171875,
+      "H06": 13.125,
+      "H07": 13.21875,
+      "H08": 13.15625,
+      "H09": 13.171875,
+      "H10": 13.125,
+      "H11": 13.234375,
+      "H12": 13.21875,
+      "H13": 13.171875,
+      "H15": 13.140625,
+      "H17": 13.125,
+      "H18": 13.328125,
+      "H19": 13.34375,
+      "H20": 13.421875,
+      "H21": 13.390625,
+      "H22": 13.40625,
+      "H23": 13.484375,
+      "H24": 13.140625,
+      "H25": 13.15625,
+      "H26": 13.171875,
+      "H27": 13.1875,
+      "H28": 13.203125,
+      "H29": 13.21875,
+      "H30": 13.15625,
+      "H32": 13.109375,
+      "H33": 13.1875,
+      "H34": 13.09375,
+      "H36": 13.1875,
+      "H40": 13.390625,
+      "H41": 13.359375,
+      "H42": 13.21875
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H24": 13.140625,
+       "H25": 13.15625,
+       "H26": 13.171875,
+       "H27": 13.1875,
+       "H28": 13.203125,
+       "H29": 13.21875
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H18": 13.328125,
+       "H19": 13.34375,
+       "H20": 13.421875,
+       "H21": 13.390625,
+       "H22": 13.40625,
+       "H23": 13.484375
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H14",
+       "H16"
+      ],
+      "completion_by_case_s": {
+       "H12": 13.21875,
+       "H13": 13.171875,
+       "H15": 13.140625,
+       "H17": 13.125
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 4,
+      "attempts": 36,
+      "successes": 12,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H37",
+       "H38",
+       "H39",
+       "H43",
+       "H44",
+       "H45",
+       "H46",
+       "H47"
+      ],
+      "completion_by_case_s": {
+       "H36": 13.1875,
+       "H40": 13.390625,
+       "H41": 13.359375,
+       "H42": 13.21875
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 9,
+      "attempts": 36,
+      "successes": 27,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H00",
+       "H02",
+       "H04"
+      ],
+      "completion_by_case_s": {
+       "H01": 13.15625,
+       "H03": 13.171875,
+       "H05": 13.171875,
+       "H06": 13.125,
+       "H07": 13.21875,
+       "H08": 13.15625,
+       "H09": 13.171875,
+       "H10": 13.125,
+       "H11": 13.234375
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 4,
+      "attempts": 18,
+      "successes": 12,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [
+       "H31",
+       "H35"
+      ],
+      "completion_by_case_s": {
+       "H30": 13.15625,
+       "H32": 13.109375,
+       "H33": 13.1875,
+       "H34": 13.09375
+      }
+     }
+    },
+    "first_los": {
+     "observed": 99,
+     "earliest_s": 12.90625,
+     "median_s": 12.984375,
+     "p95_s": 13.234375,
+     "worst_s": 13.296875,
+     "paired": 87,
+     "mae_s": 0.01939655172413793,
+     "p95_abs_error_s": 0.0625,
+     "max_abs_error_s": 0.0625,
+     "within_margin": 87,
+     "false_positives": 0,
+     "false_negatives": 12
+    },
+    "ready": {
+     "observed": 99,
+     "earliest_s": 13.0,
+     "median_s": 13.09375,
+     "p95_s": 13.328125,
+     "worst_s": 13.390625,
+     "paired": 87,
+     "mae_s": 0.01939655172413793,
+     "p95_abs_error_s": 0.0625,
+     "max_abs_error_s": 0.0625,
+     "within_margin": 87,
+     "false_positives": 0,
+     "false_negatives": 12
+    },
+    "first_shot": {
+     "observed": 99,
+     "earliest_s": 13.09375,
+     "median_s": 13.1875,
+     "p95_s": 13.421875,
+     "worst_s": 13.484375,
+     "paired": 87,
+     "mae_s": 0.01939655172413793,
+     "p95_abs_error_s": 0.0625,
+     "max_abs_error_s": 0.0625,
+     "within_margin": 87,
+     "false_positives": 0,
+     "false_negatives": 12
+    },
+    "failure_reasons": {
+     "stall_before_los": 45
+    }
+   },
+   "NB": {
+    "via": "Admin",
+    "waypoints": [
+     [
+      1224.0,
+      -641.5,
+      -412.0
+     ],
+     [
+      1240.980522274508,
+      -514.0406381809235,
+      -412.0
+     ],
+     [
+      1080.7501220703125,
+      -479.87506103515625,
+      -412.0
+     ],
+     [
+      1116.7501220703125,
+      -244.75006103515625,
+      -412.0
+     ],
+     [
+      1106.3,
+      -31.0,
+      -412.0
+     ],
+     [
+      916.5000610351562,
+      59.49984359741211,
+      -412.0
+     ],
+     [
+      534.0000610351562,
+      -55.000125885009766,
+      -412.0
+     ],
+     [
+      236.0000457763672,
+      28.99983024597168,
+      -412.0
+     ],
+     [
+      101.00000762939453,
+      -332.50006103515625,
+      -412.0
+     ],
+     [
+      -88.5,
+      -387.6250915527344,
+      -412.0
+     ],
+     [
+      -128.5,
+      -683.0000610351562,
+      -412.0
+     ],
+     [
+      -29.0,
+      -933.5,
+      -412.0
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -29.0,
+      -933.5,
+      -412.0
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Contact": true,
+     "BrakeDistance": 0,
+     "Steps": [
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 18
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      }
+     ],
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 13.1875,
+     "threshold_s": 13.28125,
+     "shot_s": 13.375,
+     "first_point": [
+      -122.321785,
+      -491.0111,
+      -415.96875
+     ],
+     "shot_point": [
+      -123.97238,
+      -507.20767,
+      -415.96875
+     ],
+     "last_waypoint": 10,
+     "ticks": 894,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       12.9875,
+       13.3875
+      ],
+      "threshold_s": [
+       13.08125,
+       13.48125
+      ],
+      "shot_s": [
+       13.175,
+       13.575
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 13.375
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 13.375,
+    "nominal_shot_point": [
+     -124.01882,
+     -510.5247,
+     -415.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 48,
+     "attempts": 144,
+     "successes": 144,
+     "on_time": 0,
+     "on_time_passed": 0,
+     "missed": [],
+     "completion_by_case_s": {
+      "H00": 13.390625,
+      "H01": 13.390625,
+      "H02": 13.359375,
+      "H03": 13.40625,
+      "H04": 13.015625,
+      "H05": 13.421875,
+      "H06": 13.34375,
+      "H07": 13.375,
+      "H08": 13.359375,
+      "H09": 13.40625,
+      "H10": 13.34375,
+      "H11": 13.40625,
+      "H12": 13.375,
+      "H13": 13.375,
+      "H14": 13.390625,
+      "H15": 13.390625,
+      "H16": 13.375,
+      "H17": 13.375,
+      "H18": 13.515625,
+      "H19": 13.53125,
+      "H20": 13.5625,
+      "H21": 13.578125,
+      "H22": 13.609375,
+      "H23": 13.640625,
+      "H24": 13.375,
+      "H25": 13.390625,
+      "H26": 13.40625,
+      "H27": 13.421875,
+      "H28": 13.4375,
+      "H29": 13.453125,
+      "H30": 13.375,
+      "H31": 13.375,
+      "H32": 13.34375,
+      "H33": 13.375,
+      "H34": 13.375,
+      "H35": 12.421875,
+      "H36": 13.4375,
+      "H37": 13.40625,
+      "H38": 13.546875,
+      "H39": 13.53125,
+      "H40": 13.609375,
+      "H41": 13.546875,
+      "H42": 13.453125,
+      "H43": 13.375,
+      "H44": 13.5625,
+      "H45": 13.15625,
+      "H46": 13.53125,
+      "H47": 13.59375
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H24": 13.375,
+       "H25": 13.390625,
+       "H26": 13.40625,
+       "H27": 13.421875,
+       "H28": 13.4375,
+       "H29": 13.453125
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H18": 13.515625,
+       "H19": 13.53125,
+       "H20": 13.5625,
+       "H21": 13.578125,
+       "H22": 13.609375,
+       "H23": 13.640625
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 13.375,
+       "H13": 13.375,
+       "H14": 13.390625,
+       "H15": 13.390625,
+       "H16": 13.375,
+       "H17": 13.375
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H36": 13.4375,
+       "H37": 13.40625,
+       "H38": 13.546875,
+       "H39": 13.53125,
+       "H40": 13.609375,
+       "H41": 13.546875,
+       "H42": 13.453125,
+       "H43": 13.375,
+       "H44": 13.5625,
+       "H45": 13.15625,
+       "H46": 13.53125,
+       "H47": 13.59375
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 13.390625,
+       "H01": 13.390625,
+       "H02": 13.359375,
+       "H03": 13.40625,
+       "H04": 13.015625,
+       "H05": 13.421875,
+       "H06": 13.34375,
+       "H07": 13.375,
+       "H08": 13.359375,
+       "H09": 13.40625,
+       "H10": 13.34375,
+       "H11": 13.40625
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 13.375,
+       "H31": 13.375,
+       "H32": 13.34375,
+       "H33": 13.375,
+       "H34": 13.375,
+       "H35": 12.421875
+      }
+     }
+    },
+    "first_los": {
+     "observed": 144,
+     "earliest_s": 12.234375,
+     "median_s": 13.1875,
+     "p95_s": 13.390625,
+     "worst_s": 13.453125,
+     "paired": 144,
+     "mae_s": 0.022026909722222224,
+     "p95_abs_error_s": 0.078125,
+     "max_abs_error_s": 0.09375,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "ready": {
+     "observed": 144,
+     "earliest_s": 12.328125,
+     "median_s": 13.296875,
+     "p95_s": 13.515625,
+     "worst_s": 13.546875,
+     "paired": 144,
+     "mae_s": 0.022026909722222224,
+     "p95_abs_error_s": 0.078125,
+     "max_abs_error_s": 0.09375,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 144,
+     "earliest_s": 12.421875,
+     "median_s": 13.390625,
+     "p95_s": 13.609375,
+     "worst_s": 13.640625,
+     "paired": 144,
+     "mae_s": 0.022026909722222224,
+     "p95_abs_error_s": 0.078125,
+     "max_abs_error_s": 0.09375,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "failure_reasons": {}
+   },
+   "J010": {
+    "via": "Admin",
+    "waypoints": [
+     [
+      1224.0,
+      -641.5,
+      -412.0
+     ],
+     [
+      1236.7444800572528,
+      -603.7193043057318,
+      -415.96875
+     ],
+     [
+      1241.9777878384075,
+      -522.6680324568406,
+      -412.0
+     ],
+     [
+      1080.7501220703125,
+      -479.87506103515625,
+      -412.0
+     ],
+     [
+      1116.7501220703125,
+      -244.75006103515625,
+      -412.0
+     ],
+     [
+      1106.3,
+      -31.0,
+      -412.0
+     ],
+     [
+      916.5000610351562,
+      59.49984359741211,
+      -412.0
+     ],
+     [
+      534.0000610351562,
+      -55.000125885009766,
+      -412.0
+     ],
+     [
+      236.0000457763672,
+      28.99983024597168,
+      -412.0
+     ],
+     [
+      101.00000762939453,
+      -332.50006103515625,
+      -412.0
+     ],
+     [
+      -88.5,
+      -387.6250915527344,
+      -412.0
+     ],
+     [
+      -116.7817,
+      -520.4528,
+      -415.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -116.7817,
+      -520.4528,
+      -415.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Contact": true,
+     "BrakeDistance": 24,
+     "Steps": [
+      {
+       "Radius": 18,
+       "NoJump": true
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 12
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 30
+      }
+     ],
+     "AimHeight": 64,
+     "PrecisionStop": true,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 11.671875,
+     "threshold_s": 11.75,
+     "shot_s": 11.84375,
+     "first_point": [
+      -119.41579,
+      -505.95117,
+      -415.96875
+     ],
+     "shot_point": [
+      -117.01973,
+      -519.82245,
+      -415.96875
+     ],
+     "last_waypoint": 11,
+     "ticks": 796,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       11.471875,
+       11.871875
+      ],
+      "threshold_s": [
+       11.55,
+       11.95
+      ],
+      "shot_s": [
+       11.64375,
+       12.04375
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 11.84375
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 11.8125,
+    "nominal_shot_point": [
+     -117.4761,
+     -519.6791,
+     -415.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 48,
+     "attempts": 144,
+     "successes": 144,
+     "on_time": 102,
+     "on_time_passed": 34,
+     "missed": [],
+     "completion_by_case_s": {
+      "H00": 11.8125,
+      "H01": 11.8125,
+      "H02": 11.796875,
+      "H03": 11.859375,
+      "H04": 11.796875,
+      "H05": 11.828125,
+      "H06": 11.8125,
+      "H07": 11.828125,
+      "H08": 11.84375,
+      "H09": 11.859375,
+      "H10": 11.828125,
+      "H11": 11.875,
+      "H12": 11.953125,
+      "H13": 11.96875,
+      "H14": 12.78125,
+      "H15": 12.78125,
+      "H16": 12.765625,
+      "H17": 13.140625,
+      "H18": 12.015625,
+      "H19": 11.984375,
+      "H20": 12.03125,
+      "H21": 12.046875,
+      "H22": 12.09375,
+      "H23": 12.078125,
+      "H24": 11.828125,
+      "H25": 11.828125,
+      "H26": 11.84375,
+      "H27": 11.859375,
+      "H28": 11.875,
+      "H29": 11.890625,
+      "H30": 11.8125,
+      "H31": 11.8125,
+      "H32": 11.828125,
+      "H33": 11.828125,
+      "H34": 11.984375,
+      "H35": 11.75,
+      "H36": 11.984375,
+      "H37": 12.0,
+      "H38": 11.953125,
+      "H39": 11.96875,
+      "H40": 12.046875,
+      "H41": 12.046875,
+      "H42": 12.140625,
+      "H43": 12.78125,
+      "H44": 11.984375,
+      "H45": 11.96875,
+      "H46": 11.984375,
+      "H47": 12.046875
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H24": 11.828125,
+       "H25": 11.828125,
+       "H26": 11.84375,
+       "H27": 11.859375,
+       "H28": 11.875,
+       "H29": 11.890625
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 3,
+      "on_time_passed": 1,
+      "missed": [],
+      "completion_by_case_s": {
+       "H18": 12.015625,
+       "H19": 11.984375,
+       "H20": 12.03125,
+       "H21": 12.046875,
+       "H22": 12.09375,
+       "H23": 12.078125
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 6,
+      "on_time_passed": 2,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 11.953125,
+       "H13": 11.96875,
+       "H14": 12.78125,
+       "H15": 12.78125,
+       "H16": 12.765625,
+       "H17": 13.140625
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 21,
+      "on_time_passed": 7,
+      "missed": [],
+      "completion_by_case_s": {
+       "H36": 11.984375,
+       "H37": 12.0,
+       "H38": 11.953125,
+       "H39": 11.96875,
+       "H40": 12.046875,
+       "H41": 12.046875,
+       "H42": 12.140625,
+       "H43": 12.78125,
+       "H44": 11.984375,
+       "H45": 11.96875,
+       "H46": 11.984375,
+       "H47": 12.046875
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 36,
+      "on_time_passed": 12,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 11.8125,
+       "H01": 11.8125,
+       "H02": 11.796875,
+       "H03": 11.859375,
+       "H04": 11.796875,
+       "H05": 11.828125,
+       "H06": 11.8125,
+       "H07": 11.828125,
+       "H08": 11.84375,
+       "H09": 11.859375,
+       "H10": 11.828125,
+       "H11": 11.875
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 11.8125,
+       "H31": 11.8125,
+       "H32": 11.828125,
+       "H33": 11.828125,
+       "H34": 11.984375,
+       "H35": 11.75
+      }
+     }
+    },
+    "first_los": {
+     "observed": 144,
+     "earliest_s": 11.59375,
+     "median_s": 11.7734375,
+     "p95_s": 12.625,
+     "worst_s": 12.984375,
+     "paired": 144,
+     "mae_s": 0.0166015625,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.171875,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "ready": {
+     "observed": 144,
+     "earliest_s": 11.65625,
+     "median_s": 11.859375,
+     "p95_s": 12.6875,
+     "worst_s": 13.046875,
+     "paired": 144,
+     "mae_s": 0.024739583333333332,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.1875,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 144,
+     "earliest_s": 11.75,
+     "median_s": 11.953125,
+     "p95_s": 12.78125,
+     "worst_s": 13.140625,
+     "paired": 144,
+     "mae_s": 0.024739583333333332,
+     "p95_abs_error_s": 0.03125,
+     "max_abs_error_s": 0.1875,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "failure_reasons": {}
+   },
+   "J042": {
+    "via": "Admin",
+    "waypoints": [
+     [
+      1224.0,
+      -641.5,
+      -412.0
+     ],
+     [
+      1242.7310795181097,
+      -604.1200871587424,
+      -415.96875
+     ],
+     [
+      1247.9643872992644,
+      -523.0688153098512,
+      -412.0
+     ],
+     [
+      1080.7501220703125,
+      -479.87506103515625,
+      -412.0
+     ],
+     [
+      1116.7501220703125,
+      -244.75006103515625,
+      -412.0
+     ],
+     [
+      1106.3,
+      -31.0,
+      -412.0
+     ],
+     [
+      916.5000610351562,
+      59.49984359741211,
+      -412.0
+     ],
+     [
+      534.0000610351562,
+      -55.000125885009766,
+      -412.0
+     ],
+     [
+      236.0000457763672,
+      28.99983024597168,
+      -412.0
+     ],
+     [
+      101.00000762939453,
+      -332.50006103515625,
+      -412.0
+     ],
+     [
+      -88.5,
+      -387.6250915527344,
+      -412.0
+     ],
+     [
+      -122.54901,
+      -490.99927,
+      -415.96875
+     ]
+    ],
+    "controls": {
+     "Goal": [
+      -122.54901,
+      -490.99927,
+      -415.96875
+     ],
+     "GroundOnly": true,
+     "Guard": true,
+     "Contact": true,
+     "BrakeDistance": 24,
+     "Steps": [
+      {
+       "Radius": 12,
+       "NoJump": true
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 38
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      },
+      {
+       "Climb": false,
+       "JumpDuck": false,
+       "Crouch": false,
+       "Radius": 14
+      }
+     ],
+     "AimHeight": 64,
+     "PrecisionStop": true,
+     "Yaw": 0,
+     "HeadingTicks": 0,
+     "CrouchTicks": 0,
+     "BrakeLag": 0,
+     "SettleTicks": 6
+    },
+    "forecast": {
+     "model": "Stance",
+     "status": "shot_window",
+     "los_s": 11.71875,
+     "threshold_s": 11.8125,
+     "shot_s": 11.90625,
+     "first_point": [
+      -127.32136,
+      -469.17694,
+      -415.96875
+     ],
+     "shot_point": [
+      -128.61043,
+      -485.38034,
+      -415.96875
+     ],
+     "last_waypoint": 11,
+     "ticks": 800,
+     "door_motion": false,
+     "planning": {
+      "los_s": [
+       11.51875,
+       11.91875
+      ],
+      "threshold_s": [
+       11.6125,
+       12.0125
+      ],
+      "shot_s": [
+       11.70625,
+       12.10625
+      ],
+      "margin_s": 0.2,
+      "crosses_budget": []
+     }
+    },
+    "screen": "consistent",
+    "braking": {
+     "tested": 8,
+     "survived": 8,
+     "closed": 0,
+     "active_at_cutoff": 0,
+     "reason": "supported",
+     "rule_validated": true,
+     "conservative_shot_s": 11.90625
+    },
+    "nominal_repeatable": true,
+    "nominal_observed_s": 11.90625,
+    "nominal_shot_point": [
+     -128.64326,
+     -485.42258,
+     -415.96875
+    ],
+    "validation": {
+     "conditions": 48,
+     "passed": 48,
+     "attempts": 144,
+     "successes": 144,
+     "on_time": 96,
+     "on_time_passed": 32,
+     "missed": [],
+     "completion_by_case_s": {
+      "H00": 11.90625,
+      "H01": 11.90625,
+      "H02": 11.90625,
+      "H03": 11.921875,
+      "H04": 11.890625,
+      "H05": 11.921875,
+      "H06": 11.90625,
+      "H07": 11.90625,
+      "H08": 11.90625,
+      "H09": 11.921875,
+      "H10": 11.890625,
+      "H11": 11.9375,
+      "H12": 11.90625,
+      "H13": 11.921875,
+      "H14": 11.921875,
+      "H15": 11.9375,
+      "H16": 11.921875,
+      "H17": 12.078125,
+      "H18": 12.078125,
+      "H19": 12.09375,
+      "H20": 12.109375,
+      "H21": 12.140625,
+      "H22": 12.15625,
+      "H23": 12.1875,
+      "H24": 11.90625,
+      "H25": 11.921875,
+      "H26": 11.9375,
+      "H27": 11.953125,
+      "H28": 11.96875,
+      "H29": 11.984375,
+      "H30": 11.90625,
+      "H31": 11.90625,
+      "H32": 11.890625,
+      "H33": 11.921875,
+      "H34": 11.890625,
+      "H35": 11.84375,
+      "H36": 11.9375,
+      "H37": 11.953125,
+      "H38": 12.0625,
+      "H39": 12.078125,
+      "H40": 12.15625,
+      "H41": 12.109375,
+      "H42": 12.015625,
+      "H43": 11.9375,
+      "H44": 12.109375,
+      "H45": 12.078125,
+      "H46": 12.078125,
+      "H47": 12.140625
+     }
+    },
+    "by_axis": {
+     "brake": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H24": 11.90625,
+       "H25": 11.921875,
+       "H26": 11.9375,
+       "H27": 11.953125,
+       "H28": 11.96875,
+       "H29": 11.984375
+      }
+     },
+     "duck": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 0,
+      "on_time_passed": 0,
+      "missed": [],
+      "completion_by_case_s": {
+       "H18": 12.078125,
+       "H19": 12.09375,
+       "H20": 12.109375,
+       "H21": 12.140625,
+       "H22": 12.15625,
+       "H23": 12.1875
+      }
+     },
+     "heading": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 15,
+      "on_time_passed": 5,
+      "missed": [],
+      "completion_by_case_s": {
+       "H12": 11.90625,
+       "H13": 11.921875,
+       "H14": 11.921875,
+       "H15": 11.9375,
+       "H16": 11.921875,
+       "H17": 12.078125
+      }
+     },
+     "mixed": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 9,
+      "on_time_passed": 3,
+      "missed": [],
+      "completion_by_case_s": {
+       "H36": 11.9375,
+       "H37": 11.953125,
+       "H38": 12.0625,
+       "H39": 12.078125,
+       "H40": 12.15625,
+       "H41": 12.109375,
+       "H42": 12.015625,
+       "H43": 11.9375,
+       "H44": 12.109375,
+       "H45": 12.078125,
+       "H46": 12.078125,
+       "H47": 12.140625
+      }
+     },
+     "origin": {
+      "conditions": 12,
+      "passed": 12,
+      "attempts": 36,
+      "successes": 36,
+      "on_time": 36,
+      "on_time_passed": 12,
+      "missed": [],
+      "completion_by_case_s": {
+       "H00": 11.90625,
+       "H01": 11.90625,
+       "H02": 11.90625,
+       "H03": 11.921875,
+       "H04": 11.890625,
+       "H05": 11.921875,
+       "H06": 11.90625,
+       "H07": 11.90625,
+       "H08": 11.90625,
+       "H09": 11.921875,
+       "H10": 11.890625,
+       "H11": 11.9375
+      }
+     },
+     "state": {
+      "conditions": 6,
+      "passed": 6,
+      "attempts": 18,
+      "successes": 18,
+      "on_time": 18,
+      "on_time_passed": 6,
+      "missed": [],
+      "completion_by_case_s": {
+       "H30": 11.90625,
+       "H31": 11.90625,
+       "H32": 11.890625,
+       "H33": 11.921875,
+       "H34": 11.890625,
+       "H35": 11.84375
+      }
+     }
+    },
+    "first_los": {
+     "observed": 144,
+     "earliest_s": 11.65625,
+     "median_s": 11.734375,
+     "p95_s": 11.953125,
+     "worst_s": 12.0,
+     "paired": 144,
+     "mae_s": 0.0003255208333333333,
+     "p95_abs_error_s": 0.0,
+     "max_abs_error_s": 0.015625,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "ready": {
+     "observed": 144,
+     "earliest_s": 11.75,
+     "median_s": 11.84375,
+     "p95_s": 12.0625,
+     "worst_s": 12.09375,
+     "paired": 144,
+     "mae_s": 0.0003255208333333333,
+     "p95_abs_error_s": 0.0,
+     "max_abs_error_s": 0.015625,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "first_shot": {
+     "observed": 144,
+     "earliest_s": 11.84375,
+     "median_s": 11.9375,
+     "p95_s": 12.15625,
+     "worst_s": 12.1875,
+     "paired": 144,
+     "mae_s": 0.0003255208333333333,
+     "p95_abs_error_s": 0.0,
+     "max_abs_error_s": 0.015625,
+     "within_margin": 144,
+     "false_positives": 0,
+     "false_negatives": 0
+    },
+    "failure_reasons": {}
+   }
+  },
+  "build": "2000955",
+  "origin": [
+   1224.0,
+   -641.5,
+   -412.0
+  ],
+  "target": [
+   -29.0,
+   -933.5,
+   -412.0
+  ],
+  "budget_ticks": 1180,
+  "repeats": 3,
+  "planning_margin_s": 0.2,
+  "deadline_s": 12.0125,
+  "original_objectives": {
+   "theoretical_fastest": "N30",
+   "actual_fastest": "N14",
+   "stability_first": "NB",
+   "theoretical_ties": [
+    "N30"
+   ],
+   "actual_ties": [
+    "N14",
+    "N30"
+   ],
+   "stability_candidate": "NB",
+   "stability_evidence": "replicated"
+  },
+  "timing_study": {
+   "cohort": "T",
+   "objectives": {
+    "theoretical_fastest": "J010",
+    "actual_fastest": "J010",
+    "stability_first": "J010",
+    "theoretical_ties": [
+     "J010"
+    ],
+    "actual_ties": [
+     "J010"
+    ],
+    "stability_candidate": "J010",
+    "stability_evidence": "same_route"
+   },
+   "candidates": {
+    "J010": {
+     "via": "Admin",
+     "waypoints": [
+      [
+       1224.0,
+       -641.5,
+       -412.0
+      ],
+      [
+       1236.7444800572528,
+       -603.7193043057318,
+       -415.96875
+      ],
+      [
+       1241.9777878384075,
+       -522.6680324568406,
+       -412.0
+      ],
+      [
+       1080.7501220703125,
+       -479.87506103515625,
+       -412.0
+      ],
+      [
+       1116.7501220703125,
+       -244.75006103515625,
+       -412.0
+      ],
+      [
+       1106.3,
+       -31.0,
+       -412.0
+      ],
+      [
+       916.5000610351562,
+       59.49984359741211,
+       -412.0
+      ],
+      [
+       534.0000610351562,
+       -55.000125885009766,
+       -412.0
+      ],
+      [
+       236.0000457763672,
+       28.99983024597168,
+       -412.0
+      ],
+      [
+       101.00000762939453,
+       -332.50006103515625,
+       -412.0
+      ],
+      [
+       -88.5,
+       -387.6250915527344,
+       -412.0
+      ],
+      [
+       -116.7817,
+       -520.4528,
+       -415.96875
+      ]
+     ],
+     "controls": {
+      "Goal": [
+       -116.7817,
+       -520.4528,
+       -415.96875
+      ],
+      "GroundOnly": true,
+      "Guard": true,
+      "Contact": true,
+      "BrakeDistance": 24,
+      "Steps": [
+       {
+        "Radius": 18,
+        "NoJump": true
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 12
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 30
+       }
+      ],
+      "AimHeight": 64,
+      "PrecisionStop": true,
+      "Yaw": 0,
+      "HeadingTicks": 0,
+      "CrouchTicks": 0,
+      "BrakeLag": 0,
+      "SettleTicks": 6
+     },
+     "forecast": {
+      "model": "Stance",
+      "status": "shot_window",
+      "los_s": 11.671875,
+      "threshold_s": 11.75,
+      "shot_s": 11.84375,
+      "first_point": [
+       -119.41579,
+       -505.95117,
+       -415.96875
+      ],
+      "shot_point": [
+       -117.01973,
+       -519.82245,
+       -415.96875
+      ],
+      "last_waypoint": 11,
+      "ticks": 796,
+      "door_motion": false,
+      "planning": {
+       "los_s": [
+        11.471875,
+        11.871875
+       ],
+       "threshold_s": [
+        11.55,
+        11.95
+       ],
+       "shot_s": [
+        11.64375,
+        12.04375
+       ],
+       "margin_s": 0.2,
+       "crosses_budget": []
+      }
+     },
+     "screen": "consistent",
+     "braking": {
+      "tested": 8,
+      "survived": 8,
+      "closed": 0,
+      "active_at_cutoff": 0,
+      "reason": "supported",
+      "rule_validated": true,
+      "conservative_shot_s": 11.84375
+     },
+     "nominal_repeatable": true,
+     "nominal_observed_s": 11.8125,
+     "nominal_shot_point": [
+      -117.4761,
+      -519.6791,
+      -415.96875
+     ],
+     "validation": {
+      "conditions": 42,
+      "passed": 42,
+      "attempts": 126,
+      "successes": 126,
+      "on_time": 75,
+      "on_time_passed": 25,
+      "missed": [],
+      "completion_by_case_s": {
+       "T00": 11.859375,
+       "T01": 11.84375,
+       "T02": 11.828125,
+       "T03": 11.796875,
+       "T04": 11.8125,
+       "T05": 11.84375,
+       "T06": 11.875,
+       "T07": 11.828125,
+       "T08": 12.0,
+       "T09": 12.0,
+       "T10": 12.046875,
+       "T11": 12.265625,
+       "T12": 12.765625,
+       "T13": 12.8125,
+       "T14": 12.78125,
+       "T15": 13.15625,
+       "T16": 11.96875,
+       "T17": 12.03125,
+       "T18": 12.046875,
+       "T19": 12.046875,
+       "T20": 12.09375,
+       "T21": 12.125,
+       "T22": 11.8125,
+       "T23": 11.8125,
+       "T24": 11.828125,
+       "T25": 11.84375,
+       "T26": 11.859375,
+       "T27": 11.875,
+       "T28": 11.859375,
+       "T29": 11.8125,
+       "T30": 11.828125,
+       "T31": 11.78125,
+       "T32": 12.0,
+       "T33": 11.984375,
+       "T34": 12.046875,
+       "T35": 12.125,
+       "T36": 12.03125,
+       "T37": 11.875,
+       "T38": 11.984375,
+       "T39": 12.046875,
+       "T40": 12.140625,
+       "T41": 12.203125
+      }
+     },
+     "by_axis": {
+      "brake": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 18,
+       "on_time_passed": 6,
+       "missed": [],
+       "completion_by_case_s": {
+        "T22": 11.8125,
+        "T23": 11.8125,
+        "T24": 11.828125,
+        "T25": 11.84375,
+        "T26": 11.859375,
+        "T27": 11.875
+       }
+      },
+      "duck": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 3,
+       "on_time_passed": 1,
+       "missed": [],
+       "completion_by_case_s": {
+        "T16": 11.96875,
+        "T17": 12.03125,
+        "T18": 12.046875,
+        "T19": 12.046875,
+        "T20": 12.09375,
+        "T21": 12.125
+       }
+      },
+      "heading": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 6,
+       "on_time_passed": 2,
+       "missed": [],
+       "completion_by_case_s": {
+        "T08": 12.0,
+        "T09": 12.0,
+        "T10": 12.046875,
+        "T11": 12.265625,
+        "T12": 12.765625,
+        "T13": 12.8125,
+        "T14": 12.78125,
+        "T15": 13.15625
+       }
+      },
+      "mixed": {
+       "conditions": 10,
+       "passed": 10,
+       "attempts": 30,
+       "successes": 30,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T32": 12.0,
+        "T33": 11.984375,
+        "T34": 12.046875,
+        "T35": 12.125,
+        "T36": 12.03125,
+        "T37": 11.875,
+        "T38": 11.984375,
+        "T39": 12.046875,
+        "T40": 12.140625,
+        "T41": 12.203125
+       }
+      },
+      "origin": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T00": 11.859375,
+        "T01": 11.84375,
+        "T02": 11.828125,
+        "T03": 11.796875,
+        "T04": 11.8125,
+        "T05": 11.84375,
+        "T06": 11.875,
+        "T07": 11.828125
+       }
+      },
+      "state": {
+       "conditions": 4,
+       "passed": 4,
+       "attempts": 12,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T28": 11.859375,
+        "T29": 11.8125,
+        "T30": 11.828125,
+        "T31": 11.78125
+       }
+      }
+     },
+     "first_los": {
+      "observed": 126,
+      "earliest_s": 11.625,
+      "median_s": 11.8125,
+      "p95_s": 12.609375,
+      "worst_s": 13.0,
+      "paired": 126,
+      "mae_s": 0.023809523809523808,
+      "p95_abs_error_s": 0.015625,
+      "max_abs_error_s": 0.515625,
+      "within_margin": 123,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "ready": {
+      "observed": 126,
+      "earliest_s": 11.6875,
+      "median_s": 11.890625,
+      "p95_s": 12.6875,
+      "worst_s": 13.0625,
+      "paired": 126,
+      "mae_s": 0.03273809523809524,
+      "p95_abs_error_s": 0.03125,
+      "max_abs_error_s": 0.53125,
+      "within_margin": 123,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "first_shot": {
+      "observed": 126,
+      "earliest_s": 11.78125,
+      "median_s": 11.984375,
+      "p95_s": 12.78125,
+      "worst_s": 13.15625,
+      "paired": 126,
+      "mae_s": 0.03273809523809524,
+      "p95_abs_error_s": 0.03125,
+      "max_abs_error_s": 0.53125,
+      "within_margin": 123,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "failure_reasons": {}
+    },
+    "J042": {
+     "via": "Admin",
+     "waypoints": [
+      [
+       1224.0,
+       -641.5,
+       -412.0
+      ],
+      [
+       1242.7310795181097,
+       -604.1200871587424,
+       -415.96875
+      ],
+      [
+       1247.9643872992644,
+       -523.0688153098512,
+       -412.0
+      ],
+      [
+       1080.7501220703125,
+       -479.87506103515625,
+       -412.0
+      ],
+      [
+       1116.7501220703125,
+       -244.75006103515625,
+       -412.0
+      ],
+      [
+       1106.3,
+       -31.0,
+       -412.0
+      ],
+      [
+       916.5000610351562,
+       59.49984359741211,
+       -412.0
+      ],
+      [
+       534.0000610351562,
+       -55.000125885009766,
+       -412.0
+      ],
+      [
+       236.0000457763672,
+       28.99983024597168,
+       -412.0
+      ],
+      [
+       101.00000762939453,
+       -332.50006103515625,
+       -412.0
+      ],
+      [
+       -88.5,
+       -387.6250915527344,
+       -412.0
+      ],
+      [
+       -122.54901,
+       -490.99927,
+       -415.96875
+      ]
+     ],
+     "controls": {
+      "Goal": [
+       -122.54901,
+       -490.99927,
+       -415.96875
+      ],
+      "GroundOnly": true,
+      "Guard": true,
+      "Contact": true,
+      "BrakeDistance": 24,
+      "Steps": [
+       {
+        "Radius": 12,
+        "NoJump": true
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 38
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       }
+      ],
+      "AimHeight": 64,
+      "PrecisionStop": true,
+      "Yaw": 0,
+      "HeadingTicks": 0,
+      "CrouchTicks": 0,
+      "BrakeLag": 0,
+      "SettleTicks": 6
+     },
+     "forecast": {
+      "model": "Stance",
+      "status": "shot_window",
+      "los_s": 11.71875,
+      "threshold_s": 11.8125,
+      "shot_s": 11.90625,
+      "first_point": [
+       -127.32136,
+       -469.17694,
+       -415.96875
+      ],
+      "shot_point": [
+       -128.61043,
+       -485.38034,
+       -415.96875
+      ],
+      "last_waypoint": 11,
+      "ticks": 800,
+      "door_motion": false,
+      "planning": {
+       "los_s": [
+        11.51875,
+        11.91875
+       ],
+       "threshold_s": [
+        11.6125,
+        12.0125
+       ],
+       "shot_s": [
+        11.70625,
+        12.10625
+       ],
+       "margin_s": 0.2,
+       "crosses_budget": []
+      }
+     },
+     "screen": "consistent",
+     "braking": {
+      "tested": 8,
+      "survived": 8,
+      "closed": 0,
+      "active_at_cutoff": 0,
+      "reason": "supported",
+      "rule_validated": true,
+      "conservative_shot_s": 11.90625
+     },
+     "nominal_repeatable": true,
+     "nominal_observed_s": 11.90625,
+     "nominal_shot_point": [
+      -128.64326,
+      -485.42258,
+      -415.96875
+     ],
+     "validation": {
+      "conditions": 42,
+      "passed": 42,
+      "attempts": 126,
+      "successes": 126,
+      "on_time": 81,
+      "on_time_passed": 27,
+      "missed": [],
+      "completion_by_case_s": {
+       "T00": 11.921875,
+       "T01": 11.90625,
+       "T02": 11.9375,
+       "T03": 11.890625,
+       "T04": 11.921875,
+       "T05": 11.90625,
+       "T06": 11.921875,
+       "T07": 11.890625,
+       "T08": 11.921875,
+       "T09": 11.921875,
+       "T10": 11.921875,
+       "T11": 11.921875,
+       "T12": 11.921875,
+       "T13": 11.953125,
+       "T14": 11.921875,
+       "T15": 12.078125,
+       "T16": 12.0625,
+       "T17": 12.09375,
+       "T18": 12.109375,
+       "T19": 12.140625,
+       "T20": 12.15625,
+       "T21": 12.1875,
+       "T22": 11.90625,
+       "T23": 11.921875,
+       "T24": 11.9375,
+       "T25": 11.953125,
+       "T26": 11.96875,
+       "T27": 11.984375,
+       "T28": 11.921875,
+       "T29": 11.90625,
+       "T30": 11.9375,
+       "T31": 11.875,
+       "T32": 11.96875,
+       "T33": 12.09375,
+       "T34": 12.109375,
+       "T35": 12.234375,
+       "T36": 12.125,
+       "T37": 11.984375,
+       "T38": 12.109375,
+       "T39": 12.140625,
+       "T40": 12.125,
+       "T41": 12.109375
+      }
+     },
+     "by_axis": {
+      "brake": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 18,
+       "on_time_passed": 6,
+       "missed": [],
+       "completion_by_case_s": {
+        "T22": 11.90625,
+        "T23": 11.921875,
+        "T24": 11.9375,
+        "T25": 11.953125,
+        "T26": 11.96875,
+        "T27": 11.984375
+       }
+      },
+      "duck": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 0,
+       "on_time_passed": 0,
+       "missed": [],
+       "completion_by_case_s": {
+        "T16": 12.0625,
+        "T17": 12.09375,
+        "T18": 12.109375,
+        "T19": 12.140625,
+        "T20": 12.15625,
+        "T21": 12.1875
+       }
+      },
+      "heading": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 21,
+       "on_time_passed": 7,
+       "missed": [],
+       "completion_by_case_s": {
+        "T08": 11.921875,
+        "T09": 11.921875,
+        "T10": 11.921875,
+        "T11": 11.921875,
+        "T12": 11.921875,
+        "T13": 11.953125,
+        "T14": 11.921875,
+        "T15": 12.078125
+       }
+      },
+      "mixed": {
+       "conditions": 10,
+       "passed": 10,
+       "attempts": 30,
+       "successes": 30,
+       "on_time": 6,
+       "on_time_passed": 2,
+       "missed": [],
+       "completion_by_case_s": {
+        "T32": 11.96875,
+        "T33": 12.09375,
+        "T34": 12.109375,
+        "T35": 12.234375,
+        "T36": 12.125,
+        "T37": 11.984375,
+        "T38": 12.109375,
+        "T39": 12.140625,
+        "T40": 12.125,
+        "T41": 12.109375
+       }
+      },
+      "origin": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T00": 11.921875,
+        "T01": 11.90625,
+        "T02": 11.9375,
+        "T03": 11.890625,
+        "T04": 11.921875,
+        "T05": 11.90625,
+        "T06": 11.921875,
+        "T07": 11.890625
+       }
+      },
+      "state": {
+       "conditions": 4,
+       "passed": 4,
+       "attempts": 12,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T28": 11.921875,
+        "T29": 11.90625,
+        "T30": 11.9375,
+        "T31": 11.875
+       }
+      }
+     },
+     "first_los": {
+      "observed": 126,
+      "earliest_s": 11.6875,
+      "median_s": 11.734375,
+      "p95_s": 11.96875,
+      "worst_s": 12.0,
+      "paired": 126,
+      "mae_s": 0.0003720238095238095,
+      "p95_abs_error_s": 0.0,
+      "max_abs_error_s": 0.015625,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "ready": {
+      "observed": 126,
+      "earliest_s": 11.78125,
+      "median_s": 11.8515625,
+      "p95_s": 12.0625,
+      "worst_s": 12.140625,
+      "paired": 126,
+      "mae_s": 0.0003720238095238095,
+      "p95_abs_error_s": 0.0,
+      "max_abs_error_s": 0.015625,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "first_shot": {
+      "observed": 126,
+      "earliest_s": 11.875,
+      "median_s": 11.9453125,
+      "p95_s": 12.15625,
+      "worst_s": 12.234375,
+      "paired": 126,
+      "mae_s": 0.0003720238095238095,
+      "p95_abs_error_s": 0.0,
+      "max_abs_error_s": 0.015625,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "failure_reasons": {}
+    },
+    "J042G14": {
+     "via": "Admin",
+     "waypoints": [
+      [
+       1224.0,
+       -641.5,
+       -412.0
+      ],
+      [
+       1240.7355463644908,
+       -603.9864928744056,
+       -415.96875
+      ],
+      [
+       1245.9688541456455,
+       -522.9352210255144,
+       -412.0
+      ],
+      [
+       1080.7501220703125,
+       -479.87506103515625,
+       -412.0
+      ],
+      [
+       1116.7501220703125,
+       -244.75006103515625,
+       -412.0
+      ],
+      [
+       1106.3,
+       -31.0,
+       -412.0
+      ],
+      [
+       916.5000610351562,
+       59.49984359741211,
+       -412.0
+      ],
+      [
+       534.0000610351562,
+       -55.000125885009766,
+       -412.0
+      ],
+      [
+       236.0000457763672,
+       28.99983024597168,
+       -412.0
+      ],
+      [
+       101.00000762939453,
+       -332.50006103515625,
+       -412.0
+      ],
+      [
+       -88.5,
+       -387.6250915527344,
+       -412.0
+      ],
+      [
+       -122.54901,
+       -490.99927,
+       -415.96875
+      ]
+     ],
+     "controls": {
+      "Goal": [
+       -122.54901,
+       -490.99927,
+       -415.96875
+      ],
+      "GroundOnly": true,
+      "Guard": true,
+      "Contact": true,
+      "BrakeDistance": 24,
+      "Steps": [
+       {
+        "Radius": 12,
+        "NoJump": true
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 38
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       },
+       {
+        "Climb": false,
+        "JumpDuck": false,
+        "Crouch": false,
+        "Radius": 14
+       }
+      ],
+      "AimHeight": 64,
+      "PrecisionStop": true,
+      "Yaw": 0,
+      "HeadingTicks": 0,
+      "CrouchTicks": 0,
+      "BrakeLag": 0,
+      "SettleTicks": 6
+     },
+     "forecast": {
+      "model": "Stance",
+      "status": "shot_window",
+      "los_s": 11.671875,
+      "threshold_s": 11.765625,
+      "shot_s": 11.859375,
+      "first_point": [
+       -127.34682,
+       -469.18787,
+       -415.96875
+      ],
+      "shot_point": [
+       -128.60956,
+       -485.39105,
+       -415.96875
+      ],
+      "last_waypoint": 11,
+      "ticks": 797,
+      "door_motion": false,
+      "planning": {
+       "los_s": [
+        11.471875,
+        11.871875
+       ],
+       "threshold_s": [
+        11.565625,
+        11.965625
+       ],
+       "shot_s": [
+        11.659375,
+        12.059375
+       ],
+       "margin_s": 0.2,
+       "crosses_budget": []
+      }
+     },
+     "screen": "consistent",
+     "braking": {
+      "tested": 8,
+      "survived": 8,
+      "closed": 0,
+      "active_at_cutoff": 0,
+      "reason": "supported",
+      "rule_validated": true,
+      "conservative_shot_s": 11.859375
+     },
+     "nominal_repeatable": true,
+     "nominal_observed_s": 11.890625,
+     "nominal_shot_point": [
+      -128.64223,
+      -485.41962,
+      -415.96875
+     ],
+     "validation": {
+      "conditions": 42,
+      "passed": 42,
+      "attempts": 126,
+      "successes": 126,
+      "on_time": 75,
+      "on_time_passed": 25,
+      "missed": [],
+      "completion_by_case_s": {
+       "T00": 11.90625,
+       "T01": 11.890625,
+       "T02": 11.9375,
+       "T03": 11.875,
+       "T04": 11.890625,
+       "T05": 11.890625,
+       "T06": 11.90625,
+       "T07": 11.875,
+       "T08": 11.90625,
+       "T09": 11.90625,
+       "T10": 11.90625,
+       "T11": 11.921875,
+       "T12": 11.90625,
+       "T13": 12.03125,
+       "T14": 12.03125,
+       "T15": 12.078125,
+       "T16": 12.046875,
+       "T17": 12.078125,
+       "T18": 12.09375,
+       "T19": 12.125,
+       "T20": 12.140625,
+       "T21": 12.171875,
+       "T22": 11.890625,
+       "T23": 11.90625,
+       "T24": 11.921875,
+       "T25": 11.9375,
+       "T26": 11.953125,
+       "T27": 11.96875,
+       "T28": 11.90625,
+       "T29": 11.875,
+       "T30": 11.90625,
+       "T31": 11.859375,
+       "T32": 11.96875,
+       "T33": 12.078125,
+       "T34": 12.09375,
+       "T35": 12.21875,
+       "T36": 12.109375,
+       "T37": 11.96875,
+       "T38": 12.09375,
+       "T39": 12.109375,
+       "T40": 12.09375,
+       "T41": 12.109375
+      }
+     },
+     "by_axis": {
+      "brake": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 18,
+       "on_time_passed": 6,
+       "missed": [],
+       "completion_by_case_s": {
+        "T22": 11.890625,
+        "T23": 11.90625,
+        "T24": 11.921875,
+        "T25": 11.9375,
+        "T26": 11.953125,
+        "T27": 11.96875
+       }
+      },
+      "duck": {
+       "conditions": 6,
+       "passed": 6,
+       "attempts": 18,
+       "successes": 18,
+       "on_time": 0,
+       "on_time_passed": 0,
+       "missed": [],
+       "completion_by_case_s": {
+        "T16": 12.046875,
+        "T17": 12.078125,
+        "T18": 12.09375,
+        "T19": 12.125,
+        "T20": 12.140625,
+        "T21": 12.171875
+       }
+      },
+      "heading": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 15,
+       "on_time_passed": 5,
+       "missed": [],
+       "completion_by_case_s": {
+        "T08": 11.90625,
+        "T09": 11.90625,
+        "T10": 11.90625,
+        "T11": 11.921875,
+        "T12": 11.90625,
+        "T13": 12.03125,
+        "T14": 12.03125,
+        "T15": 12.078125
+       }
+      },
+      "mixed": {
+       "conditions": 10,
+       "passed": 10,
+       "attempts": 30,
+       "successes": 30,
+       "on_time": 6,
+       "on_time_passed": 2,
+       "missed": [],
+       "completion_by_case_s": {
+        "T32": 11.96875,
+        "T33": 12.078125,
+        "T34": 12.09375,
+        "T35": 12.21875,
+        "T36": 12.109375,
+        "T37": 11.96875,
+        "T38": 12.09375,
+        "T39": 12.109375,
+        "T40": 12.09375,
+        "T41": 12.109375
+       }
+      },
+      "origin": {
+       "conditions": 8,
+       "passed": 8,
+       "attempts": 24,
+       "successes": 24,
+       "on_time": 24,
+       "on_time_passed": 8,
+       "missed": [],
+       "completion_by_case_s": {
+        "T00": 11.90625,
+        "T01": 11.890625,
+        "T02": 11.9375,
+        "T03": 11.875,
+        "T04": 11.890625,
+        "T05": 11.890625,
+        "T06": 11.90625,
+        "T07": 11.875
+       }
+      },
+      "state": {
+       "conditions": 4,
+       "passed": 4,
+       "attempts": 12,
+       "successes": 12,
+       "on_time": 12,
+       "on_time_passed": 4,
+       "missed": [],
+       "completion_by_case_s": {
+        "T28": 11.90625,
+        "T29": 11.875,
+        "T30": 11.90625,
+        "T31": 11.859375
+       }
+      }
+     },
+     "first_los": {
+      "observed": 126,
+      "earliest_s": 11.671875,
+      "median_s": 11.7265625,
+      "p95_s": 11.953125,
+      "worst_s": 11.984375,
+      "paired": 126,
+      "mae_s": 0.01711309523809524,
+      "p95_abs_error_s": 0.03125,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "ready": {
+      "observed": 126,
+      "earliest_s": 11.765625,
+      "median_s": 11.8515625,
+      "p95_s": 12.046875,
+      "worst_s": 12.125,
+      "paired": 126,
+      "mae_s": 0.01711309523809524,
+      "p95_abs_error_s": 0.03125,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "first_shot": {
+      "observed": 126,
+      "earliest_s": 11.859375,
+      "median_s": 11.9453125,
+      "p95_s": 12.140625,
+      "worst_s": 12.21875,
+      "paired": 126,
+      "mae_s": 0.01711309523809524,
+      "p95_abs_error_s": 0.03125,
+      "max_abs_error_s": 0.046875,
+      "within_margin": 126,
+      "false_positives": 0,
+      "false_negatives": 0
+     },
+     "failure_reasons": {}
+    }
+   }
+  }
+ }
+}

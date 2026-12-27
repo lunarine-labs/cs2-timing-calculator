@@ -1,0 +1,38 @@
+[
+ {
+  "Key": "de_ancient_extra_0",
+  "Target": [
+   950.6,
+   -1391.9,
+   73.5
+  ],
+  "Axis": 0,
+  "Sign": -1,
+  "U": -440,
+  "W": -192,
+  "Width": 641,
+  "Height": 641,
+  "Density": 16,
+  "Range": 768,
+  "Forward": false,
+  "MinRange": 0
+ },
+ {
+  "Key": "de_ancient_extra_1",
+  "Target": [
+   950.6,
+   -1391.9,
+   55.5
+  ],
+  "Axis": 0,
+  "Sign": -1,
+  "U": -440,
+  "W": -168,
+  "Width": 641,
+  "Height": 641,
+  "Density": 16,
+  "Range": 768,
+  "Forward": false,
+  "MinRange": 0
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "Key": "de_nuke_extra_0",
+  "Target": [
+   1141.0,
+   -388.5,
+   -60.0
+  ],
+  "Axis": 0,
+  "Sign": 1,
+  "U": -112,
+  "W": -240,
+  "Width": 2177,
+  "Height": 1665,
+  "Density": 16,
+  "Range": 896,
+  "Forward": false,
+  "MinRange": 0
+ },
+ {
+  "Key": "de_nuke_extra_1",
+  "Target": [
+   1141.0,
+   -388.5,
+   -78.0
+  ],
+  "Axis": 0,
+  "Sign": 1,
+  "U": -112,
+  "W": -224,
+  "Width": 2177,
+  "Height": 1665,
+  "Density": 16,
+  "Range": 896,
+  "Forward": false,
+  "MinRange": 0
+ }
+]

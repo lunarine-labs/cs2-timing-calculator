@@ -1,0 +1,34 @@
+[
+ {
+  "Key": "de_nuke_0",
+  "Target": [
+   693.9,
+   -825.6,
+   -340.0
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": 32,
+  "W": 256,
+  "Width": 769,
+  "Height": 641,
+  "Density": 16,
+  "Range": 768
+ },
+ {
+  "Key": "de_nuke_1",
+  "Target": [
+   693.9,
+   -825.6,
+   -358.0
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": 32,
+  "W": 272,
+  "Width": 769,
+  "Height": 641,
+  "Density": 16,
+  "Range": 768
+ }
+]

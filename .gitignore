@@ -1,0 +1,37 @@
+# Local map cache, supplied recordings and user exports
+/maps/
+/recordings/
+/exports/
+*.dem
+*.dem.bz2
+*.dem.gz
+*.vpk
+*.mesh
+*.nav
+*.log
+*.zip
+*.7z
+*.rar
+
+# Local builds and environments
+.env
+.env.*
+.venv/
+venv/
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+node_modules/
+*.exe
+*.dll
+*.pdb
+*.whl
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

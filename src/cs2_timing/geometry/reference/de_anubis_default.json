@@ -1,0 +1,36 @@
+[
+ {
+  "Key": "de_anubis_0",
+  "Target": [
+   -1189.5,
+   575.5,
+   64.0
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": 32,
+  "W": -32,
+  "Width": 2561,
+  "Height": 2561,
+  "Density": 64,
+  "Range": 224,
+  "Forward": true
+ },
+ {
+  "Key": "de_anubis_1",
+  "Target": [
+   -1189.5,
+   575.5,
+   46.0
+  ],
+  "Axis": 1,
+  "Sign": 1,
+  "U": 32,
+  "W": 16,
+  "Width": 2561,
+  "Height": 2561,
+  "Density": 64,
+  "Range": 224,
+  "Forward": true
+ }
+]

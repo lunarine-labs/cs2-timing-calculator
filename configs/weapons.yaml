@@ -1,0 +1,237 @@
+# CS2 Weapon Kinematic & Combat Parameters
+# Grounded in Counter-Strike 2 weapons.vdata / Source 2 movement mechanics.
+# Speeds in Hammer units/second (hu/s); times in seconds.
+# Movement constants: sv_accelerate=5.5, sv_friction=5.2, sv_stopspeed=80.0, tick_rate=64
+
+physics:
+  tick_rate: 64.0
+  dt: 0.015625
+  sv_accelerate: 5.5
+  sv_friction: 5.2
+  sv_stopspeed: 80.0
+  sv_airaccelerate: 12.0
+  sv_gravity: 800.0
+  walk_speed_ratio: 0.52
+  crouch_speed_ratio: 0.34
+  accurate_speed_ratio: 0.34
+  eye_height_standing: 64.0
+  eye_height_crouching: 46.0
+  player_radius: 16.0
+  player_height: 72.0
+  human_turn_rate_deg_s: 420.0
+  human_turn_latency_s: 0.065
+
+weapons:
+  knife:
+    slot: melee
+    max_speed: 250.0
+    scoped_speed: 250.0
+    deploy_time: 1.00
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 0.00
+    fire_interval: 0.40
+    recoil_recovery_stand: 0.15
+    effective_range: 64.0
+    body_ttk_armored: 1.20
+    first_shot_lethality: 0.05
+
+  ak47:
+    slot: primary
+    max_speed: 215.0
+    scoped_speed: 215.0
+    deploy_time: 1.00
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 2.43
+    fire_interval: 0.100
+    recoil_recovery_stand: 0.38
+    effective_range: 2200.0
+    body_ttk_armored: 0.30
+    first_shot_lethality: 0.32
+
+  m4a1_silencer:
+    slot: primary
+    max_speed: 225.0
+    scoped_speed: 225.0
+    deploy_time: 1.13
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 3.07
+    fire_interval: 0.100
+    recoil_recovery_stand: 0.34
+    effective_range: 2200.0
+    body_ttk_armored: 0.30
+    first_shot_lethality: 0.24
+
+  m4a4:
+    slot: primary
+    max_speed: 225.0
+    scoped_speed: 225.0
+    deploy_time: 1.13
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 3.07
+    fire_interval: 0.090
+    recoil_recovery_stand: 0.35
+    effective_range: 2100.0
+    body_ttk_armored: 0.36
+    first_shot_lethality: 0.22
+
+  awp:
+    slot: primary
+    max_speed: 200.0
+    scoped_speed: 100.0
+    deploy_time: 1.25
+    scope_time: 0.30
+    unscope_time: 0.08
+    reload_time: 3.67
+    fire_interval: 1.455
+    recoil_recovery_stand: 0.45
+    effective_range: 4000.0
+    body_ttk_armored: 0.05
+    first_shot_lethality: 0.68
+
+  ssg08:
+    slot: primary
+    max_speed: 230.0
+    scoped_speed: 230.0
+    deploy_time: 1.00
+    scope_time: 0.28
+    unscope_time: 0.08
+    reload_time: 3.70
+    fire_interval: 1.250
+    recoil_recovery_stand: 0.35
+    effective_range: 3500.0
+    body_ttk_armored: 1.25
+    first_shot_lethality: 0.34
+
+  galilar:
+    slot: primary
+    max_speed: 215.0
+    scoped_speed: 215.0
+    deploy_time: 1.10
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 3.03
+    fire_interval: 0.090
+    recoil_recovery_stand: 0.36
+    effective_range: 1800.0
+    body_ttk_armored: 0.36
+    first_shot_lethality: 0.19
+
+  famas:
+    slot: primary
+    max_speed: 220.0
+    scoped_speed: 220.0
+    deploy_time: 1.05
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 3.30
+    fire_interval: 0.090
+    recoil_recovery_stand: 0.35
+    effective_range: 1700.0
+    body_ttk_armored: 0.36
+    first_shot_lethality: 0.18
+
+  mp9:
+    slot: primary
+    max_speed: 240.0
+    scoped_speed: 240.0
+    deploy_time: 1.17
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 2.13
+    fire_interval: 0.070
+    recoil_recovery_stand: 0.28
+    effective_range: 1100.0
+    body_ttk_armored: 0.42
+    first_shot_lethality: 0.14
+
+  mac10:
+    slot: primary
+    max_speed: 240.0
+    scoped_speed: 240.0
+    deploy_time: 1.00
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 2.57
+    fire_interval: 0.075
+    recoil_recovery_stand: 0.28
+    effective_range: 1000.0
+    body_ttk_armored: 0.45
+    first_shot_lethality: 0.13
+
+  deagle:
+    slot: secondary
+    max_speed: 230.0
+    scoped_speed: 230.0
+    deploy_time: 1.00
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 2.20
+    fire_interval: 0.225
+    recoil_recovery_stand: 0.65
+    effective_range: 2000.0
+    body_ttk_armored: 0.45
+    first_shot_lethality: 0.28
+
+  usp_silencer:
+    slot: secondary
+    max_speed: 240.0
+    scoped_speed: 240.0
+    deploy_time: 1.00
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 2.17
+    fire_interval: 0.170
+    recoil_recovery_stand: 0.32
+    effective_range: 1600.0
+    body_ttk_armored: 0.85
+    first_shot_lethality: 0.20
+
+  glock:
+    slot: secondary
+    max_speed: 240.0
+    scoped_speed: 240.0
+    deploy_time: 1.10
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 2.27
+    fire_interval: 0.150
+    recoil_recovery_stand: 0.30
+    effective_range: 1300.0
+    body_ttk_armored: 0.90
+    first_shot_lethality: 0.16
+
+  flashbang:
+    slot: utility
+    max_speed: 245.0
+    scoped_speed: 245.0
+    deploy_time: 0.62
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 0.00
+    fire_interval: 0.40
+    recoil_recovery_stand: 0.00
+    effective_range: 1500.0
+    body_ttk_armored: 99.0
+    first_shot_lethality: 0.00
+    fuse_time: 1.45
+    pin_pull_time: 0.20
+
+  smokegrenade:
+    slot: utility
+    max_speed: 245.0
+    scoped_speed: 245.0
+    deploy_time: 0.62
+    scope_time: 0.00
+    unscope_time: 0.00
+    reload_time: 0.00
+    fire_interval: 0.40
+    recoil_recovery_stand: 0.00
+    effective_range: 1600.0
+    body_ttk_armored: 99.0
+    first_shot_lethality: 0.00
+    fuse_time: 1.60
+    pin_pull_time: 0.20
