@@ -67,6 +67,7 @@ $demo = ".\match.dem"
 | `prediction.answer.model` | 所选动作路线的到点、首见、就绪、瞄准和模拟首枪机会 |
 | `prediction.answer.fastest_los` | 所搜候选中预计最早获得枪线的路线 |
 | `prediction.answer.observation` | 仅在严格匹配条件下出现的历史专服证据 |
+| `prediction.answer.jump_uncertainty` | 若落地后再跳的参考范围。取自独立实验，无法说明录像里的玩家是否再跳，不改变预测 Tick |
 | `prediction.timeline`、`prediction.candidates` | V1 原动作时间线及候选数据 |
 | `estimated_demo_ticks` | 模型所选路线对应的预测回放位置 |
 | `recorded_next_gunfire` | 实录中的下一次本人枪械开火，目标未知。未读到时为空 |

@@ -1,6 +1,6 @@
 # Data and third-party software
 
-The calculator code is distributed under the [MIT license](LICENSE). This project is independent of Valve.
+The project's own work in v1.0.2 is source-available under the [MIT + NO CLAUDE License, MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). The [v1.0.1 release](https://github.com/lunarine-labs/cs2-timing-calculator/blob/v1.0.1/LICENSE) retains its original MIT grant. Third-party software, data and trademarks remain subject to their respective terms. This project is independent of Valve.
 
 ## Map inputs
 
@@ -14,6 +14,12 @@ from their own licensed copy of Counter-Strike 2.
 Map setup reads an existing cache or downloads three pinned artifacts from [Awpy Data, build 2000955](https://github.com/pnxenopoulos/awpy-data/releases/tag/2000955). The map inputs remain subject to [the upstream game asset notice](https://github.com/pnxenopoulos/awpy-data#licensing). The cover is an illustration. The screenshot shows the tool's own visualization.
 
 The parameter bank contains aggregate statistics. Route records and visibility samples are measurements made for the calculator. Match recordings and raw player histories are not bundled.
+
+## Re-jump measurements
+
+The calculator groups measured percentages from the two published tables in [zer0k-z, Bunnyhopping in CS2](https://github.com/zer0k-z/cs2-movement-issue-bhop/blob/58e80d1f462dcf31d14ca7b02847e72b3cb421bc/README.md#in-game-verification). The final 2 hu durations use the [constant-gravity derivation](https://github.com/zer0k-z/cs2-movement-issue-bhop/blob/58e80d1f462dcf31d14ca7b02847e72b3cb421bc/appendix.md#time-spent-in-the-last-2-units). The author’s work is separate from this project's license. No external code or figures from the study are bundled.
+
+The five crossing-time ranges come from the calculator project's own 60 dedicated-server trials on Mirage. They were measured independently of the published percentages.
 
 ## Windows runtime
 

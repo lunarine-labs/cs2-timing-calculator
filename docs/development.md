@@ -1,10 +1,10 @@
 # 源码运行与复验
 
-Windows 用户直接使用 [v1.0.1 便携版](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.1) 即可。以下步骤供需要检查或复现计算结果的用户使用。
+Windows 用户直接使用 [v1.0.2 便携版](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.2) 即可。以下步骤供需要检查或复现计算结果的用户使用。
 
 ## 从源码启动
 
-在项目根目录运行。以下命令使用 PowerShell 和 Python 3.12，无需激活虚拟环境。内核 Python 包的版本为 1.0.0。桌面界面、Demo 读取和测试脚本随源码提供。
+在项目根目录运行。以下命令使用 PowerShell 和 Python 3.12，无需激活虚拟环境。Python 发行包、桌面界面和 Demo 入口为 1.0.2。计时内核保留 1.0.0，仍由 `cs2calc --version`、UI 配置和 Demo 结果中的 `calculator.version` 报告。
 
 ```powershell
 py -3.12 -m venv .venv
@@ -34,6 +34,7 @@ $env:AWPY_DATA_DIR = (Resolve-Path .\maps).Path
 - 42 组中，14 组命中可重复的固定控制记录，4 组命中经复测的替代控制，24 组使用模拟依据。保留被拒绝的候选。普通查询与 `--include-motion` 扩展查询各运行一遍，`answer` 必须一致。
 - [固定事件核对](../scripts/v1_events.py)从两份精简记录中重建首见、就绪和开枪事件。测试核验原始试次编号与重复次数，包括全部失败的路线。精简记录只保留复验所需字段。这里没有原始服务器日志或比赛录像。
 - `calc_latency_ms` 是本机执行查询的耗时，随电脑和缓存而变化。核对游戏时间时比较其他字段。所有游戏时刻以所选初态为零点，单位为秒，Demo 的绝对 Tick 另列。
+- [落地再跳测试](../tests/test_jump_uncertainty.py)根据 [60 条精简专服记录](../tests/fixtures/rejump.csv)重算五个测距点的耗时范围，再检查不同装备、姿态、无效路线、旧 JSON 和临界截止时间。[方法与适用范围](rejump.md)
 
 要进行实际浏览器交互测试，先安装 Node.js 和 `playwright-core`，并提供本机 Edge 或 Chrome 的路径。打开一个独立终端运行下面的本地服务。
 

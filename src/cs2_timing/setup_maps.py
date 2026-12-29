@@ -40,7 +40,7 @@ def acquire(name: str, source: Path | None) -> bytes:
     size, digest = MANIFEST["archives"][name]
     if source is None:
         print(f"Downloading {name} ({size / 1e6:.1f} MB) ...", file=sys.stderr, flush=True)
-        request = urllib.request.Request(BASE_URL + name, headers={"User-Agent": "CS2-Timing-Calculator/1.0.1"})
+        request = urllib.request.Request(BASE_URL + name, headers={"User-Agent": "CS2-Timing-Calculator/1.0.2"})
         with urllib.request.urlopen(request, timeout=60) as response:
             if not response.geturl().startswith("https://"):
                 raise ValueError("Refusing an insecure download.")

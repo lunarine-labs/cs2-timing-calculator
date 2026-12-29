@@ -7,6 +7,7 @@ from pathlib import Path
 from statistics import fmean, median
 
 from .evidence import BUILD, fingerprint
+from .jump_uncertainty import jump_uncertainty
 from .param_bank import SUFFICIENT_N
 from .robustness import quantile
 from .schema import (
@@ -350,4 +351,6 @@ def summarize(r: AtlasResult, empirical_status: str, *, snapped=False, full_relo
         if candidate.selected:
             answer.warnings.extend(candidate.constraints)
     answer.deadline = _deadline(r, answer, records)
+    if model:
+        answer.jump_uncertainty = jump_uncertainty(r)
     return answer

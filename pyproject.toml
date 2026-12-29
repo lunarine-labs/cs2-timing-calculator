@@ -4,10 +4,10 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cs2-timing-engine"
-version = "1.0.0"
-description = "Offline CS2 movement, sightline and shot timing with matched dedicated-server evidence."
+version = "1.0.2"
+description = "Compare CS2 routes, first sightlines and shot timing with matched server evidence and conditional re-jump ranges."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 license-files = ["LICENSE", "THIRD_PARTY.md", "licenses/*.txt"]
 requires-python = ">=3.11"
 authors = [{ name = "CS2 Timing Engine Contributors" }]

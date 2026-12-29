@@ -15,7 +15,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-PRODUCT = "CS2-Timing-Calculator-1.0.1-win64"
+PRODUCT = "CS2-Timing-Calculator-1.0.2-win64"
 PYTHON = "3.12.13"
 
 
@@ -98,7 +98,8 @@ def build(parent: Path, core: Path, demo: Path) -> Path:
     ]:
         shutil.copyfile(ROOT / src, out / dest)
     meta = json.loads((engine / "map_assets.json").read_bytes())
-    versions = {"product": "1.0.1", "engine": "1.0.0", "maps": meta["maps"], "build": meta["build"],
+    versions = {"product": "1.0.2", "engine": "1.0.0", "license": "LicenseRef-MITNC-1.0",
+                "maps": meta["maps"], "build": meta["build"],
                 "python": PYTHON, "packages": packages, "demo": extra}
     (out / "versions.json").write_bytes((json.dumps(versions, sort_keys=True, indent=2) + "\n").encode())
     csc = Path(os.environ["WINDIR"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"

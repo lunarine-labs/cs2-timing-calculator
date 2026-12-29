@@ -9,6 +9,8 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 from cs2_timing.types import Vec3
 
+from .jump_uncertainty import JumpUncertainty
+
 
 class AtlasQuery(BaseModel):
     """Input query for Timing Atlas action timing calculation."""
@@ -440,6 +442,7 @@ class CalculationAnswer(BaseModel):
     observation: ServerObservation | None = None
     deadline: DeadlineResult | None = None
     warnings: list[str] = Field(default_factory=list)
+    jump_uncertainty: JumpUncertainty | None = None
 
 
 class AtlasResult(BaseModel):

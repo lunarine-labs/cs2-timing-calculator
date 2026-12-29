@@ -1,4 +1,6 @@
-# CS2 Timing Calculator 1.0.0
+# CS2 Timing Calculator 1.0.2
+
+计时内核保持 1.0.0，`cs2calc --version` 返回内核版本。桌面发行版、Demo 入口和 Python 发行包版本为 1.0.2。
 
 在 Windows 64 位系统上解压完整目录，在该目录打开 PowerShell。便携版带有 Python 运行时、配置、参数库和实测摘要。首次查询会复用本机已有的匹配地图缓存，或从 GitHub 下载约 55 MB 的地图数据。完成校验后，查询可以离线运行。保留目录结构即可整体移动。
 
@@ -66,6 +68,7 @@
 | `answer.observation` | 固定输入中通过复测且首枪最早的归档控制，含试验编号、控制方式、次数、实测值。prediction 与 measured_minus_prediction 只比较同一控制下定义可比的事件。 |
 | `answer.observation.perturbations` | 有 Phase 9 主验收时才提供。时间均值和分位数只统计成功首枪，覆盖时间将全部条件计入分母。固定起点三次实测没有被算作扰动分布。 |
 | `answer.deadline` | event、basis、via 和 trial 标明判断依据，meets_deadline 表示按时与否，slack_s 保留带符号余量。若按首见判断，实测路线按首次可见排序。 |
+| `answer.jump_uncertainty` | 若推荐路线有跳跃或落差，列出玩家选择再跳时的参考范围。`study` 给出按落速和输入间隔分组的实测比例。`timing` 仅在有对应装备及姿态的参考数据时给出各距离的耗时和相对最快样本的差值，单位为秒。`route_error_s` 为 null 表示本路线误差未知，`included_in_total` 为 false。 |
 | `inputs`、`candidates`、`timeline` | 归一化后的输入、候选及拒绝原因、原动作图的顺序和并行关系。理论动作图失败时不伪造替代路线的细分动作，改看实测事件。 |
 | 顶层 `status`、`theoretical_min_s`、`ready_to_fire_s` | 为兼容旧程序保留，分别表示原解析控制器状态、所选动作图关键路径耗时和含瞄准的完成时间。到达时间另看 model.arrival_s。不能将这些值与另一控制器的实测相减。 |
 | `calibration`、`answer.empirical_status` | 原有参数库按照移动耗时比例估算解析动作总时间。L3 以上才匹配同地图、目标、动作、武器类别与距离档，L4 再匹配地形。5–24 条只发均值，至少 25 条才发 P50、P90。未匹配、过粗、移动段不足 50 hu 或模型移动时间超出 0.15–12 s 的不出估算。类别汇总包含不同初态和控制，旧 rifle 组也混有部分其他武器。样本数代表历史类别支持量，不代表该路线实测次数。 |

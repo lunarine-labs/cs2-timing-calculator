@@ -1244,6 +1244,22 @@ kbd {
 .data summary .i-down {
   margin-left: 1px;
 }
+.jump .link {
+  margin-top: 12px;
+}
+.fall-time {
+  display: block;
+  font-size: 11px;
+  margin-top: 3px;
+  color: var(--muted);
+}
+.jump-rates {
+  margin: 8px 0;
+}
+.jump-rates td,
+.jump-rates th {
+  padding: 6px 4px;
+}
 .return,
 .evidence-button,
 .deadline {

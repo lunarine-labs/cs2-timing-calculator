@@ -245,6 +245,55 @@ function empirical(d) {
     ${note('按历史同类移动样本估算动作耗时。仅在地图、动作、距离等条件匹配时提供，至少 5 条给出均值，至少 25 条给出分位数。')}
     </details>`;
 }
+function jumpReference(u) {
+  if (!u) return '';
+  const t = u.timing;
+  const times = t
+    ? note(
+        `Mirage 专服，持 AK-47 站姿持续前进。对比 ${num(t.conditions, 0)} 种再跳时机，每种 ${num(t.repeats, 0)} 次。下表为相对各距离最快样本多用的时间。`
+      ) +
+      t.crossings
+        .map((c) => row(`落地后前进 ${num(c.distance_hu, 0)} hu`, `0–${num(c.extra_s[1] * 1000, 1)} ms`))
+        .join('')
+    : note('当前装备或移动方式缺少对应的再跳耗时样本。');
+  return `<details class="part data jump"><summary>${icon('info')}可能误差<span>若落地后再跳</span>${icon('down')}</summary>
+    ${times}
+    ${note(t ? '各行从同一落点起算，不能累加。整条路线的误差未知，未计入总时间或截止判断。' : '路线有跳跃或落差，是否再跳取决于操作。保速率未计入总时间或截止判断。')}
+    <button class="link" data-do="jump">查看落速与输入间隔的影响 ${icon('right')}</button></details>`;
+}
+function jumpStudy(u) {
+  const s = u.study;
+  const pct = (v) => v.map((x) => num(x, 1)).join('–') + '%';
+  const setting = (b) =>
+    b.points.map(Number).join(' / ') +
+    (b.last_two_hu_ms
+      ? `<small class="fall-time">末段 ${b.last_two_hu_ms.map((v) => num(v, 1)).join('–')} ms</small>`
+      : '');
+  const rates = (title, key, bands) =>
+    `<h3>${title}</h3><table class="jump-rates"><thead><tr><th>${key}</th><th>完美连跳</th><th>保速（含恢复）</th></tr></thead>
+      <tbody>${bands.map((b) => `<tr><td>${setting(b)}</td><td>${pct(b.perfect_pct)}</td><td>${pct(b.retained_pct)}</td></tr>`).join('')}</tbody></table>`;
+  return (
+    `<p class="muted">zer0k-z 平地实验，水平速度 ${Number(s.horizontal_hu_s)} hu/s。比例取所列档位的实测范围。末段为落地前最后 2 hu 的理论用时，不代表额外延迟。</p>` +
+    rates(
+      `固定输入间隔 ${Number(s.fixed_gap_ms)} ms · 每档 ${Number(s.n_per_fall)} 次`,
+      '落速 (hu/s)',
+      s.by_fall_hu_s
+    ) +
+    rates(
+      `固定落速约 ${Number(s.approx_fall_hu_s)} hu/s · 每档 ${Number(s.n_per_gap)} 次`,
+      '跳跃输入间隔 (ms)',
+      s.by_gap_ms
+    ) +
+    note(
+      '保速包含完美连跳和恢复水平速度两种情况。后者可能损失跳高。保速率无法换算成路线成功率或时间误差。'
+    ) +
+    (u.timing
+      ? note(
+          `耗时差取自 Mirage 专服 Build ${esc(u.timing.build)}，每秒 ${Number(u.timing.tick_hz)} Tick。第二跳指令在接地后 ${u.timing.delay_ticks.map(Number).join('–')} Tick 发出。`
+        )
+      : '')
+  );
+}
 function header(type) {
   const [tone, title] = {
     model: ['blue', '模拟预测'],
@@ -316,7 +365,7 @@ function content(d, s, r) {
   }
   if (!measured || !m) out += routeList(d, s);
   if (!preview) {
-    if (!measured) out += empirical(d);
+    if (!measured) out += empirical(d) + jumpReference(a.jump_uncertainty);
     const alerts = a.warnings.filter(
       (w) =>
         w !== 'shot_requires_continued_visibility_and_ground_contact' &&
@@ -416,6 +465,7 @@ export class Report {
         if (b.dataset.do === 'all') modal('全部候选路线', routeList(d, this.selected, true));
         if (b.dataset.do === 'time') modal('动作分解', timeTable(d));
         if (b.dataset.do === 'evidence') modal('专服实测记录', detailEvents(d.answer.observation));
+        if (b.dataset.do === 'jump') modal('落地再跳的保速率', jumpStudy(d.answer.jump_uncertainty));
       });
   }
   render(d, select = levelOf(d.answer)) {

@@ -1,6 +1,8 @@
-# CS2 Timing Calculator 1.0.1
+# CS2 Timing Calculator 1.0.2
 
 完整解压到可写目录，双击 **CS2 Timing Calculator.exe**。连接地图起点和终点，设置武器、姿态、朝向和初速度，就能比较到点、首次可见、射击就绪与首枪时间。计算器内核为 1.0.0。
+
+从 1.0.1 升级时，请解压到新目录，保留旧版。若要复用旧目录的地图，可在首次运行前将原来的 `maps` 文件夹复制到新目录。程序会重新校验版本和文件完整性。
 
 ## 首次运行
 
@@ -19,6 +21,8 @@
 
 选择 Mirage，起点 Stairs，目标 BombsiteB，保持默认 AK-47、站立静止、朝向 0°、反向急停。设截止时间 17.6 秒。固定输入三次专服首枪的中位数为 17.516 秒。更换起点和操作时机后，48 组独立测试中只有 30 组每次都赶得上。
 
+要查看 1.0.2 新增的 **可能误差**，选择 Mirage 的 Apartments → Jungle，持 AK-47 站立移动，展开模拟路线下的「可能误差」。不同测距点共用同一落点，不能累加。参考区间不改变计时、选路和截止判断。
+
 也可以直接在终端运行
 
 ```powershell
@@ -32,4 +36,6 @@
 
 首次可见、射击就绪、模拟开枪机会、历史专服扣弹和 Demo 中实际开火各有不同含义。首枪不保证命中，模型没有预测对手的后续移动。
 
-[项目主页](https://github.com/lunarine-labs/cs2-timing-calculator) · [版本下载](https://github.com/lunarine-labs/cs2-timing-calculator/releases) · [第三方说明](https://github.com/lunarine-labs/cs2-timing-calculator/blob/v1.0.1/THIRD_PARTY.md)
+本版项目自有内容采用源码可见许可 [MIT + NO CLAUDE（MITNC-1.0）](https://github.com/lunarine-labs/cs2-timing-calculator/blob/v1.0.2/LICENSE)，标识为 `LicenseRef-MITNC-1.0`。第 2 条列明 Anthropic 及其他被排除方。v1.0.1 已有的 MIT 授权和第三方原有许可保留。
+
+[项目主页](https://github.com/lunarine-labs/cs2-timing-calculator) · [版本下载](https://github.com/lunarine-labs/cs2-timing-calculator/releases) · [再跳实验](https://github.com/lunarine-labs/cs2-timing-calculator/blob/v1.0.2/docs/rejump.md) · [第三方说明](https://github.com/lunarine-labs/cs2-timing-calculator/blob/v1.0.2/THIRD_PARTY.md)

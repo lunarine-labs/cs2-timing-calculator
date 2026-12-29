@@ -1,10 +1,16 @@
 ![CS2 Timing Calculator · Routes, sightlines, timing](docs/cover.jpg)
 
-**从地图上的两个点，或一帧 CS2 Demo 开始，算出多久能到、多久能看到目标、多久能开出第一枪。**
+# CS2 Timing Calculator
 
-[**下载 Windows x64 · v1.0.1**](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/v1.0.1/CS2-Timing-Calculator-1.0.1-win64.zip) · [版本说明与校验值](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.1) · [地图操作](calculator_ui/usage.md) · [Demo 用法](calculator_demo/usage.md) · [命令行与 JSON](docs/commands.md)
+**从地图上选两个点，或从本地 Demo 的一帧出发，比较哪条路先到、哪一刻能看见目标、急停后多久有机会开出第一枪。**
 
-CS2 Timing Calculator compares movement routes, first sightlines and shot timing on seven maps. Start from two map positions or a tick in a local demo. The Windows app runs offline after map setup. [English quick start](docs/english.md)
+[**下载 Windows x64 · v1.0.2**](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/v1.0.2/CS2-Timing-Calculator-1.0.2-win64.zip) · [版本说明与校验值](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.2) · [地图操作](calculator_ui/usage.md) · [Demo 用法](calculator_demo/usage.md) · [命令行与 JSON](docs/commands.md)
+
+支持七张地图。首次准备好地图后即可离线计算，无需启动 CS2。可以指定支援截止时间，查看还剩多少余量。匹配到历史专服记录时，界面会把实测与模拟分开列出。
+
+**v1.0.2 新增「可能误差」**　查看落地后再跳对耗时的影响。原有计时、选路和截止判断保持不变。[数据和复算方法](docs/rejump.md) · [源码可见许可 MITNC-1.0](LICENSE)
+
+Compare routes, first sightlines and shot timing on seven CS2 maps. Start from map positions or a local demo tick. Runs offline after map setup. [English quick start](docs/english.md)
 
 ## 从 Mirage 的 Stairs 起步，17.6 秒内来得及朝 B 点开枪吗？
 
@@ -20,6 +26,14 @@ CS2 Timing Calculator compares movement routes, first sightlines and shot timing
 | 历史 CS2 专服实测 | 17.422 s | 17.422 s | 17.516 s |
 
 图中绿色虚线连接实测控制航点，橙色虚线从首枪位置指向目标。模拟首枪代表满足模型条件后的一次开枪机会。专服首枪由武器扣弹等记录确认，不代表命中。换成其他起点、朝向或武器，系统会重新检查这份证据是否适用。
+
+## 落地再跳，慢一拍能差多少？
+
+选择 Mirage **Apartments → Jungle（B 二楼 → 丛林）**，持 AK-47 站立移动。在模拟路线的「经验时间」下方展开 **可能误差**。点「查看落速与输入间隔的影响」还可以看到不同条件下的保速率。
+
+![Mirage 从 B 二楼到丛林。右侧列出落地后再跳时，前进不同距离相对最快样本多用的时间](docs/rejump.png)
+
+在 Mirage 专服的 60 次测试中，从同一落点前进 **64 hu**，最快用时 312.5 毫秒，最慢 421.875 毫秒，相差约 **109.4 毫秒**。hu 是地图距离单位。五行数据从同一落点量起，不能累加。是否再跳取决于玩家操作，整条路线的时间误差仍未知。其他武器或姿态缺少对应耗时样本时，只展示机制参考。
 
 ## 开始使用
 
@@ -39,10 +53,11 @@ CS2 Timing Calculator compares movement routes, first sightlines and shot timing
 
 工具在本地读取玩家的位置、武器和视角，用相邻 Tick 的位置差估计初速度。目标玩家固定在所选帧。录像中下一次开火会单独列出，但无法据此确定玩家当时打的是谁。录像无需上传。
 
-如果只想复现上面的 Mirage 例子，可以直接运行
+这两条命令分别复现上面的支援截止和落地再跳示例。
 
 ```powershell
 .\cs2calc.cmd --map de_mirage --start Stairs --end BombsiteB --weapon ak47 --deadline 17.6
+.\cs2calc.cmd --map de_mirage --start Apartments --end Jungle --weapon ak47
 ```
 
 ## 结果有多大把握？
@@ -51,8 +66,14 @@ CS2 Timing Calculator compares movement routes, first sightlines and shot timing
 - **经验估计**来自条件匹配的历史统计。匹配过粗或样本不足时不提供估计，满足条件且至少有 25 条样本才显示 P50、P90。样本数不能当作这条具体路线的实测次数。
 - **专服实测**只在条件匹配时引用。随附的 42 组历史查询中，18 组能匹配重复专服记录，另 24 组只给模拟依据。这是回归用例的覆盖范围，不能推算任意点位的准确率。
 
-桌面版与 Demo 入口为 **1.0.1**，计算内核为 **1.0.0**。工具不预测对手后续走位、人的反应时间、动态烟雾或命中概率。
+桌面版与 Demo 入口为 **1.0.2**，计算内核为 **1.0.0**。工具不预测对手后续走位、人的反应时间、动态烟雾或命中概率。
 
-[从源码运行与复验](docs/development.md) · [第三方软件与地图来源](THIRD_PARTY.md) · [MIT 许可](LICENSE)
+[从源码运行与复验](docs/development.md) · [第三方软件与地图来源](THIRD_PARTY.md) · [SHA-256 校验文件](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/v1.0.2/SHA256SUMS.txt)
 
-<sub>封面为示意插画。第二张图为应用实际截图。独立社区工具，与 Valve 无隶属关系。</sub>
+## 许可
+
+从 v1.0.2 起，项目自有内容采用源码可见许可 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，标识为 `LicenseRef-MITNC-1.0`。第 2 条排除 Anthropic 及条款指定的关联方、代表其行事的人员和相关系统。独立用户可按条款为自己的用途选择工具。分发时须保留许可要求的声明及排除条款。
+
+此前按 [v1.0.1 的 MIT 许可](https://github.com/lunarine-labs/cs2-timing-calculator/blob/v1.0.1/LICENSE) 获得的授权继续有效。第三方软件和数据保留各自的许可及署名。本版采用[固定版原文](https://github.com/the-shop/mitnc/blob/5230ebdd3ca877695d18482a0c079fd1074df595/LICENSE)，仅填写项目版权署名。
+
+<sub>封面为示意插画，其余界面图为实际运行截图。独立社区工具，与 Valve 无隶属关系。</sub>

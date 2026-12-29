@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from rich.table import Table
 
+from .jump_uncertainty import FallBand, JumpUncertainty
 from .schema import AtlasResult
 
 
@@ -47,6 +48,48 @@ WARN = {
     "jump_up": "跳跃",
     "crouch_tunnel": "低矮通道",
 }
+
+
+def _jump_reference(console, u: JumpUncertainty, brief: bool):
+    console.print("[bold]可能误差 · 若落地后再跳[/]  仅供参考，未计入总时间和截止判断")
+    timing = u.timing
+    if timing:
+        console.print(
+            f"Mirage 专服 · AK-47 站姿持续前进 · {timing.conditions} 种再跳时机 × {timing.repeats} 次"
+        )
+        # Match JS toFixed(1) for the 31.25 ms tie at 16 hu.
+        spans = "  ".join(
+            f"{c.distance_hu} hu  0–{int(c.extra_s[1] * 10000 + 0.5) / 10:.1f} ms"
+            for c in timing.crossings
+        )
+        console.print("从同一落点起算，相对各距离最快样本的额外耗时（不可累加）  " + spans)
+    else:
+        console.print("当前装备或移动方式缺少对应的再跳耗时样本。")
+    if brief:
+        return
+    s = u.study
+    console.print(
+        f"zer0k-z 平地实验 · 水平速度 {s.horizontal_hu_s} hu/s · 比例取各采样点实测范围"
+    )
+    for label, setting, bands in (
+        ("落速 (hu/s)", f"输入间隔 {s.fixed_gap_ms:g} ms，每档 {s.n_per_fall} 次", s.by_fall_hu_s),
+        ("跳跃输入间隔 (ms)", f"落速约 {s.approx_fall_hu_s} hu/s，每档 {s.n_per_gap} 次", s.by_gap_ms),
+    ):
+        table = Table(label, "完美连跳", "保速（含恢复）", title=setting)
+        if isinstance(bands[0], FallBand):
+            table.add_column("末段 2 hu 理论用时")
+        for b in bands:
+            cells = [
+                " / ".join(f"{v:g}" for v in b.points),
+                "–".join(f"{p:.1f}" for p in b.perfect_pct) + "%",
+                "–".join(f"{p:.1f}" for p in b.retained_pct) + "%",
+            ]
+            if isinstance(b, FallBand):
+                cells.append("–".join(f"{t:.1f}" for t in b.last_two_hu_ms) + " ms")
+            table.add_row(*cells)
+        console.print(table)
+    console.print("末段用时表示落地前最后 2 hu 需要多久，不代表额外延迟。")
+    console.print("恢复水平速度仍可能损失跳高。保速率无法换算为本路线的成功率或时间误差。")
 
 
 def print_answer(console, r: AtlasResult, *, brief=False):
@@ -160,6 +203,8 @@ def print_answer(console, r: AtlasResult, *, brief=False):
         )
         if d.conditions:
             console.print(f"扰动组按时重复完成 {d.repeatable_conditions_by_deadline}/{d.conditions} 个条件")
+    if a.jump_uncertainty:
+        _jump_reference(console, a.jump_uncertainty, brief)
     if a.warnings:
         console.print("[yellow]注意  " + "，".join(WARN.get(w, w) for w in a.warnings) + "[/]")
     if brief or not model:

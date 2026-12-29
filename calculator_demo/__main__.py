@@ -37,7 +37,7 @@ def parser():
         description="从 CS2 Demo 的指定时刻调用离线 V1 计算器。只给文件时列出选手和回合。",
         epilog="例  cs2demo match.dem --tick 85997 --player ay0k --target karnez",
     )
-    p.add_argument("--version", action="version", version="CS2 Demo 1.0.1 · Timing Calculator V1.0.0")
+    p.add_argument("--version", action="version", version="CS2 Demo 1.0.2 · Timing Calculator V1.0.0")
     p.add_argument("file", nargs="?", help="本地 .dem 路径")
     p.add_argument(
         "--interactive", "-i", action="store_true", help="在同一终端连续查询，无需反复读取文件索引"
