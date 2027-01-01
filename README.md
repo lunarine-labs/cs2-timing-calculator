@@ -4,6 +4,7 @@
     <br>
     <strong>▶ 播放完整版 · 00:41</strong>
   </a>
+  &nbsp;·&nbsp; <a href="https://github.com/user-attachments/assets/bffc7196-b4ee-48d3-abed-52a41713f8cc">轻量版（5.4 MB）</a>
   <br>
   Mirage · 从 A 二楼看跳台，5 秒内能开枪吗？
 </p>
