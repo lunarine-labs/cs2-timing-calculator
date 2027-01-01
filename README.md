@@ -1,4 +1,12 @@
-![CS2 Timing Calculator · Routes, sightlines, timing](docs/cover.jpg)
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/b9228d18-56d4-4c80-9530-90a74b6610f3">
+    <img src="docs/mirage-film.jpg" alt="三只团子围着 Mirage A 点图纸比较首枪时间。点击播放 41 秒完整版。" width="100%">
+    <br>
+    <strong>▶ 播放完整版 · 00:41</strong>
+  </a>
+  <br>
+  Mirage · 从 A 二楼看跳台，5 秒内能开枪吗？
+</p>
 
 # CS2 Timing Calculator
 
