@@ -139,8 +139,11 @@ export class Surface {
       wall.moveTo(x, y);
       wall.lineTo(u, v);
     }
-    paint(wall, '#192632', 34);
-    paint(wall, '#344454', 5);
+    // The unfolded drawing stays in the same XY projection as picking.
+    // These short shadows describe the thickness of a paper cut, not a Z offset.
+    const paper = '#fffdf5';
+    paint(wall, '#6f939e24', 8);
+    paint(wall, '#38647b4a', 2.8);
     c.save();
     c.globalCompositeOperation = 'destination-in';
     for (const row of [false, true]) {
@@ -148,43 +151,63 @@ export class Surface {
         ? c.createLinearGradient(0, this.top + pad, 0, this.top - this.height - pad)
         : c.createLinearGradient(this.left - pad, 0, this.left + this.width + pad, 0);
       g.addColorStop(0, 'transparent');
-      g.addColorStop(0.075, 'black');
-      g.addColorStop(0.925, 'black');
+      g.addColorStop(.14, 'black');
+      g.addColorStop(.86, 'black');
       g.addColorStop(1, 'transparent');
       c.fillStyle = g;
       c.fillRect(this.left - pad, this.top + pad, this.width + 2 * pad, -this.height - 2 * pad);
     }
     c.restore();
     c.save();
-    c.translate(0, -22);
-    paint(all, '#080e16', 53, '#101c25');
-    paint(all, '#263442', 37, '#202d39');
+    c.translate(14,-29);
+    paint(all, '#304e6019', 48, '#304e6019');
+    paint(all, '#304e6026', 30, '#304e6026');
     c.restore();
-    paint(all, '#314251', 42);
-    paint(all, '#1b2833', 36);
-    paint(all, '#91a4af', 14, '#526271');
+    c.save();
+    c.translate(4,-16);
+    paint(all, '#44647b', 22, '#86a9ba');
+    paint(all, '#a6bfcb', 12);
+    c.restore();
+    paint(all, '#243e4d', 22, paper);
+    paint(all, paper, 11, '#bedce7');
     const med = this.faces[Math.floor(this.faces.length / 2)].z;
     for (const [n, p] of buckets) {
-      const t = Math.min(18, Math.max(-20, Math.round((n * 45 - med) / 8)));
-      const base = `rgb(${67 + t} ${85 + t} ${102 + t})`;
-      paint(p, '#314150', 4, base);
-      paint(p, base, 1.5);
+      const t = Math.min(20, Math.max(-22, Math.round((n * 45 - med) / 6)));
+      const base = `rgb(${183 + t} ${213 + t} ${226 + t * 0.84})`;
+      paint(p, base, 3, base);
     }
-    paint(steps, 'rgba(173,196,210,.40)', 2.8);
+    // Keep stair treads and elevation breaks visible without tracing each triangle.
+    for (const p of buckets.values()) paint(p, '#33789530', 3);
+    paint(steps, '#4075909c', 3.5);
     c.save();
     c.clip(sites);
-    paint(sites, null, 0, 'rgba(236,174,95,.17)');
+    paint(sites, null, 0, '#f1e3ab');
     c.beginPath();
-    for (let x = this.left - this.height; x <= this.left + this.width; x += 42) {
+    for (let x = this.left - this.height; x <= this.left + this.width; x += 43) {
       c.moveTo(x, this.top - this.height);
       c.lineTo(x + this.height, this.top);
     }
-    c.strokeStyle = 'rgba(248,193,116,.17)';
-    c.lineWidth = 8;
+    c.strokeStyle = '#ac894d88';
+    c.lineWidth = 5;
     c.stroke();
     c.restore();
+    // Ink aligned with the actual outline. The navmesh checkbox still reveals subdivisions.
+    c.save();
+    c.clip(all);
+    c.globalCompositeOperation='source-atop';
+    paint(wall, '#3775992a', 3.7);
+    c.restore();
     this.all = all;
-    this.raster = canvas;
+    // Shrink thin outlines in 2:1 steps so they survive at whole-map and mobile sizes.
+    this.levels = [canvas];
+    while (this.levels.at(-1).width > 640) {
+      const previous = this.levels.at(-1);
+      const small = document.createElement('canvas');
+      small.width = Math.ceil(previous.width / 2);
+      small.height = Math.ceil(previous.height / 2);
+      small.getContext('2d').drawImage(previous, 0, 0, small.width, small.height);
+      this.levels.push(small);
+    }
     this.rasterBox = [this.left - pad, this.top + pad, canvas.width / k, canvas.height / k];
   }
   draw(c, project, k, mesh) {
@@ -192,13 +215,19 @@ export class Surface {
     const [l, t] = project([x, y]);
     c.save();
     c.imageSmoothingQuality = 'high';
-    c.drawImage(this.raster, l, t, w * k, h * k);
+    const pixels = Math.abs(w * k * c.getTransform().a);
+    let image = this.levels[0];
+    for (const level of this.levels) {
+      if (level.width < pixels) break;
+      image = level;
+    }
+    c.drawImage(image, l, t, w * k, h * k);
     if (mesh) {
       const [px, py] = project([0, 0]);
       c.translate(px, py);
       c.scale(k, -k);
       c.lineWidth = 0.65 / k;
-      c.strokeStyle = 'rgba(188,229,243,.36)';
+      c.strokeStyle = '#14587794';
       c.stroke(this.all);
     }
     c.restore();

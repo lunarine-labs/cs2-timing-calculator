@@ -162,7 +162,7 @@ function swap() {
   radar.setMode('start', false);
   run();
 }
-function reset() {
+function reset(filmAction) {
   if (state.loading || !radar.surface) return;
   const level = state.level;
   form.reset();
@@ -174,10 +174,17 @@ function reset() {
   }
   changeGoal('first_los');
   $('more').open = false;
-  example(level);
+  example(level, filmAction);
 }
-function example(level) {
-  const [, , start, end] = maps[level];
+async function example(level, filmAction) {
+  let [, , start, end] = maps[level];
+  if (filmAction) {
+    start = 'PalaceInterior';
+    end = 'Stairs';
+    $('action').value = filmAction;
+    $('deadline').value = '5';
+    $('showPath').checked = $('showRay').checked = true;
+  }
   setLocation('start', byName('start', start));
   setLocation('end', byName('end', end));
   fields();
@@ -185,9 +192,10 @@ function example(level) {
   radar.fit();
   document.querySelector('.field-scroll').scrollTop = 0;
   invalidate();
-  run();
+  await run();
+  if (filmAction && report.data && state.level === level) radar.focusRoute();
 }
-async function loadLevel(level) {
+async function loadLevel(level, filmAction) {
   const first = !state.level;
   const seq = ++levelNo;
   state.loading = true;
@@ -207,13 +215,13 @@ async function loadLevel(level) {
     $('loading').hidden = true;
     form.querySelectorAll('input,select,button').forEach((el) => (el.disabled = false));
     state.loading = false;
-    if (first) reset();
+    if (first || filmAction) reset(filmAction);
     else example(level);
   } catch (e) {
     if (seq !== levelNo) return;
     const msg = errorText(e);
     $('loading').innerHTML = `<p>${esc(msg)}</p><button class="soft">重试</button>`;
-    $('loading').querySelector('button').onclick = () => loadLevel(level);
+    $('loading').querySelector('button').onclick = () => loadLevel(level, filmAction);
     report.clear(msg);
   }
 }
@@ -341,19 +349,37 @@ function locations(role) {
     select(point);
   };
 }
-function help() {
+function help(filmOnly = false) {
+  const sample = `<div class="guide-head"><img src="referee.webp" alt="">
+      <div><b>Mirage · A 宫 → 楼梯</b>
+      <p>拿 AK-47 从静止起步，5 秒内有机会开枪吗？</p></div></div>
+      <p class="muted">选择一种走法，将重置当前输入并用短片里的条件重新计算。</p>
+      <div class="try-film">
+        <button class="soft" data-film="rifle_move">跑动试算</button>
+        <button class="soft" data-film="shift_walk_move">静步试算</button>
+      </div>`;
   modal(
-    '使用说明',
-    `<h3>在地图上选点</h3>
-    <p class="muted">浅色区域是可选的导航面。单击选起点，再点目标自动计算。右键可以直接设目标，拖动标记可以重选。重叠区域按高度选择楼层。滚轮或双指缩放，拖动空白处平移。图层按钮可开关报点、路线和枪线。</p>
+    filmOnly ? '短片里的两种走法' : '使用说明',
+    filmOnly ? sample : sample + `<h3>在地图上选点</h3>
+    <p class="muted">图纸上的蓝色和浅黄色区域可选点。单击选起点，再点目标自动计算。右键可以直接设目标，拖动标记可以重选。重叠区域按高度选择楼层。滚轮或双指缩放，拖动空白处平移。图层按钮可开关报点、路线和枪线。右下角的路线图标聚焦当前路线，四角图标返回全图。折边与阴影只做装饰，不改变选点或计算。</p>
     <p class="muted">点设置里的起点或目标，可以搜索报点，也可以填脚底坐标。报点使用原定代表点，鼠标选点按导航面插值得到实际点击坐标。只有起点、终点和状态完全匹配时才显示对应实测。</p>
     <p class="muted">Nuke 和 Overpass 可按高度缩小选点范围。分层只过滤背景与鼠标选点，路线仍完整显示。标记上的 ↑ 或 ↓ 表示位于当前高度范围之上或之下。交界处的斜坡可能横跨两层。</p>
     <h3>设置动作</h3><p class="muted">选择“朝向”后，在地图点击面向的方向。0° 朝右，90° 朝上。地面起步速度上限 250 hu/s。蹲姿会先起身再移动，开镜只对支持的武器可选。修改设置后点“计算时间”或按 Enter。只比移动耗时可选“到达终点”和“不制动”。</p>
-    <h3>看路线和时间</h3><p class="muted">绿色实线是模拟移动，黄色虚线从几何首见点指向静态目标。候选名称表示搜索方向，可能在抵达报点前就获得枪线。选择候选可预览不同走法。推荐综合动作耗时与受阻风险，预计首见最快的方向可能不同。</p>
+    <h3>看路线和时间</h3><p class="muted">蓝色实线是模拟移动，金色虚线从几何首见点指向静态目标。候选名称表示搜索方向，可能在抵达报点前就获得枪线。选择候选可预览不同走法。推荐综合动作耗时与受阻风险，预计首见最快的方向可能不同。</p>
     <p class="muted">动作时间线中，重叠的部分可以并行。就绪指武器可用且速度达标。首枪机会还要求瞄准完成并持续通视、低速和接地。AK 按原 6 个指令间隔的条件估算。实际首枪仅依据专服扣弹记录，不保证命中。</p>
-    <h3>专服记录</h3><p class="muted">实测视图的绿色虚线连接控制航点，并非逐帧轨迹。若有实际首枪坐标，将以黄色连线指向目标。可用 Mirage 的 Stairs → BombsiteB 查看历史重复测试。截止时间在“更多设置”中填写，优先按匹配的实测事件判断。</p>
+    <h3>专服记录</h3><p class="muted">实测视图的蓝色虚线连接控制航点，并非逐帧轨迹。若有实际首枪坐标，将以金色连线指向目标。可用 Mirage 的 Stairs → BombsiteB 查看历史重复测试。截止时间在“更多设置”中填写，优先按匹配的实测事件判断。</p>
     <h3>离线计算</h3><p class="muted">内核 ${esc(state.config?.version)} · 地图 Build ${esc(state.config?.build)}。所有计算都在本机运行。导出包含原始结果、输入、拒绝记录与动作时间线。关闭窗口后本地服务将自动退出。</p>`
   );
+  for (const button of $('dialogBody').querySelectorAll('[data-film]')) {
+    button.disabled = state.loading;
+    button.onclick = () => {
+      if (state.loading) return;
+      $('dialog').close();
+      page('board');
+      if (state.level === 'de_mirage') reset(button.dataset.film);
+      else loadLevel('de_mirage', button.dataset.film);
+    };
+  }
 }
 function download() {
   const d = report.data;
@@ -377,10 +403,11 @@ function events() {
     run();
   };
   for (const k of ['start', 'end']) $(k).onclick = () => locations(k);
-  $('resetExample').onclick = reset;
+  $('resetExample').onclick = () => reset();
+  $('film').onclick = () => help(true);
   $('swap').onclick = swap;
   $('export').onclick = download;
-  $('help').onclick = help;
+  $('help').onclick = () => help();
   $('pickYaw').onclick = () => {
     page('board');
     radar.setMode('yaw');
@@ -436,8 +463,8 @@ async function init() {
     busy(false);
     const cfg = await api('config');
     state.config = cfg;
-    $('version').textContent = 'V' + cfg.version.replace(/\.0$/, '');
-    $('version').title = '内核 ' + cfg.version + ' · 地图 Build ' + cfg.build;
+    $('version').textContent = '折纸版';
+    $('version').title = '界面 1.0.2 · 内核 ' + cfg.version + ' · 地图 Build ' + cfg.build;
     $('level').innerHTML = cfg.maps
       .map((k) => `<option value="${esc(k)}">${maps[k][0]} · ${maps[k][1]}</option>`)
       .join('');

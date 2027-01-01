@@ -1,15 +1,15 @@
 // Small, original skyline illustrations for the seven map selector backgrounds.
 const palettes = {
-  de_mirage: ['#60778f', '#edac71', '#ffda97', '#945645', '#522f32'],
-  de_inferno: ['#657ca5', '#f9a377', '#ffcf88', '#a85b49', '#593442'],
-  de_nuke: ['#3a628b', '#8ebed9', '#ffc887', '#4b7293', '#2a4361'],
-  de_anubis: ['#467e99', '#e6b884', '#ffe7ab', '#b87545', '#593b34'],
-  de_ancient: ['#306477', '#bad2a1', '#ffe2a7', '#568266', '#123f3f'],
-  de_dust2: ['#45718a', '#eca471', '#ffeab4', '#ac7259', '#5c4142'],
-  de_overpass: ['#526f91', '#ecb3a1', '#ffe3b0', '#826775', '#493a54'],
+  de_mirage: ['#acd4e5', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
+  de_inferno: ['#c0d4dc', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
+  de_nuke: ['#b1c9d5', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
+  de_anubis: ['#bfdde3', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
+  de_ancient: ['#b8d8cf', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
+  de_dust2: ['#e0d8bf', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
+  de_overpass: ['#abc7d4', '#f8f3d8', '#f6d278', '#89b3c1', '#20526a'],
 };
 const palm = `<g fill="currentColor"><path d="M1 1Q-4 16 1 55H-4Q-6 27-1 1M0 2Q-18-6-20 17L-11 8-14 9-8 5-8 7ZM0 2Q11-3 18 14L15 12 10 7 11 10Z M1 0Q6-13 23-8L15-6 16-4 11-5 12-3ZM0 1Q-27-4-25 7L-17 4-16 6-13 3-12 5-7 2ZM1 1Q-13-18-18-6L-9-5-12-8ZM0 1Q-2-12 8-14L6-10 8-11Z"/></g>`;
-const tower = `<path d="M-8 0v-46h-1v-4h2v-3h2v3h3v-11h4v11h3v-3h2v3h2v4H8V0"/><path d="M0-61v-6m-5 28H5" stroke="currentColor"/><path d="M-6-45H0v37h-6" fill="#ffcf8e" opacity=".55"/><path d="M2-45h4v12H2" fill="#251d26" opacity=".5"/>`;
+const tower = `<path d="M-8 0v-46h-1v-4h2v-3h2v3h3v-11h4v11h3v-3h2v3h2v4H8V0"/><path d="M0-61v-6m-5 28H5" stroke="currentColor"/><path d="M-6-45H0v37h-6" fill="#fff5dc" opacity=".55"/><path d="M2-45h4v12H2" fill="#195275" opacity=".5"/>`;
 export function skyline(level) {
   const [blue, sky, sun, wall, ink] = palettes[level];
   const desert = level === 'de_mirage' || level === 'de_dust2' || level === 'de_anubis';
@@ -30,7 +30,7 @@ export function skyline(level) {
   }[level];
   return `<svg viewBox="0 0 310 96" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
     <defs><linearGradient id="sky" x1=".3" y1="0" x2=".4" y2=".76"><stop stop-color="${blue}"/><stop offset=".7" stop-color="${sky}"/><stop offset="1" stop-color="${sun}"/></linearGradient>
-    <linearGradient id="fade"><stop stop-color="#111821" stop-opacity=".94"/><stop offset=".53" stop-color="#0a1723" stop-opacity=".45"/><stop offset="1" stop-color="#0e1922" stop-opacity="0"/></linearGradient></defs>
+    <linearGradient id="fade"><stop stop-color="#f4f5e9" stop-opacity="1"/><stop offset=".52" stop-color="#eef4e9" stop-opacity=".81"/><stop offset=".69" stop-color="#edf4f6" stop-opacity="0"/></linearGradient></defs>
     <path fill="url(#sky)" d="M0 0h310v96H0Z"/>
     <circle cx="188" cy="33" r="21" fill="${sun}" opacity=".96"/>
     <path fill="#ffe6ad" opacity=".28" d="M135 20h55l-25-4Zm59 5 78-7-46 1-7 3ZM72 35h102l-32-4-10-2Z"/>

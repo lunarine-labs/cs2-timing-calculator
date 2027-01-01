@@ -15,7 +15,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-PRODUCT = "CS2-Timing-Calculator-1.0.2-win64"
+PRODUCT = "CS2-Timing-Paper-1.0.2-win64"
 PYTHON = "3.12.13"
 
 
@@ -85,6 +85,7 @@ def build(parent: Path, core: Path, demo: Path) -> Path:
         shutil.copyfile(ROOT / asset, target)
     for pattern in ("calculator_demo/*.py", "calculator_ui/server.py", "calculator_ui/web/*.html",
                     "calculator_ui/web/*.js", "calculator_ui/web/*.css", "calculator_ui/web/*.svg",
+                    "calculator_ui/web/*.webp",
                     "LICENSE", "THIRD_PARTY.md", "licenses/*.txt"):
         for file in ROOT.glob(pattern):
             target = out / file.relative_to(ROOT)

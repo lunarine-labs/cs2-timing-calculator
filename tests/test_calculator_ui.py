@@ -87,6 +87,11 @@ def test_private_server_and_static_allow_list(local):
     assert local.server_address[0] == "127.0.0.1"
     assert b'id="radar"' in request(local, "/")[1]
     assert request(local, "/ui.js")[0] == 200
+    for name in ("paper.css", "grain.svg", "mark.svg", "bump.webp", "referee.webp", "scribe.webp"):
+        status, content = request(local, "/" + name)
+        assert status == 200
+        assert content == (ROOT / "calculator_ui" / "web" / name).read_bytes()
+    assert request(local, "/render_cast.py")[0] == 404
     assert request(local, "/server.py")[0] == 404
     assert request(local, "/../README.md")[0] == 404
     assert request(local, "/api/config", headers={"Host": "example.invalid"})[0] == 403
@@ -159,6 +164,8 @@ def test_every_historical_query_is_the_unmodified_public_result(local, task):
     "q",
     [
         {"start": "Stairs", "end": "BombsiteB", "deadline_s": 17.6},
+        {"start": "PalaceInterior", "end": "Stairs", "action": "rifle_move", "deadline_s": 5},
+        {"start": "PalaceInterior", "end": "Stairs", "action": "shift_walk_move", "deadline_s": 5},
         {"start": "Stairs", "end": "BombsiteB", "yaw": 15},
         {"start": "PalaceInterior", "end": "Connector", "goal_mode": "arrive_point", "stop_mode": "none"},
         {

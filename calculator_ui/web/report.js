@@ -323,8 +323,14 @@ function content(d, s, r) {
     out += `<div class="seg sources"><button data-view="model" class="${measured ? '' : 'on'}">模拟路线</button><button data-view="server" class="${measured ? 'on' : ''}">专服记录 ${o.successes}/${o.attempts}</button></div>`;
   }
   out += `<div class="hero ${measured ? 'gold' : preview ? 'lilac' : 'mint'}">
-    <div class="hero-title">${which}</div>
-    <div class="bigtime">${num(ts)}<small>s</small></div>
+    <div class="reading">
+      <div><div class="hero-title">${which}</div>
+        <div class="bigtime">${num(ts)}<small>s</small>
+          <svg class="inkline" aria-hidden="true" viewBox="0 0 164 16" preserveAspectRatio="none"><path d="M3 11 Q52 2 159 6 M13 14 Q84 5 131 10"/></svg>
+        </div>
+      </div>
+      <img src="scribe.webp" alt="" class="scribe">
+    </div>
     <div class="metas">
       ${
         measured
@@ -353,7 +359,7 @@ function content(d, s, r) {
       if (!m) out += note('原控制器没有通过验证。这里显示的是已重复完成的替代走法。');
       out += note(
         o.shot_point
-          ? '图上以虚线连接控制航点，不代表逐帧轨迹。黄色连线从实际首枪位置指向目标。'
+          ? '图上以虚线连接控制航点，不代表逐帧轨迹。金色连线从实际首枪位置指向目标。'
           : '此记录只提供控制航点，没有首枪坐标。图上不推断开枪位置。'
       );
       if (o.perturbations)
@@ -484,7 +490,7 @@ export class Report {
   }
   clear(msg = '已修改输入，计算后查看新结果。') {
     this.data = null;
-    $('report').innerHTML = `<h2>计算结果</h2><div class="empty">${icon('clock')}<p>${esc(msg)}</p></div>`;
+    $('report').innerHTML = `<h2>计算结果</h2><div class="empty"><img src="scribe.webp" alt=""><p>${esc(msg)}</p></div>`;
     $('mobileResult').textContent = '查看结果';
     $('export').disabled = true;
     timeline(null, null);

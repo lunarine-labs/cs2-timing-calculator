@@ -1,6 +1,8 @@
 # 源码运行与复验
 
-Windows 用户直接使用 [v1.0.2 便携版](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.2) 即可。以下步骤供需要检查或复现计算结果的用户使用。
+本分支构建的折纸版为 `CS2-Timing-Paper-1.0.2-win64.zip`。团子素材已随源码提供，无需安装渲染工具。
+
+原版 Windows 用户直接使用 [v1.0.2 便携版](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.2) 即可。以下步骤供需要检查或复现计算结果的用户使用。
 
 ## 从源码启动
 

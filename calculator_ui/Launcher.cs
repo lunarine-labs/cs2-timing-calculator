@@ -4,8 +4,8 @@ using System.IO;
 using System.Reflection;
 using System.Windows.Forms;
 
-[assembly: AssemblyTitle("CS2 Timing Calculator")]
-[assembly: AssemblyProduct("CS2 Timing Calculator")]
+[assembly: AssemblyTitle("CS2 Timing Calculator · 折纸版")]
+[assembly: AssemblyProduct("CS2 Timing Calculator · 折纸版")]
 [assembly: AssemblyVersion("1.0.2.0")]
 [assembly: AssemblyFileVersion("1.0.2.0")]
 
@@ -25,7 +25,7 @@ internal static class Launcher
             var report = p.StandardError.ReadToEndAsync();
             if (!headless && !p.WaitForExit(650)) {
                 using (var window = new Form()) {
-                    window.Text = "CS2 Timing Calculator";
+                    window.Text = "CS2 Timing Calculator · 折纸版";
                     window.FormBorderStyle = FormBorderStyle.FixedDialog;
                     window.StartPosition = FormStartPosition.CenterScreen;
                     window.ControlBox = false;
@@ -84,7 +84,7 @@ internal static class Launcher
             }
         } catch (Exception e) {
             if (!headless)
-                MessageBox.Show(e.Message, "CS2 Timing Calculator", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(e.Message, "CS2 Timing Calculator · 折纸版", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return 1;
         }
     }

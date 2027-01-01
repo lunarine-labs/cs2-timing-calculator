@@ -3,10 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <meta name="theme-color" content="#10151c" />
-    <title>CS2 Timing Calculator</title>
+    <meta name="theme-color" content="#fdfbf3" />
+    <title>CS2 Timing Calculator · 折纸版</title>
     <link rel="icon" href="mark.svg" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="paper.css" />
     <script type="module" src="ui.js"></script>
   </head>
   <body>
@@ -15,6 +16,9 @@
         <img src="mark.svg" width="34" height="34" alt="" /><b>CS2 Timing</b><span>Calculator</span
         ><small id="version">V1.0</small>
       </div>
+      <button class="mast-art" id="film" title="试算短片里的两种走法" aria-label="试算短片里的两种走法">
+        <img src="bump.webp" alt=""/><svg viewBox="0 0 40 44"><path d="M19 1l3.8 11L31 15l-8.2 3-3.8 11-3.5-11L7 15l8.5-3Z"/><path d="M3 18l7 7m27-6-7 7" fill="none"/></svg>
+      </button>
       <div class="tools">
         <span class="running" id="running"><b></b>本地运行</span>
         <button class="quiet" id="help" aria-label="使用说明" title="使用说明">
@@ -250,6 +254,7 @@
             tabindex="0"
             aria-label="交互地图。单击选点，右键选目标，滚轮缩放，拖动平移。也可通过左侧报点选择。"
           ></canvas>
+          <div class="crease" aria-hidden="true"></div>
           <div class="map-bar">
             <div class="seg modes" id="mode" role="group" aria-label="地图工具">
               <button data-key="start" class="on" aria-pressed="true"><i data-i="pin"></i>选起点</button>
@@ -282,6 +287,7 @@
           <div class="zoom glass">
             <button aria-label="放大" id="zoomIn" title="放大"><i data-i="plus"></i></button>
             <button aria-label="缩小" id="zoomOut" title="缩小"><i data-i="minus"></i></button>
+            <button aria-label="聚焦路线" id="focusRoute" title="聚焦路线"><i data-i="route"></i></button>
             <button aria-label="全图居中" id="fit" title="全图居中"><i data-i="fit"></i></button>
           </div>
           <div class="map-legend" id="legend"></div>

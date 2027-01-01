@@ -1,10 +1,10 @@
 import { byId as $, esc, num, place, toast, toggleGroup } from './shared.js';
 import { Surface } from './surface.js';
 
-const mint = '#50f2c5',
-  amber = '#ffb661',
-  violet = '#b3a3ff';
-const face = '"Segoe UI","Microsoft YaHei UI",sans-serif';
+const mint = '#095e8d',
+  amber = '#9b5f05',
+  violet = '#167c76';
+const face = '"MiSans","Segoe UI","Microsoft YaHei UI",sans-serif';
 const between = (n, a, b) => Math.max(a, Math.min(b, n));
 const plus = (a, b) => [a[0] + b[0], a[1] + b[1]];
 const dist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
@@ -72,21 +72,47 @@ export class Radar {
   resize() {
     const { width, height } = this.canvas.getBoundingClientRect();
     if (!width || !height) return;
+    const prevK = this.k;
     this.w = width;
     this.h = height;
+    // Preserve the world-space center for a manually positioned view.
+    if (prevK > 0 && this.k > 0) this.pan = this.pan.map((v) => (v * this.k) / prevK);
     this.dpr = between(window.devicePixelRatio || 1, 1, 3);
     this.canvas.width = Math.round(width * this.dpr);
     this.canvas.height = Math.round(height * this.dpr);
     this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
     this.hideMenus();
+    if (this.focused && height >= 190) return this.focusRoute();
     this.shift();
     this.queue();
   }
   fit() {
+    this.focused = false;
     this.pan = [0, 0];
     this.zoom = 1;
     this.hideMenus();
     this.resize();
+  }
+  focusRoute() {
+    if (!this.surface || !this.points.start || !this.points.end || !this.w || this.h < 190) return;
+    this.focused = true;
+    // Frame the current preview, including its target even when the path stops at first sight.
+    const points = [this.points.start.p, this.points.end.p, ...(this.route?.path || [])];
+    if (this.route?.ray) points.push(this.route.ray);
+    const bounds = (i) => {
+      const values = points.map((p) => p[i]);
+      const a = Math.min(...values), b = Math.max(...values);
+      return [(a + b) / 2, Math.max(1, b - a)];
+    };
+    const [x, dx] = bounds(0), [y, dy] = bounds(1);
+    const scale = Math.min((this.w - 128) / dx, (this.h - 186) / dy);
+    this.zoom = 1;
+    this.zoom = between(scale / this.k, 1, 8);
+    this.pan = [0, 0];
+    const [cx, cy] = this.project([x, y]);
+    this.shift(this.w / 2 - cx, this.h / 2 - cy);
+    this.hideMenus();
+    this.queue();
   }
   get k() {
     if (!this.surface) return 1;
@@ -114,6 +140,7 @@ export class Radar {
   }
   zoomAt(p, amount) {
     if (!this.surface) return;
+    this.focused = false;
     const q = this.world(p);
     this.zoom = between(this.zoom * amount, 0.65, 9);
     const q2 = this.project(q);
@@ -143,6 +170,7 @@ export class Radar {
     $('pickEnd').textContent = arrive ? '选终点' : '选目标';
     this.hideMenus();
     this.legend();
+    if (this.focused && route) this.focusRoute();
     this.queue();
   }
   legend() {
@@ -188,6 +216,7 @@ export class Radar {
     });
     $('zoomIn').onclick = () => this.zoomAt(center(), 1.28);
     $('zoomOut').onclick = () => this.zoomAt(center(), 1 / 1.28);
+    $('focusRoute').onclick = () => this.focusRoute();
     $('fit').onclick = () => this.fit();
     $('layers').onclick = () => {
       $('layerMenu').hidden = !$('layerMenu').hidden;
@@ -270,6 +299,7 @@ export class Radar {
       else {
         canvas.style.cursor = 'grabbing';
         this.guide = null;
+        this.focused = false;
         this.shift(p[0] - prior[0], p[1] - prior[1]);
         this.queue();
       }
@@ -334,7 +364,7 @@ export class Radar {
       toast(
         role === 'end' && this.surface.at(x, y, 'start').length
           ? '该位置只支持作为起点'
-          : '请在地图的浅色可行走区域内选点'
+          : '请在地图的蓝色或浅黄色区域内选点'
       );
       return;
     }
@@ -405,18 +435,43 @@ export class Radar {
     }
     return boxes;
   }
+  reticle(c, size, k, w, h) {
+    // Registration crosses and coordinate ticks are world-locked during panning.
+    const [u,v] = this.project([0,0]);
+    const step = size*k;
+    c.save();
+    c.strokeStyle = '#42667650';
+    c.lineWidth = 0.85;
+    c.fillStyle = '#42667698';
+    c.font = '9px Consolas, monospace';
+    c.beginPath();
+    for(let i=Math.ceil((14-u)/step); u+i*step<w-13; i++){
+      const x=Math.round(u+i*step)+.5;
+      for(let j=Math.ceil((15-v)/step); v+j*step<h-15; j++){
+        const y=Math.round(v+j*step)+.5;
+        c.moveTo(x-2.6,y); c.lineTo(x+2.6,y);
+        c.moveTo(x,y-2.6); c.lineTo(x,y+2.6);
+        if(this.zoom>1.75 && i%3===0 && j%3===0) c.fillText(i*size+' / '+(-j*size),x+6,y-5);
+      }
+    }
+    c.stroke();
+    c.restore();
+  }
   draw() {
     const c = this.ctx,
       m = this.surface,
       k = this.k,
       w = this.w,
       h = this.h;
-    if (!w || !m || !this.points.start || k <= 0) return;
+    if (!w || !m || !this.points.start || k <= 0 || !Number.isFinite(k)) return;
+    // Keep line caps and fonts from earlier routes out of the next frame.
+    c.save();
     c.clearRect(0, 0, w, h);
     const size = [50, 100, 200, 500, 1000, 2000].find((a) => a * k >= 46) || 2000;
     $('scale').style.width = size * k + 'px';
     $('scale').textContent = size + ' hu';
     if ($('hover').hidden) this.coords();
+    this.reticle(c, size, k, w, h);
     m.draw(c, this.project, k, $('mesh').checked);
     const path = this.route?.path?.map(this.project) || [];
     const start = this.project(this.points.start.p),
@@ -425,7 +480,7 @@ export class Radar {
     const controls = this.controls([start, end, ray].filter(Boolean));
     const blocked = [...controls];
     const color = this.route?.preview ? violet : mint;
-    const length = (a, b) => dist(a, b);
+
     const dot = (p, r, fill, stroke, width = 1.5) => {
       c.beginPath();
       c.arc(...p, r, 0, Math.PI * 2);
@@ -456,58 +511,24 @@ export class Radar {
       for (let i = 0; i <= n; i++)
         blocked.push(ring([a[0] + ((b[0] - a[0]) * i) / n, a[1] + ((b[1] - a[1]) * i) / n], gap * 0.65));
     };
-    const arrow = (a, b, t) => {
-      const dx = b[0] - a[0],
-        dy = b[1] - a[1];
-      c.save();
-      c.translate(a[0] + dx * t, a[1] + dy * t);
-      c.rotate(Math.atan2(dy, dx));
-      line(
-        [
-          [-4, -4],
-          [1, 0],
-          [-4, 4],
-        ],
-        4,
-        '#132a32'
-      );
-      line(
-        [
-          [-4, -4],
-          [1, 0],
-          [-4, 4],
-        ],
-        2.4,
-        color
-      );
-      c.restore();
-    };
     const drawRoute = $('showPath').checked && path.length > 1;
     if (drawRoute) {
       const dash = this.route.measured ? [8, 4] : [];
-      line(path, 7, 'rgba(2,17,22,.76)', dash);
-      c.save();
-      c.shadowColor = color;
-      c.shadowBlur = 8;
-      line(path, 3.4, color, dash);
-      c.restore();
-      let next = 52;
-      for (let i = 1; i < path.length; i++) {
-        const a = path[i - 1],
-          b = path[i],
-          d = length(a, b);
-        avoidLine(a, b, 9);
-        if (!this.route.measured && d >= 39 && i < path.length - 1) dot(b, 3.3, color, '#173d3d', 1.3);
-        while (next <= d && d > 0) {
-          if (next > 7 && (d - next > 14 || i !== path.length - 1)) arrow(a, b, next / d);
-          next += 78;
+      line(path, 6, '#fffef5ed', dash);
+      line(path, 3.2, color, dash);
+      let last = path[0];
+      for (let i=1; i<path.length; i++) {
+        const p = path[i];
+        avoidLine(path[i-1], p, 9);
+        if (!this.route.measured && dist(last,p)>20 && dist(p,path.at(-1))>16) {
+          dot(p, 3.6, color, '#fffef6', 1.4);
+          last=p;
         }
-        next -= d;
       }
     }
     if (ray) {
-      line([ray, end], 5, 'rgba(32,19,11,.70)', [7, 6]);
-      line([ray, end], 2.5, amber, [7, 6]);
+      line([ray, end], 5, '#fffdf3f5', [7, 6]);
+      line([ray, end], 2.6, '#b5700c', [7, 6]);
       avoidLine(ray, end, 9);
     }
     if ($('showYaw').checked || this.guide) {
@@ -516,8 +537,8 @@ export class Radar {
       c.translate(...start);
       c.rotate(rad);
       const grad = c.createRadialGradient(0, 0, 10, 0, 0, 54);
-      grad.addColorStop(0, 'rgba(80,242,197,.52)');
-      grad.addColorStop(1, 'rgba(80,242,197,0)');
+      grad.addColorStop(0, '#0b68957d');
+      grad.addColorStop(1, '#1694be00');
       c.beginPath();
       c.lineTo(0, 0);
       c.arc(0, 0, 54, -0.55, 0.55);
@@ -530,7 +551,7 @@ export class Radar {
       c.lineTo(12, 5.6);
       c.closePath();
       c.fillStyle = mint;
-      c.strokeStyle = '#142930';
+      c.strokeStyle = '#fffef5';
       c.lineWidth = 1.7;
       c.stroke();
       c.fill();
@@ -571,27 +592,28 @@ export class Radar {
       const { x, y, r } = best;
       blocked.push(r);
       c.save();
-      c.fillStyle = bright ? stroke : '#121b25f5';
+      c.fillStyle = bright ? (stroke === amber ? '#ffda72' : stroke) : '#fffdf5fc';
       c.beginPath();
       c.roundRect(x - u, y - v, u * 2, v * 2, 5);
-      c.shadowColor = '#070b10ab';
-      c.shadowBlur = 7;
+      c.shadowColor = '#1b394e35';
+      c.shadowBlur = 4;
+      c.shadowOffsetY = 2;
       c.fill();
-      c.shadowBlur = 0;
+      c.shadowBlur = c.shadowOffsetY = 0;
       if (!bright) {
         c.lineWidth = 1;
         c.strokeStyle = stroke + 'aa';
         c.stroke();
       }
-      c.fillStyle = bright ? '#0a2227' : stroke;
+      c.fillStyle = bright ? (stroke === amber ? '#4d3308' : '#ffffff') : stroke;
       c.textAlign = 'center';
       c.textBaseline = 'middle';
       c.fillText(text, x, y + 0.5);
       c.restore();
     };
     if (ray && dist(start, ray) > 15 && dist(end, ray) > 15) {
-      dot(ray, 10, '#112735', amber, 2);
-      dot(ray, 3.3, amber);
+      dot(ray, 10, '#fffef5', amber, 2);
+      dot(ray, 3.7, '#db9714');
       for (let i = 0; i < 4; i++) {
         const a = (i * Math.PI) / 2,
           delta = (r) => [r * Math.cos(a), r * Math.sin(a)];
@@ -599,14 +621,14 @@ export class Radar {
       }
     }
     if (dist(start, end) < 21) {
-      dot(end, 14, '#15222d', amber, 2.5);
+      dot(end, 14, '#fffef5', amber, 2.5);
     } else {
       dot(end, 16, amber + '2a', amber + '88', 1);
-      dot(end, 10, '#17232e', amber, 2.7);
-      dot(end, 5, amber);
+      dot(end, 10, '#fffbef', amber, 2.7);
+      dot(end, 5, '#edae26', amber, 1);
     }
     dot(start, 15, mint + '26', mint + '69', 1);
-    dot(start, 10.5, '#0f282d', mint, 2);
+    dot(start, 10.5, '#fffdf5', mint, 2);
     dot(start, 6, mint);
     const floorMark = (p) => (m.inSlice(p[2]) ? '' : p[2] >= m.active[2] ? ' ↑' : ' ↓');
     tagAt(start, '起点' + floorMark(this.points.start.p), mint, true, [0, 3, 1]);
@@ -668,12 +690,13 @@ export class Radar {
         c.textAlign = 'center';
         c.textBaseline = 'middle';
         c.lineJoin = 'round';
-        c.strokeStyle = site ? '#362e24bd' : '#18242def';
+        c.strokeStyle = site ? '#fff1c1f5' : '#f2f8f6dc';
         c.lineWidth = site ? 4 : 3.5;
         c.strokeText(txt, x, y);
-        c.fillStyle = site ? '#f6ca8b' : '#d3dee8';
+        c.fillStyle = site ? '#63480e' : '#27495c';
         c.fillText(txt, x, y);
         c.restore();
       }
+    c.restore();
   }
 }

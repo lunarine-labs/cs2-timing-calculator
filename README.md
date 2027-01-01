@@ -9,13 +9,17 @@
   Mirage · 从 A 二楼看跳台，5 秒内能开枪吗？
 </p>
 
-# CS2 Timing Calculator
+# CS2 Timing Calculator · 折纸版
 
 **从地图上选两个点，或从本地 Demo 的一帧出发，比较哪条路先到、哪一刻能看见目标、急停后多久有机会开出第一枪。**
 
-[**下载 Windows x64 · v1.0.2**](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/v1.0.2/CS2-Timing-Calculator-1.0.2-win64.zip) · [版本说明与校验值](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.2) · [地图操作](calculator_ui/usage.md) · [Demo 用法](calculator_demo/usage.md) · [命令行与 JSON](docs/commands.md)
+[**下载折纸版 · Windows x64**](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/paper-v1.0.2/CS2-Timing-Paper-1.0.2-win64.zip) · [折纸版说明与校验值](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/paper-v1.0.2) · [**原版 · Windows x64**](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/v1.0.2/CS2-Timing-Calculator-1.0.2-win64.zip) · [原版说明](https://github.com/lunarine-labs/cs2-timing-calculator/releases/tag/v1.0.2) · [地图操作](calculator_ui/usage.md) · [Demo 用法](calculator_demo/usage.md) · [命令行与 JSON](docs/commands.md)
 
-支持七张地图。首次准备好地图后即可离线计算，无需启动 CS2。可以指定支援截止时间，查看还剩多少余量。匹配到历史专服记录时，界面会把实测与模拟分开列出。
+点顶栏碰拳的团子，选择跑动或静步，即可试算片中的 Mirage 路线。两种走法都从 A 宫静止起步，拿 AK-47 看楼梯。蓝色实线标出移动轨迹，金色虚线标出第一次看见目标时的枪线。点地图右下角的路线图标可放大当前路线。
+
+![折纸版实测画面，A 宫到楼梯的首次可见和首枪机会](docs/paper-ui.png)
+
+折纸版是独立的界面版本，与原版共用 1.0.0 计算内核。以下旧版界面截图用于说明相同的计算规则。支持七张地图。首次准备好地图后即可离线计算，无需启动 CS2。可以指定支援截止时间，查看还剩多少余量。匹配到历史专服记录时，界面会把实测与模拟分开列出。
 
 **v1.0.2 新增「可能误差」**　查看落地后再跳对耗时的影响。原有计时、选路和截止判断保持不变。[数据和复算方法](docs/rejump.md) · [源码可见许可 MITNC-1.0](LICENSE)
 
@@ -46,7 +50,7 @@ Compare routes, first sightlines and shot timing on seven CS2 maps. Start from m
 
 ## 开始使用
 
-1. 下载上方的 **Windows ZIP**，完整解压到可写目录，双击 `CS2 Timing Calculator.exe`。无需安装 Python、Steam 或启动游戏。
+1. 将折纸版 ZIP 完整解压到新的可写目录，双击 `CS2 Timing Calculator.exe`。无需安装 Python、Steam 或启动游戏。
 2. 初次运行优先复用本机的 Awpy 地图缓存。没有匹配缓存时，从 GitHub 下载约 **55 MB** 的固定版本数据并校验。网络较慢时可能要等几分钟。之后可以离线运行，也可以[手动导入地图](windows/portable.md)。
 3. 在地图上依次点选起点和目标，或搜索报点。选择「到达终点」或「首次枪线」，设置武器、姿态、初速度、朝向和制动方式。点击候选路线查看差别，导出 JSON 可以保留完整时间线和失败原因。
 
@@ -77,7 +81,7 @@ Compare routes, first sightlines and shot timing on seven CS2 maps. Start from m
 
 桌面版与 Demo 入口为 **1.0.2**，计算内核为 **1.0.0**。工具不预测对手后续走位、人的反应时间、动态烟雾或命中概率。
 
-[从源码运行与复验](docs/development.md) · [第三方软件与地图来源](THIRD_PARTY.md) · [SHA-256 校验文件](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/v1.0.2/SHA256SUMS.txt)
+[从源码运行与复验](docs/development.md) · [第三方软件与地图来源](THIRD_PARTY.md) · [折纸版 SHA-256 校验文件](https://github.com/lunarine-labs/cs2-timing-calculator/releases/download/paper-v1.0.2/SHA256SUMS.txt)
 
 ## 许可
 

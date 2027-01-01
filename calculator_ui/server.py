@@ -34,7 +34,13 @@ from cs2_timing.physics.weapons import get_weapon_spec, list_weapons
 # The page makes one local request per user selection. Serialize calls to the
 # shared native geometry and caches. Heartbeats and the page stay responsive.
 LOCK = threading.Lock()
-TYPES = {".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml"}
+TYPES = {
+    ".html": "text/html",
+    ".css": "text/css",
+    ".js": "text/javascript",
+    ".svg": "image/svg+xml",
+    ".webp": "image/webp",
+}
 WEB = {"/" + p.name: p for p in ASSETS.iterdir() if p.is_file() and p.suffix in TYPES}
 WEB["/"] = ASSETS / "index.html"
 
@@ -177,7 +183,7 @@ class Request(BaseHTTPRequestHandler):
 
     def respond(self, status, data, mime="application/json"):
         self.send_response(status)
-        self.send_header("Content-Type", mime + "; charset=utf-8")
+        self.send_header("Content-Type", mime if mime == "image/webp" else mime + "; charset=utf-8")
         self.send_header("Content-Length", str(len(data)))
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
